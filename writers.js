@@ -1,92 +1,1610 @@
 // Per-writer aggregate, built by generate.py from ALL Airtable rows. Do not hand-edit.
 window.LYRIC_WRITERS = {
- "Kasey Tyndall": {
-  "name": "Kasey Tyndall",
-  "songs": 15,
-  "releases": 4,
-  "upcoming": 9,
-  "holds": 2,
-  "cuts": 0,
-  "grossStreams": 751761,
-  "netStreams": 206044,
-  "grossSpins": 0,
+ "Jenna LaMaster": {
+  "name": "Jenna LaMaster",
+  "songs": 3,
+  "releases": 2,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 1,
+  "grossStreams": 109150,
+  "netStreams": 27287,
+  "grossSpins": 1,
   "netSpins": 0,
-  "lumStreams": 1363713,
-  "lumStreamsNet": 353509,
-  "lumSpins": 122,
-  "lumSpinsNet": 40,
-  "avgShare": 0.6145,
-  "avgHoldDays": 187,
-  "maxHoldDays": 245,
+  "lumStreams": 156534,
+  "lumStreamsNet": 39133,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.2778,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Kasey Tyndall",
-    "n": 11
+    "artist": "Jenna LaMaster",
+    "n": 2
    },
    {
-    "artist": "Pop Evil",
-    "n": 1
-   },
-   {
-    "artist": "Kylie Morgan",
-    "n": 1
-   },
-   {
-    "artist": "Gavin Adcock",
-    "n": 1
-   },
-   {
-    "artist": "Lainey Wilson",
+    "artist": "Leon Majcen",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Like My Own",
-    "artist": "Kylie Morgan",
-    "net": 175365,
-    "gross": 526150
+    "song": "Eyes On Me",
+    "artist": "Jenna LaMaster",
+    "net": 18233,
+    "gross": 72935
    },
    {
-    "song": "Old Me Is Dying",
-    "artist": "Kasey Tyndall",
-    "net": 20971,
-    "gross": 31455
-   },
-   {
-    "song": "Maybe You're The One",
-    "artist": "Pop Evil",
-    "net": 9707,
-    "gross": 194156
+    "song": "His Name Was John",
+    "artist": "Jenna LaMaster",
+    "net": 9053,
+    "gross": 36215
    }
   ],
   "byYear": {
-   "2026": 5,
-   "2027": 8
+   "2026": 3
+  }
+ },
+ "Melissa Fuller": {
+  "name": "Melissa Fuller",
+  "songs": 20,
+  "releases": 1,
+  "upcoming": 0,
+  "holds": 2,
+  "cuts": 17,
+  "grossStreams": 7905,
+  "netStreams": 2634,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 6048,
+  "lumStreamsNet": 2015,
+  "lumSpins": 1,
+  "lumSpinsNet": 0,
+  "avgShare": 0.325,
+  "avgHoldDays": 1,
+  "maxHoldDays": 1,
+  "topArtists": [
+   {
+    "artist": "Ava Liv Mabry",
+    "n": 2
+   },
+   {
+    "artist": "Maggie Antone",
+    "n": 2
+   },
+   {
+    "artist": "Lily Meola",
+    "n": 2
+   },
+   {
+    "artist": "Lily Fitts",
+    "n": 2
+   },
+   {
+    "artist": "Talia Rae",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "All For The Best",
+    "artist": "Leslie Jordan",
+    "net": 2634,
+    "gross": 7905
+   }
+  ],
+  "byYear": {
+   "2026": 2
+  }
+ },
+ "Justin Halpin": {
+  "name": "Justin Halpin",
+  "songs": 62,
+  "releases": 39,
+  "upcoming": 1,
+  "holds": 19,
+  "cuts": 3,
+  "grossStreams": 4310294,
+  "netStreams": 1817679,
+  "grossSpins": 1006,
+  "netSpins": 191,
+  "lumStreams": 4166102,
+  "lumStreamsNet": 1074633,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.6016,
+  "avgHoldDays": 241,
+  "maxHoldDays": 803,
+  "topArtists": [
+   {
+    "artist": "First Time Thieves",
+    "n": 18
+   },
+   {
+    "artist": "ATLUS",
+    "n": 8
+   },
+   {
+    "artist": "Preston Cooper",
+    "n": 4
+   },
+   {
+    "artist": "Daniel Jeffers",
+    "n": 4
+   },
+   {
+    "artist": "Cale Dodds",
+    "n": 3
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Don't Break Itself",
+    "artist": "Clayton Mullen",
+    "net": 414822,
+    "gross": 622202
+   },
+   {
+    "song": "Vodka Soda",
+    "artist": "408",
+    "net": 202030,
+    "gross": 448957
+   },
+   {
+    "song": "Pockets Full Of Sand",
+    "artist": "The Elovaters",
+    "net": 188328,
+    "gross": 1413875
+   },
+   {
+    "song": "Do Me A Favor",
+    "artist": "Daniel Jeffers",
+    "net": 153483,
+    "gross": 230214
+   },
+   {
+    "song": "Sounds Like Alcohol",
+    "artist": "ATLUS",
+    "net": 107726,
+    "gross": 161582
+   }
+  ],
+  "byYear": {
+   "2023": 1,
+   "2024": 13,
+   "2025": 19,
+   "2026": 10
+  }
+ },
+ "Mike Fiorentino": {
+  "name": "Mike Fiorentino",
+  "songs": 31,
+  "releases": 20,
+  "upcoming": 2,
+  "holds": 8,
+  "cuts": 1,
+  "grossStreams": 7234742,
+  "netStreams": 3824683,
+  "grossSpins": 30342,
+  "netSpins": 15171,
+  "lumStreams": 2179393,
+  "lumStreamsNet": 1166119,
+  "lumSpins": 633,
+  "lumSpinsNet": 317,
+  "avgShare": 0.6226,
+  "avgHoldDays": 144,
+  "maxHoldDays": 813,
+  "topArtists": [
+   {
+    "artist": "Tim Montana",
+    "n": 8
+   },
+   {
+    "artist": "Preston Cooper",
+    "n": 4
+   },
+   {
+    "artist": "Kate Sykes",
+    "n": 4
+   },
+   {
+    "artist": "Gable Bradley",
+    "n": 3
+   },
+   {
+    "artist": "Kasey Tyndall",
+    "n": 2
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Devil You Know",
+    "artist": "Tim Montana",
+    "net": 2625191,
+    "gross": 5250383
+   },
+   {
+    "song": "Get You Some",
+    "artist": "Tim Montana",
+    "net": 273657,
+    "gross": 410466
+   },
+   {
+    "song": "Ashes",
+    "artist": "Tim Montana",
+    "net": 205454,
+    "gross": 308166
+   },
+   {
+    "song": "Wild And Free",
+    "artist": "Brooke Lee",
+    "net": 182196,
+    "gross": 182196
+   },
+   {
+    "song": "Both Sides Of Me",
+    "artist": "Unroyal",
+    "net": 140655,
+    "gross": 421883
+   }
+  ],
+  "byYear": {
+   "2023": 3,
+   "2024": 6,
+   "2025": 5,
+   "2026": 7,
+   "2027": 2
+  }
+ },
+ "Ben Samama": {
+  "name": "Ben Samama",
+  "songs": 36,
+  "releases": 21,
+  "upcoming": 5,
+  "holds": 5,
+  "cuts": 5,
+  "grossStreams": 64131769,
+  "netStreams": 10438565,
+  "grossSpins": 691,
+  "netSpins": 132,
+  "lumStreams": 13683280,
+  "lumStreamsNet": 2448094,
+  "lumSpins": 183,
+  "lumSpinsNet": 36,
+  "avgShare": 0.2501,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "AJ McClean",
+    "n": 7
+   },
+   {
+    "artist": "Michael Aldag",
+    "n": 7
+   },
+   {
+    "artist": "Matt Hansen",
+    "n": 2
+   },
+   {
+    "artist": "ZEROBASEONE",
+    "n": 2
+   },
+   {
+    "artist": "Xdinary Heroes",
+    "n": 2
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Top 5",
+    "artist": "ZEROBASEONE",
+    "net": 4021183,
+    "gross": 18386757
+   },
+   {
+    "song": "Somewhere In Between",
+    "artist": "Matt Hansen",
+    "net": 3145771,
+    "gross": 12583086
+   },
+   {
+    "song": "Everything Is Love",
+    "artist": "AHOF",
+    "net": 1063815,
+    "gross": 4835525
+   },
+   {
+    "song": "Breathe",
+    "artist": "Marlon Hoffstadt",
+    "net": 1019992,
+    "gross": 5099962
+   },
+   {
+    "song": "Mismatch",
+    "artist": "&TEAM",
+    "net": 303910,
+    "gross": 14611097
+   }
+  ],
+  "byYear": {
+   "2025": 5,
+   "2026": 16
+  }
+ },
+ "Grace Bridie": {
+  "name": "Grace Bridie",
+  "songs": 9,
+  "releases": 3,
+  "upcoming": 2,
+  "holds": 0,
+  "cuts": 4,
+  "grossStreams": 1665247,
+  "netStreams": 473900,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 199462,
+  "lumStreamsNet": 86157,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.4232,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Grace Bridie",
+    "n": 9
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Playground",
+    "artist": "Grace Bridie",
+    "net": 283308,
+    "gross": 1259149
+   },
+   {
+    "song": "Love You From A Distance",
+    "artist": "Grace Bridie",
+    "net": 142503,
+    "gross": 213744
+   },
+   {
+    "song": "Afterglow",
+    "artist": "Grace Bridie",
+    "net": 48088,
+    "gross": 192354
+   }
+  ],
+  "byYear": {
+   "2025": 1,
+   "2026": 3
+  }
+ },
+ "Zack Hall": {
+  "name": "Zack Hall",
+  "songs": 4,
+  "releases": 1,
+  "upcoming": 1,
+  "holds": 0,
+  "cuts": 2,
+  "grossStreams": 2490658,
+  "netStreams": 684930,
+  "grossSpins": 212,
+  "netSpins": 58,
+  "lumStreams": 9233766,
+  "lumStreamsNet": 2539285,
+  "lumSpins": 30,
+  "lumSpinsNet": 8,
+  "avgShare": 0.4021,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Bec O'Malley",
+    "n": 2
+   },
+   {
+    "artist": "Grace Bridie",
+    "n": 1
+   },
+   {
+    "artist": "Nate Smith",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Find Me In A Bar",
+    "artist": "Nate Smith",
+    "net": 684930,
+    "gross": 2490658
+   }
+  ],
+  "byYear": {
+   "2026": 1
+  }
+ },
+ "Jordan Cosmo": {
+  "name": "Jordan Cosmo",
+  "songs": 76,
+  "releases": 68,
+  "upcoming": 3,
+  "holds": 0,
+  "cuts": 5,
+  "grossStreams": 440810334,
+  "netStreams": 227913575,
+  "grossSpins": 34565,
+  "netSpins": 14610,
+  "lumStreams": 45309727,
+  "lumStreamsNet": 19741433,
+  "lumSpins": 4198,
+  "lumSpinsNet": 737,
+  "avgShare": 0.3311,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "MIYA MIYA",
+    "n": 9
+   },
+   {
+    "artist": "Mathias Julin",
+    "n": 5
+   },
+   {
+    "artist": "Tommy Lyon",
+    "n": 5
+   },
+   {
+    "artist": "Fiaa Hamilton",
+    "n": 4
+   },
+   {
+    "artist": "CHINCHILLA",
+    "n": 4
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Little Girl Gone",
+    "artist": "CHINCHILLA",
+    "net": 102679550,
+    "gross": 228176779
+   },
+   {
+    "song": "Hear Me Say",
+    "artist": "Jonas Blue",
+    "net": 100973772,
+    "gross": 100973772
+   },
+   {
+    "song": "Lady In Red",
+    "artist": "Pedro Santos",
+    "net": 3453071,
+    "gross": 6906142
+   },
+   {
+    "song": "1:05",
+    "artist": "CHINCHILLA",
+    "net": 3242918,
+    "gross": 6485837
+   },
+   {
+    "song": "All Night Long",
+    "artist": "Jonas Blue",
+    "net": 2327228,
+    "gross": 31029708
+   }
+  ],
+  "byYear": {
+   "2019": 5,
+   "2020": 10,
+   "2021": 7,
+   "2022": 5,
+   "2023": 8,
+   "2024": 11,
+   "2025": 11,
+   "2026": 12
+  }
+ },
+ "Camylio": {
+  "name": "Camylio",
+  "songs": 50,
+  "releases": 47,
+  "upcoming": 3,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 332175144,
+  "netStreams": 158802752,
+  "grossSpins": 100371,
+  "netSpins": 24197,
+  "lumStreams": 26244989,
+  "lumStreamsNet": 12500925,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.4652,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Camylio",
+    "n": 39
+   },
+   {
+    "artist": "Zach Hood",
+    "n": 4
+   },
+   {
+    "artist": "Marc Benjamin",
+    "n": 1
+   },
+   {
+    "artist": "Bryant Barnes",
+    "n": 1
+   },
+   {
+    "artist": "GATTÜSO",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Sometimes",
+    "artist": "Camylio",
+    "net": 26152705,
+    "gross": 26152705
+   },
+   {
+    "song": "High, High, High",
+    "artist": "Camylio",
+    "net": 24118895,
+    "gross": 24118895
+   },
+   {
+    "song": "I Tried",
+    "artist": "Camylio",
+    "net": 17091101,
+    "gross": 34182202
+   },
+   {
+    "song": "Monsters",
+    "artist": "Camylio",
+    "net": 14399440,
+    "gross": 33881036
+   },
+   {
+    "song": "Love and Hate",
+    "artist": "Camylio",
+    "net": 9881377,
+    "gross": 29638205
+   }
+  ],
+  "byYear": {
+   "2021": 8,
+   "2022": 5,
+   "2023": 10,
+   "2024": 12,
+   "2025": 2,
+   "2026": 13
+  }
+ },
+ "Will Jay": {
+  "name": "Will Jay",
+  "songs": 4,
+  "releases": 4,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 4109480,
+  "netStreams": 3435256,
+  "grossSpins": 3,
+  "netSpins": 2,
+  "lumStreams": 786004,
+  "lumStreamsNet": 632087,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.5372,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "RE:WIND",
+    "n": 1
+   },
+   {
+    "artist": "YiiiNKA",
+    "n": 1
+   },
+   {
+    "artist": "Spencer Sutherland",
+    "n": 1
+   },
+   {
+    "artist": "&TEAM",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Accelerate",
+    "artist": "&TEAM",
+    "net": 3345514,
+    "gross": 3865859
+   },
+   {
+    "song": "Treading Water",
+    "artist": "RE:WIND",
+    "net": 34999,
+    "gross": 49999
+   },
+   {
+    "song": "still love",
+    "artist": "YiiiNKA",
+    "net": 29409,
+    "gross": 117637
+   },
+   {
+    "song": "Cheers",
+    "artist": "Spencer Sutherland",
+    "net": 25333,
+    "gross": 75985
+   }
+  ],
+  "byYear": {
+   "2026": 3
+  }
+ },
+ "Nick Gale": {
+  "name": "Nick Gale",
+  "songs": 44,
+  "releases": 34,
+  "upcoming": 2,
+  "holds": 5,
+  "cuts": 3,
+  "grossStreams": 1051972688,
+  "netStreams": 6134607,
+  "grossSpins": 426633,
+  "netSpins": 35744,
+  "lumStreams": 294800526,
+  "lumStreamsNet": 12287,
+  "lumSpins": 139108,
+  "lumSpinsNet": 0,
+  "avgShare": 0.005,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Marshmello",
+    "n": 5
+   },
+   {
+    "artist": "Duffy",
+    "n": 4
+   },
+   {
+    "artist": "Gigi Moss",
+    "n": 3
+   },
+   {
+    "artist": "Chung Ha",
+    "n": 2
+   },
+   {
+    "artist": "Digital Farm Animals",
+    "n": 2
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Number 1",
+    "artist": "Nico Santos",
+    "net": 6134607,
+    "gross": 27884579
+   },
+   {
+    "song": "The Dog That Caught The Rabbit",
+    "artist": "Gigi Moss",
+    "net": 0,
+    "gross": 43497
+   },
+   {
+    "song": "That's Not Fair",
+    "artist": "The Paradox",
+    "net": 0,
+    "gross": 563784
+   },
+   {
+    "song": "Criminal",
+    "artist": "Gigi Moss",
+    "net": 0,
+    "gross": 969018
+   },
+   {
+    "song": "Nothing Without Your Love",
+    "artist": "JIN",
+    "net": 0,
+    "gross": 82122041
+   }
+  ],
+  "byYear": {
+   "2023": 6,
+   "2024": 8,
+   "2025": 12,
+   "2026": 9
+  }
+ },
+ "Derek George": {
+  "name": "Derek George",
+  "songs": 115,
+  "releases": 26,
+  "upcoming": 5,
+  "holds": 74,
+  "cuts": 10,
+  "grossStreams": 72674071,
+  "netStreams": 45362930,
+  "grossSpins": 265552,
+  "netSpins": 159545,
+  "lumStreams": 133978814,
+  "lumStreamsNet": 76960876,
+  "lumSpins": 169573,
+  "lumSpinsNet": 93726,
+  "avgShare": 0.7021,
+  "avgHoldDays": 225,
+  "maxHoldDays": 988,
+  "topArtists": [
+   {
+    "artist": "Scotty McCreery",
+    "n": 48
+   },
+   {
+    "artist": "Emily Ann Roberts",
+    "n": 14
+   },
+   {
+    "artist": "Cole Goodwin",
+    "n": 8
+   },
+   {
+    "artist": "Callie Prince",
+    "n": 7
+   },
+   {
+    "artist": "Jake Worthington",
+    "n": 7
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Bottle Rockets (Hold My Hand)",
+    "artist": "Scotty McCreery",
+    "net": 26833733,
+    "gross": 49200098
+   },
+   {
+    "song": "Fall of Summer",
+    "artist": "Scotty McCreery",
+    "net": 5691050,
+    "gross": 7113813
+   },
+   {
+    "song": "Feel Like The Holidays",
+    "artist": "Scotty McCreery",
+    "net": 2618314,
+    "gross": 2618314
+   },
+   {
+    "song": "Red Letter Blueprint",
+    "artist": "Scotty McCreery",
+    "net": 1143920,
+    "gross": 1429901
+   },
+   {
+    "song": "Swim Up Bar",
+    "artist": "Scotty McCreery",
+    "net": 1089397,
+    "gross": 1307172
+   }
+  ],
+  "byYear": {
+   "2023": 4,
+   "2024": 7,
+   "2025": 13,
+   "2026": 19
+  }
+ },
+ "Joe Bryson": {
+  "name": "Joe Bryson",
+  "songs": 53,
+  "releases": 44,
+  "upcoming": 2,
+  "holds": 7,
+  "cuts": 0,
+  "grossStreams": 4562692,
+  "netStreams": 1902134,
+  "grossSpins": 1,
+  "netSpins": 0,
+  "lumStreams": 2452086,
+  "lumStreamsNet": 1178770,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.4497,
+  "avgHoldDays": 231,
+  "maxHoldDays": 384,
+  "topArtists": [
+   {
+    "artist": "Joe Bryson",
+    "n": 31
+   },
+   {
+    "artist": "Colleen McKenna",
+    "n": 3
+   },
+   {
+    "artist": "Jasper Charles",
+    "n": 3
+   },
+   {
+    "artist": "Liam Coleman",
+    "n": 3
+   },
+   {
+    "artist": "Bobby McClendon",
+    "n": 3
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "She Don't Really Miss Me",
+    "artist": "Joe Bryson",
+    "net": 704070,
+    "gross": 2111788
+   },
+   {
+    "song": "Bloody Nails",
+    "artist": "Joe Bryson",
+    "net": 293750,
+    "gross": 587501
+   },
+   {
+    "song": "Wild Magnolia",
+    "artist": "Joe Bryson",
+    "net": 168581,
+    "gross": 505644
+   },
+   {
+    "song": "Hey Hey Mama",
+    "artist": "Joe Bryson",
+    "net": 164491,
+    "gross": 164491
+   },
+   {
+    "song": "World Burns Down",
+    "artist": "Jasper Charles",
+    "net": 74618,
+    "gross": 149237
+   }
+  ],
+  "byYear": {
+   "2018": 2,
+   "2020": 1,
+   "2021": 2,
+   "2022": 5,
+   "2023": 3,
+   "2024": 10,
+   "2025": 9,
+   "2026": 12,
+   "2027": 2
+  }
+ },
+ "Marc Tinez": {
+  "name": "Marc Tinez",
+  "songs": 34,
+  "releases": 34,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 323216,
+  "netStreams": 163017,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 2508,
+  "lumStreamsNet": 1638,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.533,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Marc Tinez",
+    "n": 33
+   },
+   {
+    "artist": "Groove 2070",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Alma De Chico",
+    "artist": "Marc Tinez",
+    "net": 113588,
+    "gross": 227177
+   },
+   {
+    "song": "Under Your Control",
+    "artist": "Marc Tinez",
+    "net": 7689,
+    "gross": 15378
+   },
+   {
+    "song": "Nada Me Vale",
+    "artist": "Marc Tinez",
+    "net": 7046,
+    "gross": 14093
+   },
+   {
+    "song": "Desde Que Me Fui",
+    "artist": "Marc Tinez",
+    "net": 5793,
+    "gross": 11587
+   },
+   {
+    "song": "Dime Que No",
+    "artist": "Marc Tinez",
+    "net": 5463,
+    "gross": 10926
+   }
+  ],
+  "byYear": {
+   "2019": 3,
+   "2020": 6,
+   "2021": 6,
+   "2022": 3,
+   "2023": 1,
+   "2024": 6,
+   "2025": 4,
+   "2026": 5
+  }
+ },
+ "blckatom": {
+  "name": "blckatom",
+  "songs": 8,
+  "releases": 8,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 21529011,
+  "netStreams": 1343356,
+  "grossSpins": 640,
+  "netSpins": 38,
+  "lumStreams": 2211921,
+  "lumStreamsNet": 168443,
+  "lumSpins": 27,
+  "lumSpinsNet": 1,
+  "avgShare": 0.542,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Delf",
+    "n": 3
+   },
+   {
+    "artist": "blckatom",
+    "n": 2
+   },
+   {
+    "artist": "Marc Tinez",
+    "n": 1
+   },
+   {
+    "artist": "Lonnie",
+    "n": 1
+   },
+   {
+    "artist": "Chris Brown",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Show It",
+    "artist": "Chris Brown",
+    "net": 1284901,
+    "gross": 21415023
+   },
+   {
+    "song": "Give Up On Us",
+    "artist": "Lonnie",
+    "net": 49646,
+    "gross": 74545
+   },
+   {
+    "song": "Delicious",
+    "artist": "Delf",
+    "net": 6484,
+    "gross": 32421
+   },
+   {
+    "song": "Automatic",
+    "artist": "Marc Tinez",
+    "net": 1429,
+    "gross": 1429
+   },
+   {
+    "song": "Off My Mind",
+    "artist": "Delf",
+    "net": 894,
+    "gross": 5593
+   }
+  ],
+  "byYear": {
+   "2022": 2,
+   "2024": 4,
+   "2026": 2
+  }
+ },
+ "Jamie Moore": {
+  "name": "Jamie Moore",
+  "songs": 13,
+  "releases": 5,
+  "upcoming": 1,
+  "holds": 7,
+  "cuts": 0,
+  "grossStreams": 3254789,
+  "netStreams": 1244916,
+  "grossSpins": 831,
+  "netSpins": 345,
+  "lumStreams": 7021292,
+  "lumStreamsNet": 2485797,
+  "lumSpins": 281,
+  "lumSpinsNet": 135,
+  "avgShare": 0.3603,
+  "avgHoldDays": 126,
+  "maxHoldDays": 222,
+  "topArtists": [
+   {
+    "artist": "Mackenzie Carpenter",
+    "n": 4
+   },
+   {
+    "artist": "Midland",
+    "n": 3
+   },
+   {
+    "artist": "Dillon Carmichael",
+    "n": 1
+   },
+   {
+    "artist": "Timothy Wayne",
+    "n": 1
+   },
+   {
+    "artist": "Maddie & Tae",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Drunk Cigs",
+    "artist": "Mackenzie Carpenter",
+    "net": 383728,
+    "gross": 1151302
+   },
+   {
+    "song": "Drunk Girls in Bathrooms",
+    "artist": "Maddie & Tae",
+    "net": 356987,
+    "gross": 713975
+   },
+   {
+    "song": "Drunk Enough",
+    "artist": "Midland",
+    "net": 313644,
+    "gross": 627289
+   },
+   {
+    "song": "I Kinda Want Your Man",
+    "artist": "Mackenzie Carpenter",
+    "net": 190555,
+    "gross": 762223
+   }
+  ],
+  "byYear": {
+   "2025": 2,
+   "2026": 4
+  }
+ },
+ "Jenevieve": {
+  "name": "Jenevieve",
+  "songs": 47,
+  "releases": 47,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 352245687,
+  "netStreams": 50457865,
+  "grossSpins": 16795,
+  "netSpins": 2492,
+  "lumStreams": 50125631,
+  "lumStreamsNet": 7600102,
+  "lumSpins": 59558,
+  "lumSpinsNet": 5742,
+  "avgShare": 0.1595,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Jenevieve",
+    "n": 41
+   },
+   {
+    "artist": "Babyface",
+    "n": 1
+   },
+   {
+    "artist": "Magnus Ferrell",
+    "n": 1
+   },
+   {
+    "artist": "Ghostface Killah",
+    "n": 1
+   },
+   {
+    "artist": "Travis Taylor",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Baby Powder (Solo Version)",
+    "artist": "Jenevieve",
+    "net": 20742491,
+    "gross": 165939933
+   },
+   {
+    "song": "Resume",
+    "artist": "Jenevieve",
+    "net": 6896110,
+    "gross": 45974071
+   },
+   {
+    "song": "Love Quotes",
+    "artist": "Jenevieve",
+    "net": 3248632,
+    "gross": 21657549
+   },
+   {
+    "song": "Rendezvous",
+    "artist": "Jenevieve",
+    "net": 2913517,
+    "gross": 8741426
+   },
+   {
+    "song": "Candy Lies",
+    "artist": "Jenevieve",
+    "net": 2775862,
+    "gross": 11103449
+   }
+  ],
+  "byYear": {
+   "2019": 1,
+   "2021": 13,
+   "2022": 11,
+   "2025": 14,
+   "2026": 8
+  }
+ },
+ "Tkay Maidza": {
+  "name": "Tkay Maidza",
+  "songs": 6,
+  "releases": 5,
+  "upcoming": 1,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 4561145,
+  "netStreams": 1245464,
+  "grossSpins": 887,
+  "netSpins": 235,
+  "lumStreams": 2388963,
+  "lumStreamsNet": 649195,
+  "lumSpins": 17,
+  "lumSpinsNet": 3,
+  "avgShare": 0.2827,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Tkay Maidza",
+    "n": 4
+   },
+   {
+    "artist": "Jenevieve",
+    "n": 1
+   },
+   {
+    "artist": "Snakehips",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Bellafonte",
+    "artist": "Jenevieve",
+    "net": 450550,
+    "gross": 1287287
+   },
+   {
+    "song": "Romanticize",
+    "artist": "Tkay Maidza",
+    "net": 290483,
+    "gross": 1106603
+   },
+   {
+    "song": "Must Be",
+    "artist": "Tkay Maidza",
+    "net": 223631,
+    "gross": 894527
+   },
+   {
+    "song": "PLZ HOLD",
+    "artist": "Snakehips",
+    "net": 202039,
+    "gross": 1010197
+   },
+   {
+    "song": "Pressed",
+    "artist": "Tkay Maidza",
+    "net": 78759,
+    "gross": 262531
+   }
+  ],
+  "byYear": {
+   "2026": 5
+  }
+ },
+ "Sara Boe": {
+  "name": "Sara Boe",
+  "songs": 13,
+  "releases": 9,
+  "upcoming": 2,
+  "holds": 2,
+  "cuts": 0,
+  "grossStreams": 54463364,
+  "netStreams": 11685451,
+  "grossSpins": 162869,
+  "netSpins": 35851,
+  "lumStreams": 8259444,
+  "lumStreamsNet": 1861116,
+  "lumSpins": 3,
+  "lumSpinsNet": 0,
+  "avgShare": 0.2406,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Matt Hansen",
+    "n": 3
+   },
+   {
+    "artist": "Miss Monique",
+    "n": 1
+   },
+   {
+    "artist": "ITZY",
+    "n": 1
+   },
+   {
+    "artist": "Nico Santos",
+    "n": 1
+   },
+   {
+    "artist": "Bea",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Number 1",
+    "artist": "Nico Santos",
+    "net": 6134607,
+    "gross": 27884579
+   },
+   {
+    "song": "Forever Again",
+    "artist": "Matt Hansen",
+    "net": 2390362,
+    "gross": 14347912
+   },
+   {
+    "song": "Compass",
+    "artist": "Matt Hansen",
+    "net": 2000188,
+    "gross": 8000755
+   },
+   {
+    "song": "Housekeeping",
+    "artist": "Ally Salort",
+    "net": 267773,
+    "gross": 803402
+   },
+   {
+    "song": "Peter Pan Syndrome",
+    "artist": "Bea",
+    "net": 258926,
+    "gross": 776858
+   }
+  ],
+  "byYear": {
+   "2023": 1,
+   "2025": 3,
+   "2026": 5
+  }
+ },
+ "Monty Criswell": {
+  "name": "Monty Criswell",
+  "songs": 108,
+  "releases": 23,
+  "upcoming": 5,
+  "holds": 70,
+  "cuts": 10,
+  "grossStreams": 95948084,
+  "netStreams": 52076071,
+  "grossSpins": 324997,
+  "netSpins": 179292,
+  "lumStreams": 190217804,
+  "lumStreamsNet": 95200135,
+  "lumSpins": 275613,
+  "lumSpinsNet": 129079,
+  "avgShare": 0.6693,
+  "avgHoldDays": 352,
+  "maxHoldDays": 1036,
+  "topArtists": [
+   {
+    "artist": "Scotty McCreery",
+    "n": 44
+   },
+   {
+    "artist": "Cole Goodwin",
+    "n": 8
+   },
+   {
+    "artist": "Parker McCollum",
+    "n": 8
+   },
+   {
+    "artist": "Jake Worthington",
+    "n": 7
+   },
+   {
+    "artist": "Chase Bryant",
+    "n": 5
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Bottle Rockets (Hold My Hand)",
+    "artist": "Scotty McCreery",
+    "net": 26833733,
+    "gross": 49200098
+   },
+   {
+    "song": "Killin' Me",
+    "artist": "Parker McCollum",
+    "net": 8414988,
+    "gross": 25239917
+   },
+   {
+    "song": "Fall of Summer",
+    "artist": "Scotty McCreery",
+    "net": 5691050,
+    "gross": 7113813
+   },
+   {
+    "song": "Feel Like The Holidays",
+    "artist": "Scotty McCreery",
+    "net": 2618314,
+    "gross": 2618314
+   },
+   {
+    "song": "Red Letter Blueprint",
+    "artist": "Scotty McCreery",
+    "net": 1143920,
+    "gross": 1429901
+   }
+  ],
+  "byYear": {
+   "2023": 2,
+   "2024": 8,
+   "2025": 11,
+   "2026": 18
+  }
+ },
+ "Cale Dodds": {
+  "name": "Cale Dodds",
+  "songs": 83,
+  "releases": 52,
+  "upcoming": 3,
+  "holds": 23,
+  "cuts": 5,
+  "grossStreams": 15634224,
+  "netStreams": 6158690,
+  "grossSpins": 2367,
+  "netSpins": 1070,
+  "lumStreams": 13439411,
+  "lumStreamsNet": 4406462,
+  "lumSpins": 750,
+  "lumSpinsNet": 218,
+  "avgShare": 0.5044,
+  "avgHoldDays": 249,
+  "maxHoldDays": 803,
+  "topArtists": [
+   {
+    "artist": "First Time Thieves",
+    "n": 18
+   },
+   {
+    "artist": "Cale Dodds",
+    "n": 9
+   },
+   {
+    "artist": "Timmy McKeever",
+    "n": 6
+   },
+   {
+    "artist": "Florida Georgia Line",
+    "n": 5
+   },
+   {
+    "artist": "Jesse Murphy",
+    "n": 3
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Liquor Talkin'",
+    "artist": "Don Louis",
+    "net": 2318090,
+    "gross": 6954966
+   },
+   {
+    "song": "Can't Pass The Bar",
+    "artist": "Scotty McCreery",
+    "net": 1422983,
+    "gross": 1897311
+   },
+   {
+    "song": "All Dogs Go To Heaven",
+    "artist": "Chris Young",
+    "net": 531720,
+    "gross": 1594842
+   },
+   {
+    "song": "Don't Break Itself",
+    "artist": "Clayton Mullen",
+    "net": 414822,
+    "gross": 622202
+   },
+   {
+    "song": "Vodka Soda",
+    "artist": "408",
+    "net": 202030,
+    "gross": 448957
+   }
+  ],
+  "byYear": {
+   "2022": 2,
+   "2023": 5,
+   "2024": 20,
+   "2025": 21,
+   "2026": 11
+  }
+ },
+ "Ryan Beaver": {
+  "name": "Ryan Beaver",
+  "songs": 100,
+  "releases": 50,
+  "upcoming": 6,
+  "holds": 41,
+  "cuts": 3,
+  "grossStreams": 220549824,
+  "netStreams": 65233536,
+  "grossSpins": 11135,
+  "netSpins": 3515,
+  "lumStreams": 235928975,
+  "lumStreamsNet": 67475644,
+  "lumSpins": 2821,
+  "lumSpinsNet": 925,
+  "avgShare": 0.3919,
+  "avgHoldDays": 307,
+  "maxHoldDays": 1007,
+  "topArtists": [
+   {
+    "artist": "Emily Ann Roberts",
+    "n": 23
+   },
+   {
+    "artist": "Hudson Westbrook",
+    "n": 11
+   },
+   {
+    "artist": "Brooks & Dunn",
+    "n": 5
+   },
+   {
+    "artist": "Warren Zeiders",
+    "n": 5
+   },
+   {
+    "artist": "Max McNown",
+    "n": 4
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Mine Tomorrow",
+    "artist": "Hudson Westbrook",
+    "net": 11829733,
+    "gross": 35492749
+   },
+   {
+    "song": "Pray Your Name",
+    "artist": "Hudson Westbrook",
+    "net": 7424925,
+    "gross": 22277004
+   },
+   {
+    "song": "Heart They Didn't Break",
+    "artist": "Maddie & Tae",
+    "net": 7396739,
+    "gross": 22185780
+   },
+   {
+    "song": "Funny Seeing You Here",
+    "artist": "Hudson Westbrook",
+    "net": 4826288,
+    "gross": 19305152
+   },
+   {
+    "song": "Fight Like Hell",
+    "artist": "Warren Zeiders",
+    "net": 4407495,
+    "gross": 17629982
+   }
+  ],
+  "byYear": {
+   "2023": 5,
+   "2024": 11,
+   "2025": 16,
+   "2026": 25
   }
  },
  "Michael Hardy": {
   "name": "Michael Hardy",
-  "songs": 108,
-  "releases": 90,
-  "upcoming": 6,
-  "holds": 7,
-  "cuts": 5,
-  "grossStreams": 3310246248,
-  "netStreams": 732050547,
-  "grossSpins": 2396681,
-  "netSpins": 543410,
-  "lumStreams": 2392608732,
-  "lumStreamsNet": 544674080,
-  "lumSpins": 1668527,
-  "lumSpinsNet": 351384,
-  "avgShare": 0.2927,
-  "avgHoldDays": 95,
-  "maxHoldDays": 190,
+  "songs": 112,
+  "releases": 91,
+  "upcoming": 15,
+  "holds": 3,
+  "cuts": 3,
+  "grossStreams": 3377618705,
+  "netStreams": 747821937,
+  "grossSpins": 2394272,
+  "netSpins": 542569,
+  "lumStreams": 2394945883,
+  "lumStreamsNet": 547388690,
+  "lumSpins": 1736651,
+  "lumSpinsNet": 378734,
+  "avgShare": 0.2926,
+  "avgHoldDays": 154,
+  "maxHoldDays": 222,
   "topArtists": [
    {
     "artist": "HARDY",
-    "n": 35
+    "n": 39
    },
    {
     "artist": "Morgan Wallen",
@@ -109,32 +1627,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "One Beer",
     "artist": "HARDY",
-    "net": 88128381,
-    "gross": 352372576
-   },
-   {
-    "song": "I Got Better",
-    "artist": "Morgan Wallen",
-    "net": 79103222,
-    "gross": 474524432
+    "net": 88565427,
+    "gross": 354120063
    },
    {
     "song": "Be Her",
     "artist": "Ella Langley",
-    "net": 76429333,
-    "gross": 305717334
+    "net": 83037670,
+    "gross": 332150681
+   },
+   {
+    "song": "I Got Better",
+    "artist": "Morgan Wallen",
+    "net": 81989614,
+    "gross": 491839319
    },
    {
     "song": "I Wrote The Book",
     "artist": "Morgan Wallen",
-    "net": 52100682,
-    "gross": 208402728
+    "net": 52461965,
+    "gross": 209847862
    },
    {
     "song": "Wait In The Truck",
     "artist": "HARDY",
-    "net": 50033554,
-    "gross": 222371354
+    "net": 50557162,
+    "gross": 224698501
    }
   ],
   "byYear": {
@@ -149,166 +1667,539 @@ window.LYRIC_WRITERS = {
    "2027": 1
   }
  },
- "David Garcia": {
-  "name": "David Garcia",
-  "songs": 75,
-  "releases": 43,
-  "upcoming": 7,
-  "holds": 21,
-  "cuts": 4,
-  "grossStreams": 362586533,
-  "netStreams": 129100526,
-  "grossSpins": 453560,
-  "netSpins": 150513,
-  "lumStreams": 266967561,
-  "lumStreamsNet": 97734983,
-  "lumSpins": 89439,
-  "lumSpinsNet": 25840,
-  "avgShare": 0.3771,
-  "avgHoldDays": 574,
-  "maxHoldDays": 982,
+ "Connor McCutcheon": {
+  "name": "Connor McCutcheon",
+  "songs": 51,
+  "releases": 31,
+  "upcoming": 0,
+  "holds": 14,
+  "cuts": 6,
+  "grossStreams": 10843867,
+  "netStreams": 3615248,
+  "grossSpins": 29,
+  "netSpins": 8,
+  "lumStreams": 7249661,
+  "lumStreamsNet": 1864728,
+  "lumSpins": 10,
+  "lumSpinsNet": 2,
+  "avgShare": 0.3693,
+  "avgHoldDays": 199,
+  "maxHoldDays": 957,
   "topArtists": [
    {
-    "artist": "HARDY",
-    "n": 11
+    "artist": "Connor McCutcheon",
+    "n": 21
    },
    {
-    "artist": "Priscilla Block",
-    "n": 10
+    "artist": "Blake Proehl",
+    "n": 18
    },
    {
-    "artist": "Morgan Wallen",
-    "n": 5
+    "artist": "Midnight Til Morning",
+    "n": 1
    },
    {
-    "artist": "ATLUS",
-    "n": 4
+    "artist": "Ashley Walls",
+    "n": 1
    },
    {
-    "artist": "Jelly Roll",
-    "n": 4
+    "artist": "Tyler Nance",
+    "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Jim Bob",
-    "artist": "HARDY",
-    "net": 18224016,
-    "gross": 36448032
+    "song": "Ways Away",
+    "artist": "Tyler Nance",
+    "net": 525603,
+    "gross": 2102413
    },
    {
-    "song": "If You Were Mine",
-    "artist": "Morgan Wallen",
-    "net": 18070630,
-    "gross": 72282523
+    "song": "Top Of The Hill",
+    "artist": "Connor McCutcheon",
+    "net": 367447,
+    "gross": 551144
    },
    {
-    "song": "Church",
-    "artist": "Jelly Roll",
-    "net": 13587433,
-    "gross": 23290082
+    "song": "Girlfriend's Got A Boyfriend",
+    "artist": "Cole Goodwin",
+    "net": 355056,
+    "gross": 1065276
    },
    {
-    "song": "Back Then Right Now",
-    "artist": "Tyler Hubbard",
-    "net": 13581491,
-    "gross": 54325965
+    "song": "She Got It",
+    "artist": "Blake Proehl",
+    "net": 316017,
+    "gross": 1895727
    },
    {
-    "song": "See You Next Summer",
-    "artist": "Brian Kelley",
-    "net": 13024315,
-    "gross": 22324847
+    "song": "Whiskey's Already Workin'",
+    "artist": "Connor McCutcheon",
+    "net": 306412,
+    "gross": 306412
    }
   ],
   "byYear": {
-   "2021": 1,
-   "2022": 2,
-   "2023": 3,
-   "2024": 14,
-   "2025": 18,
-   "2026": 15,
-   "2027": 1
+   "2023": 2,
+   "2024": 7,
+   "2025": 15,
+   "2026": 13
   }
  },
- "Jeremy Bussey": {
-  "name": "Jeremy Bussey",
-  "songs": 52,
-  "releases": 20,
-  "upcoming": 3,
+ "Jessica Cayne": {
+  "name": "Jessica Cayne",
+  "songs": 72,
+  "releases": 46,
+  "upcoming": 2,
   "holds": 21,
-  "cuts": 8,
-  "grossStreams": 56576465,
-  "netStreams": 33433103,
-  "grossSpins": 205174,
-  "netSpins": 111950,
-  "lumStreams": 128572395,
-  "lumStreamsNet": 72242338,
-  "lumSpins": 196665,
-  "lumSpinsNet": 107719,
-  "avgShare": 0.72,
-  "avgHoldDays": 223,
-  "maxHoldDays": 844,
+  "cuts": 3,
+  "grossStreams": 19292909,
+  "netStreams": 8203124,
+  "grossSpins": 3379,
+  "netSpins": 1689,
+  "lumStreams": 6496890,
+  "lumStreamsNet": 2792667,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.4877,
+  "avgHoldDays": 377,
+  "maxHoldDays": 907,
+  "topArtists": [
+   {
+    "artist": "Jess Moskaluke",
+    "n": 7
+   },
+   {
+    "artist": "Haven Madison",
+    "n": 6
+   },
+   {
+    "artist": "Grace Asbury",
+    "n": 4
+   },
+   {
+    "artist": "Mike Parker",
+    "n": 3
+   },
+   {
+    "artist": "Kelsey Parks",
+    "n": 3
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "On The Fence",
+    "artist": "Gowa Gibbs",
+    "net": 1471436,
+    "gross": 2207044
+   },
+   {
+    "song": "The Whiskey's Gone",
+    "artist": "Alli Walker",
+    "net": 1291756,
+    "gross": 3874494
+   },
+   {
+    "song": "Talking Bout Tonight",
+    "artist": "The Kruse Brothers",
+    "net": 991374,
+    "gross": 1982748
+   },
+   {
+    "song": "Take It As A Blessing",
+    "artist": "Jordana Bryant",
+    "net": 463910,
+    "gross": 695831
+   },
+   {
+    "song": "Chasing After You",
+    "artist": "Kelsey Parks",
+    "net": 349921,
+    "gross": 1399686
+   }
+  ],
+  "byYear": {
+   "2023": 2,
+   "2024": 8,
+   "2025": 28,
+   "2026": 12
+  }
+ },
+ "Volta": {
+  "name": "Volta",
+  "songs": 11,
+  "releases": 10,
+  "upcoming": 1,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 307810261,
+  "netStreams": 51039596,
+  "grossSpins": 13395,
+  "netSpins": 1637,
+  "lumStreams": 164426416,
+  "lumStreamsNet": 32803583,
+  "lumSpins": 4579,
+  "lumSpinsNet": 714,
+  "avgShare": 0.1498,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Baby Keem",
+    "n": 5
+   },
+   {
+    "artist": "YEONJUN",
+    "n": 1
+   },
+   {
+    "artist": "LE SERRAFIM",
+    "n": 1
+   },
+   {
+    "artist": "JENNIE",
+    "n": 1
+   },
+   {
+    "artist": "LISA",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "House Money",
+    "artist": "Baby Keem",
+    "net": 23324774,
+    "gross": 35340568
+   },
+   {
+    "song": "SaWaDiKa",
+    "artist": "LISA",
+    "net": 16507474,
+    "gross": 132059793
+   },
+   {
+    "song": "Heaven",
+    "artist": "JENNIE",
+    "net": 3363630,
+    "gross": 29898942
+   },
+   {
+    "song": "Highway 95 pt.2",
+    "artist": "Baby Keem",
+    "net": 2071278,
+    "gross": 19503562
+   },
+   {
+    "song": "Baby Wassup?",
+    "artist": "YEONJUN",
+    "net": 1966457,
+    "gross": 8975161
+   }
+  ],
+  "byYear": {
+   "2026": 10
+  }
+ },
+ "Melodie Wagner": {
+  "name": "Melodie Wagner",
+  "songs": 49,
+  "releases": 33,
+  "upcoming": 5,
+  "holds": 7,
+  "cuts": 4,
+  "grossStreams": 79188851,
+  "netStreams": 23516594,
+  "grossSpins": 12942,
+  "netSpins": 2818,
+  "lumStreams": 19774709,
+  "lumStreamsNet": 5669816,
+  "lumSpins": 12754,
+  "lumSpinsNet": 3720,
+  "avgShare": 0.2991,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Lotusgirl3000",
+    "n": 4
+   },
+   {
+    "artist": "Marlon Hoffstadt",
+    "n": 2
+   },
+   {
+    "artist": "KC Lights",
+    "n": 2
+   },
+   {
+    "artist": "Alle Farben",
+    "n": 2
+   },
+   {
+    "artist": "Hyzteria",
+    "n": 2
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Afters",
+    "artist": "BL3SS",
+    "net": 6256056,
+    "gross": 19753890
+   },
+   {
+    "song": "For My Good",
+    "artist": "Maverick City Music",
+    "net": 5236597,
+    "gross": 15706651
+   },
+   {
+    "song": "Watching Over You",
+    "artist": "Nu Aspect",
+    "net": 3260565,
+    "gross": 9782675
+   },
+   {
+    "song": "Like A Child",
+    "artist": "Armin Van Buuren",
+    "net": 2101544,
+    "gross": 5604118
+   },
+   {
+    "song": "Sleep Talking",
+    "artist": "Beyond",
+    "net": 1677251,
+    "gross": 8386255
+   }
+  ],
+  "byYear": {
+   "2023": 2,
+   "2024": 5,
+   "2025": 11,
+   "2026": 15
+  }
+ },
+ "Zach Beeken": {
+  "name": "Zach Beeken",
+  "songs": 19,
+  "releases": 3,
+  "upcoming": 7,
+  "holds": 7,
+  "cuts": 2,
+  "grossStreams": 1288392,
+  "netStreams": 274014,
+  "grossSpins": 1613,
+  "netSpins": 268,
+  "lumStreams": 1011771,
+  "lumStreamsNet": 240337,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.2298,
+  "avgHoldDays": 324,
+  "maxHoldDays": 426,
+  "topArtists": [
+   {
+    "artist": "Restless Road",
+    "n": 15
+   },
+   {
+    "artist": "ROTUNDO",
+    "n": 1
+   },
+   {
+    "artist": "Mike Parker",
+    "n": 1
+   },
+   {
+    "artist": "Preston Cooper",
+    "n": 1
+   },
+   {
+    "artist": "Sacha",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Forever Ago",
+    "artist": "Restless Road",
+    "net": 167271,
+    "gross": 669087
+   },
+   {
+    "song": "Shooting Star",
+    "artist": "Sacha",
+    "net": 85693,
+    "gross": 514056
+   },
+   {
+    "song": "This House Is A Wreck",
+    "artist": "ROTUNDO",
+    "net": 21049,
+    "gross": 105249
+   }
+  ],
+  "byYear": {
+   "2025": 3,
+   "2026": 9
+  }
+ },
+ "Sarah Defne Gray": {
+  "name": "Sarah Defne Gray",
+  "songs": 10,
+  "releases": 7,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 3,
+  "grossStreams": 1809145,
+  "netStreams": 1183499,
+  "grossSpins": 26,
+  "netSpins": 10,
+  "lumStreams": 718914,
+  "lumStreamsNet": 407921,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.4304,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Sarah Defne Gray",
+    "n": 6
+   },
+   {
+    "artist": "Gayathri Krishnan",
+    "n": 1
+   },
+   {
+    "artist": "Chloe Dalzell",
+    "n": 1
+   },
+   {
+    "artist": "GIRLSET",
+    "n": 1
+   },
+   {
+    "artist": "KARLEE GIRL",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "The Same Bitch!",
+    "artist": "Sarah Defne Gray",
+    "net": 721936,
+    "gross": 802152
+   },
+   {
+    "song": "Get Em Girls",
+    "artist": "KARLEE GIRL",
+    "net": 191184,
+    "gross": 477961
+   },
+   {
+    "song": "It's Finally Raining",
+    "artist": "Sarah Defne Gray",
+    "net": 119482,
+    "gross": 273103
+   },
+   {
+    "song": "Autumn is a Killer",
+    "artist": "Sarah Defne Gray",
+    "net": 108295,
+    "gross": 120328
+   },
+   {
+    "song": "Self Esteem",
+    "artist": "Gayathri Krishnan",
+    "net": 24848,
+    "gross": 74554
+   }
+  ],
+  "byYear": {
+   "2024": 1,
+   "2025": 2,
+   "2026": 4
+  }
+ },
+ "Frank Rogers": {
+  "name": "Frank Rogers",
+  "songs": 76,
+  "releases": 17,
+  "upcoming": 8,
+  "holds": 44,
+  "cuts": 7,
+  "grossStreams": 96187041,
+  "netStreams": 60878692,
+  "grossSpins": 418377,
+  "netSpins": 261652,
+  "lumStreams": 140203350,
+  "lumStreamsNet": 81954107,
+  "lumSpins": 180297,
+  "lumSpinsNet": 100913,
+  "avgShare": 0.7237,
+  "avgHoldDays": 157,
+  "maxHoldDays": 323,
   "topArtists": [
    {
     "artist": "Scotty McCreery",
-    "n": 24
+    "n": 41
    },
    {
-    "artist": "Josh Weathers",
-    "n": 2
+    "artist": "Emily Ann Roberts",
+    "n": 20
    },
    {
-    "artist": "Matt Koziol",
-    "n": 2
+    "artist": "Darius Rucker",
+    "n": 11
    },
    {
-    "artist": "Matt Stell",
-    "n": 2
+    "artist": "John Morgan",
+    "n": 1
    },
    {
-    "artist": "Ashley McBryde",
-    "n": 2
+    "artist": "Dan Smalley",
+    "n": 1
    }
   ],
   "topSongs": [
    {
     "song": "Bottle Rockets (Hold My Hand)",
     "artist": "Scotty McCreery",
-    "net": 26235827,
-    "gross": 48103827
+    "net": 26833733,
+    "gross": 49200098
+   },
+   {
+    "song": "Cab In A Solo",
+    "artist": "Scotty McCreery",
+    "net": 19672022,
+    "gross": 29506559
+   },
+   {
+    "song": "Fall of Summer",
+    "artist": "Scotty McCreery",
+    "net": 5691050,
+    "gross": 7113813
    },
    {
     "song": "Feel Like The Holidays",
     "artist": "Scotty McCreery",
-    "net": 2466764,
-    "gross": 2466764
+    "net": 2618314,
+    "gross": 2618314
    },
    {
-    "song": "Red Letter Blueprint",
+    "song": "Can't Pass The Bar",
     "artist": "Scotty McCreery",
-    "net": 1134353,
-    "gross": 1417942
-   },
-   {
-    "song": "Heaven And Back",
-    "artist": "Matt Stell",
-    "net": 744231,
-    "gross": 992308
-   },
-   {
-    "song": "Whiskey Said",
-    "artist": "Scotty McCreery",
-    "net": 591578,
-    "gross": 739473
+    "net": 1422983,
+    "gross": 1897311
    }
   ],
   "byYear": {
    "2023": 1,
-   "2024": 5,
-   "2025": 11,
-   "2026": 12,
-   "2027": 2
+   "2024": 6,
+   "2025": 8,
+   "2026": 17
   }
  },
  "Adam Wood": {
@@ -318,17 +2209,17 @@ window.LYRIC_WRITERS = {
   "upcoming": 4,
   "holds": 9,
   "cuts": 7,
-  "grossStreams": 6926024,
-  "netStreams": 2681478,
-  "grossSpins": 814,
-  "netSpins": 524,
-  "lumStreams": 5629089,
-  "lumStreamsNet": 2278948,
-  "lumSpins": 417,
-  "lumSpinsNet": 252,
+  "grossStreams": 7199525,
+  "netStreams": 2786620,
+  "grossSpins": 97,
+  "netSpins": 64,
+  "lumStreams": 5574411,
+  "lumStreamsNet": 2226533,
+  "lumSpins": 413,
+  "lumSpinsNet": 249,
   "avgShare": 0.4923,
-  "avgHoldDays": 311,
-  "maxHoldDays": 723,
+  "avgHoldDays": 343,
+  "maxHoldDays": 755,
   "topArtists": [
    {
     "artist": "Smithfield",
@@ -343,7 +2234,7 @@ window.LYRIC_WRITERS = {
     "n": 3
    },
    {
-    "artist": "Kameron Marlowe",
+    "artist": "Shane Profitt",
     "n": 2
    },
    {
@@ -355,32 +2246,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Think About Me",
     "artist": "Tyler Braden",
-    "net": 412820,
-    "gross": 1238213
+    "net": 420826,
+    "gross": 1262228
    },
    {
     "song": "Off The Map",
     "artist": "Dierks Bentley",
-    "net": 387106,
-    "gross": 580630
+    "net": 397748,
+    "gross": 596593
    },
    {
     "song": "Anything Anymore",
     "artist": "Stella Hennen",
-    "net": 332602,
-    "gross": 498879
+    "net": 340469,
+    "gross": 510679
    },
    {
     "song": "Not As I've Done",
     "artist": "Kasey Tyndall",
-    "net": 293237,
-    "gross": 439834
+    "net": 300635,
+    "gross": 450931
    },
    {
-    "song": "First Place",
-    "artist": "Elvie Shane",
-    "net": 197992,
-    "gross": 791970
+    "song": "Bourbon And The Bible",
+    "artist": "Kameron Marlowe",
+    "net": 199999,
+    "gross": 799998
    }
   ],
   "byYear": {
@@ -391,6 +2282,159 @@ window.LYRIC_WRITERS = {
    "2027": 2
   }
  },
+ "Kasey Tyndall": {
+  "name": "Kasey Tyndall",
+  "songs": 15,
+  "releases": 4,
+  "upcoming": 9,
+  "holds": 2,
+  "cuts": 0,
+  "grossStreams": 818313,
+  "netStreams": 238934,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 1677978,
+  "lumStreamsNet": 545182,
+  "lumSpins": 134,
+  "lumSpinsNet": 48,
+  "avgShare": 0.6145,
+  "avgHoldDays": 219,
+  "maxHoldDays": 277,
+  "topArtists": [
+   {
+    "artist": "Kasey Tyndall",
+    "n": 11
+   },
+   {
+    "artist": "Lainey Wilson",
+    "n": 1
+   },
+   {
+    "artist": "Kylie Morgan",
+    "n": 1
+   },
+   {
+    "artist": "Gavin Adcock",
+    "n": 1
+   },
+   {
+    "artist": "Pop Evil",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Like My Own",
+    "artist": "Kylie Morgan",
+    "net": 183351,
+    "gross": 550110
+   },
+   {
+    "song": "Old Me Is Dying",
+    "artist": "Kasey Tyndall",
+    "net": 26631,
+    "gross": 39945
+   },
+   {
+    "song": "White Picket Fence",
+    "artist": "Kasey Tyndall",
+    "net": 18960,
+    "gross": 28439
+   },
+   {
+    "song": "Maybe You're The One",
+    "artist": "Pop Evil",
+    "net": 9990,
+    "gross": 199819
+   }
+  ],
+  "byYear": {
+   "2026": 5,
+   "2027": 8
+  }
+ },
+ "David Garcia": {
+  "name": "David Garcia",
+  "songs": 75,
+  "releases": 43,
+  "upcoming": 7,
+  "holds": 21,
+  "cuts": 4,
+  "grossStreams": 372209383,
+  "netStreams": 132552438,
+  "grossSpins": 455417,
+  "netSpins": 151023,
+  "lumStreams": 253876009,
+  "lumStreamsNet": 92210440,
+  "lumSpins": 82609,
+  "lumSpinsNet": 23715,
+  "avgShare": 0.3771,
+  "avgHoldDays": 606,
+  "maxHoldDays": 1014,
+  "topArtists": [
+   {
+    "artist": "HARDY",
+    "n": 11
+   },
+   {
+    "artist": "Priscilla Block",
+    "n": 10
+   },
+   {
+    "artist": "Morgan Wallen",
+    "n": 5
+   },
+   {
+    "artist": "Jelly Roll",
+    "n": 4
+   },
+   {
+    "artist": "ATLUS",
+    "n": 4
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "If You Were Mine",
+    "artist": "Morgan Wallen",
+    "net": 18674960,
+    "gross": 74699841
+   },
+   {
+    "song": "Jim Bob",
+    "artist": "HARDY",
+    "net": 18604600,
+    "gross": 37209201
+   },
+   {
+    "song": "Back Then Right Now",
+    "artist": "Tyler Hubbard",
+    "net": 13738245,
+    "gross": 54952981
+   },
+   {
+    "song": "Church",
+    "artist": "Jelly Roll",
+    "net": 13704292,
+    "gross": 23490388
+   },
+   {
+    "song": "See You Next Summer",
+    "artist": "Brian Kelley",
+    "net": 13080211,
+    "gross": 22420657
+   }
+  ],
+  "byYear": {
+   "2021": 1,
+   "2022": 2,
+   "2023": 3,
+   "2024": 14,
+   "2025": 18,
+   "2026": 15,
+   "2027": 1
+  }
+ },
  "Brock Westover": {
   "name": "Brock Westover",
   "songs": 69,
@@ -398,28 +2442,28 @@ window.LYRIC_WRITERS = {
   "upcoming": 2,
   "holds": 33,
   "cuts": 8,
-  "grossStreams": 6560283,
-  "netStreams": 2170017,
-  "grossSpins": 1768,
-  "netSpins": 745,
-  "lumStreams": 1417483,
-  "lumStreamsNet": 767143,
-  "lumSpins": 1,
-  "lumSpinsNet": 0,
+  "grossStreams": 6790338,
+  "netStreams": 2290146,
+  "grossSpins": 1114,
+  "netSpins": 305,
+  "lumStreams": 1730910,
+  "lumStreamsNet": 974849,
+  "lumSpins": 13,
+  "lumSpinsNet": 8,
   "avgShare": 0.5362,
-  "avgHoldDays": 325,
-  "maxHoldDays": 781,
+  "avgHoldDays": 357,
+  "maxHoldDays": 813,
   "topArtists": [
    {
     "artist": "Haven Madison",
     "n": 7
    },
    {
-    "artist": "Jonny West",
+    "artist": "Alyssa Flaherty",
     "n": 6
    },
    {
-    "artist": "Alyssa Flaherty",
+    "artist": "Jonny West",
     "n": 6
    },
    {
@@ -427,7 +2471,7 @@ window.LYRIC_WRITERS = {
     "n": 3
    },
    {
-    "artist": "Brooke Eden",
+    "artist": "Harper Grace",
     "n": 3
    }
   ],
@@ -435,32 +2479,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Big One",
     "artist": "Flyana Boss",
-    "net": 1175363,
-    "gross": 4701452
+    "net": 1184837,
+    "gross": 4739351
    },
    {
     "song": "Anything Anymore",
     "artist": "Stella Hennen",
-    "net": 332602,
-    "gross": 498879
+    "net": 340469,
+    "gross": 510679
    },
    {
     "song": "Driver Drive",
     "artist": "Brooke Lee",
-    "net": 259652,
-    "gross": 409934
-   },
-   {
-    "song": "Placeholder",
-    "artist": "Julia Minichiello",
-    "net": 65345,
-    "gross": 98014
+    "net": 316310,
+    "gross": 499385
    },
    {
     "song": "Giddy Up",
     "artist": "Brooke Eden",
-    "net": 63112,
-    "gross": 189355
+    "net": 69225,
+    "gross": 207697
+   },
+   {
+    "song": "Placeholder",
+    "artist": "Julia Minichiello",
+    "net": 65860,
+    "gross": 98786
    }
   ],
   "byYear": {
@@ -471,586 +2515,104 @@ window.LYRIC_WRITERS = {
    "2027": 1
   }
  },
- "Nathan Barlowe": {
-  "name": "Nathan Barlowe",
-  "songs": 15,
-  "releases": 10,
-  "upcoming": 1,
-  "holds": 3,
-  "cuts": 1,
-  "grossStreams": 885015,
-  "netStreams": 483971,
-  "grossSpins": 10712,
-  "netSpins": 7141,
-  "lumStreams": 2274380,
-  "lumStreamsNet": 1347087,
-  "lumSpins": 21495,
-  "lumSpinsNet": 14330,
-  "avgShare": 0.5911,
-  "avgHoldDays": 279,
-  "maxHoldDays": 290,
-  "topArtists": [
-   {
-    "artist": "Tim Montana",
-    "n": 5
-   },
-   {
-    "artist": "Gable Bradley",
-    "n": 2
-   },
-   {
-    "artist": "Maneskin",
-    "n": 2
-   },
-   {
-    "artist": "Kasey Tyndall",
-    "n": 1
-   },
-   {
-    "artist": "Midland",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Drunk Enough",
-    "artist": "Midland",
-    "net": 272859,
-    "gross": 545718
-   },
-   {
-    "song": "Break Me Down",
-    "artist": "Tim Montana",
-    "net": 115868,
-    "gross": 173794
-   },
-   {
-    "song": "Crown of Ash",
-    "artist": "Tim Montana",
-    "net": 39759,
-    "gross": 79518
-   },
-   {
-    "song": "Nothing At All",
-    "artist": "Gable Bradley",
-    "net": 16069,
-    "gross": 32138
-   },
-   {
-    "song": "Beautiful Hate",
-    "artist": "Tim Montana",
-    "net": 14230,
-    "gross": 21345
-   }
-  ],
-  "byYear": {
-   "2025": 4,
-   "2026": 7,
-   "2027": 1
-  }
- },
- "Mike Fiorentino": {
-  "name": "Mike Fiorentino",
-  "songs": 27,
-  "releases": 20,
-  "upcoming": 2,
-  "holds": 4,
-  "cuts": 1,
-  "grossStreams": 7007323,
-  "netStreams": 3734833,
-  "grossSpins": 30237,
-  "netSpins": 15118,
-  "lumStreams": 2184947,
-  "lumStreamsNet": 1183130,
-  "lumSpins": 578,
-  "lumSpinsNet": 290,
-  "avgShare": 0.6161,
-  "avgHoldDays": 256,
-  "maxHoldDays": 781,
-  "topArtists": [
-   {
-    "artist": "Tim Montana",
-    "n": 8
-   },
-   {
-    "artist": "Kate Sykes",
-    "n": 4
-   },
-   {
-    "artist": "Gable Bradley",
-    "n": 3
-   },
-   {
-    "artist": "Kasey Tyndall",
-    "n": 2
-   },
-   {
-    "artist": "John Daly",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Devil You Know",
-    "artist": "Tim Montana",
-    "net": 2583752,
-    "gross": 5167504
-   },
-   {
-    "song": "Get You Some",
-    "artist": "Tim Montana",
-    "net": 269692,
-    "gross": 404519
-   },
-   {
-    "song": "Ashes",
-    "artist": "Tim Montana",
-    "net": 200132,
-    "gross": 300183
-   },
-   {
-    "song": "Wild And Free",
-    "artist": "Brooke Lee",
-    "net": 177938,
-    "gross": 177938
-   },
-   {
-    "song": "Both Sides Of Me",
-    "artist": "Unroyal",
-    "net": 97358,
-    "gross": 292017
-   }
-  ],
-  "byYear": {
-   "2023": 3,
-   "2024": 6,
-   "2025": 5,
-   "2026": 7,
-   "2027": 2
-  }
- },
- "Joe Bryson": {
-  "name": "Joe Bryson",
+ "Jeremy Bussey": {
+  "name": "Jeremy Bussey",
   "songs": 52,
-  "releases": 43,
-  "upcoming": 2,
-  "holds": 7,
-  "cuts": 0,
-  "grossStreams": 5033659,
-  "netStreams": 1974779,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 2308375,
-  "lumStreamsNet": 1098373,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.4535,
-  "avgHoldDays": 199,
-  "maxHoldDays": 352,
-  "topArtists": [
-   {
-    "artist": "Joe Bryson",
-    "n": 31
-   },
-   {
-    "artist": "Colleen McKenna",
-    "n": 3
-   },
-   {
-    "artist": "Liam Coleman",
-    "n": 3
-   },
-   {
-    "artist": "Jasper Charles",
-    "n": 3
-   },
-   {
-    "artist": "Bobby McClendon",
-    "n": 3
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "She Don't Really Miss Me",
-    "artist": "Joe Bryson",
-    "net": 703043,
-    "gross": 2108710
-   },
-   {
-    "song": "Bloody Nails",
-    "artist": "Joe Bryson",
-    "net": 267886,
-    "gross": 535772
-   },
-   {
-    "song": "Down to the Filter",
-    "artist": "Joe Bryson",
-    "net": 162976,
-    "gross": 651907
-   },
-   {
-    "song": "Hey Hey Mama",
-    "artist": "Joe Bryson",
-    "net": 158125,
-    "gross": 158125
-   },
-   {
-    "song": "Wild Magnolia",
-    "artist": "Joe Bryson",
-    "net": 155795,
-    "gross": 467292
-   }
-  ],
-  "byYear": {
-   "2018": 2,
-   "2020": 1,
-   "2021": 2,
-   "2022": 5,
-   "2023": 3,
-   "2024": 10,
-   "2025": 9,
-   "2026": 12,
-   "2027": 1
-  }
- },
- "Junior Mesa": {
-  "name": "Junior Mesa",
-  "songs": 39,
-  "releases": 34,
-  "upcoming": 5,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 22477757,
-  "netStreams": 18523131,
-  "grossSpins": 572,
-  "netSpins": 486,
-  "lumStreams": 4763814,
-  "lumStreamsNet": 4104158,
-  "lumSpins": 25,
-  "lumSpinsNet": 25,
-  "avgShare": 0.7838,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Junior Mesa",
-    "n": 33
-   },
-   {
-    "artist": "Rozie Ramati",
-    "n": 2
-   },
-   {
-    "artist": "Lauren Juzang",
-    "n": 1
-   },
-   {
-    "artist": "Zola",
-    "n": 1
-   },
-   {
-    "artist": "John-Robert",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "All Or Nothin",
-    "artist": "Junior Mesa",
-    "net": 3108643,
-    "gross": 3108643
-   },
-   {
-    "song": "Losing My Grip",
-    "artist": "Junior Mesa",
-    "net": 2336103,
-    "gross": 2336103
-   },
-   {
-    "song": "the cops are coming",
-    "artist": "Junior Mesa",
-    "net": 2220900,
-    "gross": 2220900
-   },
-   {
-    "song": "What's Enough Pt 2",
-    "artist": "Junior Mesa",
-    "net": 2087768,
-    "gross": 2087768
-   },
-   {
-    "song": "Come Pick Me Up",
-    "artist": "John-Robert",
-    "net": 1892850,
-    "gross": 3785700
-   }
-  ],
-  "byYear": {
-   "2019": 6,
-   "2020": 2,
-   "2021": 7,
-   "2022": 2,
-   "2023": 7,
-   "2024": 1,
-   "2025": 6,
-   "2026": 8
-  }
- },
- "Nicholas Creus": {
-  "name": "Nicholas Creus",
-  "songs": 16,
-  "releases": 15,
-  "upcoming": 1,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 8731545,
-  "netStreams": 6448200,
-  "grossSpins": 28,
-  "netSpins": 19,
-  "lumStreams": 4462536,
-  "lumStreamsNet": 3528263,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.8094,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Nicholas Creus",
-    "n": 11
-   },
-   {
-    "artist": "Junior Mesa",
-    "n": 2
-   },
-   {
-    "artist": "Harrison Borts",
-    "n": 1
-   },
-   {
-    "artist": "Kurtains",
-    "n": 1
-   },
-   {
-    "artist": "JEMS!",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Watchin",
-    "artist": "Nicholas Creus",
-    "net": 4922447,
-    "gross": 4922447
-   },
-   {
-    "song": "I'm Not Your Man",
-    "artist": "Junior Mesa",
-    "net": 588667,
-    "gross": 619650
-   },
-   {
-    "song": "Buddy",
-    "artist": "Nicholas Creus",
-    "net": 178643,
-    "gross": 178643
-   },
-   {
-    "song": "Stormblus",
-    "artist": "JEMS!",
-    "net": 142337,
-    "gross": 1423379
-   },
-   {
-    "song": "Need You Now",
-    "artist": "Nicholas Creus",
-    "net": 125510,
-    "gross": 125510
-   }
-  ],
-  "byYear": {
-   "2021": 1,
-   "2023": 4,
-   "2024": 2,
-   "2025": 5,
-   "2026": 4
-  }
- },
- "Mira Housey": {
-  "name": "Mira Housey",
-  "songs": 22,
   "releases": 20,
-  "upcoming": 2,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 5350766,
-  "netStreams": 3802701,
-  "grossSpins": 80,
-  "netSpins": 66,
-  "lumStreams": 1538636,
-  "lumStreamsNet": 967383,
-  "lumSpins": 2,
-  "lumSpinsNet": 2,
-  "avgShare": 0.9034,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
+  "upcoming": 3,
+  "holds": 21,
+  "cuts": 8,
+  "grossStreams": 58114182,
+  "netStreams": 34437151,
+  "grossSpins": 209625,
+  "netSpins": 115031,
+  "lumStreams": 119016545,
+  "lumStreamsNet": 67103085,
+  "lumSpins": 166424,
+  "lumSpinsNet": 91236,
+  "avgShare": 0.72,
+  "avgHoldDays": 255,
+  "maxHoldDays": 876,
   "topArtists": [
    {
-    "artist": "Mira Housey",
-    "n": 16
+    "artist": "Scotty McCreery",
+    "n": 24
    },
    {
-    "artist": "Izzy Escobar",
+    "artist": "Josh Weathers",
     "n": 2
    },
    {
-    "artist": "Jake Clark",
+    "artist": "Shane Profitt",
     "n": 2
    },
    {
-    "artist": "Ellee Duke",
-    "n": 1
-   },
-   {
-    "artist": "Kyra Fields",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Minutes With You",
-    "artist": "Jake Clark",
-    "net": 1098898,
-    "gross": 1098898
-   },
-   {
-    "song": "Evergreen Avenue",
-    "artist": "Izzy Escobar",
-    "net": 678139,
-    "gross": 1808373
-   },
-   {
-    "song": "BUTTERF-LIES",
-    "artist": "Mira Housey",
-    "net": 406911,
-    "gross": 406911
-   },
-   {
-    "song": "Three More Glasses",
-    "artist": "Izzy Escobar",
-    "net": 350885,
-    "gross": 701770
-   },
-   {
-    "song": "Break Season",
-    "artist": "Mira Housey",
-    "net": 273541,
-    "gross": 273541
-   }
-  ],
-  "byYear": {
-   "2024": 10,
-   "2025": 5,
-   "2026": 6
-  }
- },
- "Melodie Wagner": {
-  "name": "Melodie Wagner",
-  "songs": 48,
-  "releases": 31,
-  "upcoming": 6,
-  "holds": 7,
-  "cuts": 4,
-  "grossStreams": 80797446,
-  "netStreams": 23687192,
-  "grossSpins": 14488,
-  "netSpins": 3201,
-  "lumStreams": 19280086,
-  "lumStreamsNet": 5587526,
-  "lumSpins": 11322,
-  "lumSpinsNet": 3518,
-  "avgShare": 0.3026,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Lotusgirl3000",
-    "n": 4
-   },
-   {
-    "artist": "Alle Farben",
+    "artist": "Tyler Farr",
     "n": 2
    },
    {
-    "artist": "BL3SS",
-    "n": 2
-   },
-   {
-    "artist": "KC Lights",
-    "n": 2
-   },
-   {
-    "artist": "Hyzteria",
+    "artist": "Matt Stell",
     "n": 2
    }
   ],
   "topSongs": [
    {
-    "song": "Afters",
-    "artist": "BL3SS",
-    "net": 6049232,
-    "gross": 19100829
+    "song": "Bottle Rockets (Hold My Hand)",
+    "artist": "Scotty McCreery",
+    "net": 26833733,
+    "gross": 49200098
    },
    {
-    "song": "For My Good",
-    "artist": "Maverick City Music",
-    "net": 5146969,
-    "gross": 15437820
+    "song": "Feel Like The Holidays",
+    "artist": "Scotty McCreery",
+    "net": 2618314,
+    "gross": 2618314
    },
    {
-    "song": "Watching Over You",
-    "artist": "Nu Aspect",
-    "net": 3224635,
-    "gross": 9674875
+    "song": "Red Letter Blueprint",
+    "artist": "Scotty McCreery",
+    "net": 1143920,
+    "gross": 1429901
    },
    {
-    "song": "Like A Child",
-    "artist": "Armin Van Buuren",
-    "net": 1933428,
-    "gross": 5155809
+    "song": "Red Letter Blueprint",
+    "artist": "Scotty McCreery ,Jason Crabb",
+    "net": 813679,
+    "gross": 1017099
    },
    {
-    "song": "Sleep Talking",
-    "artist": "Beyond",
-    "net": 1664997,
-    "gross": 8324986
+    "song": "Whiskey Said",
+    "artist": "Scotty McCreery",
+    "net": 598273,
+    "gross": 747842
    }
   ],
   "byYear": {
-   "2023": 2,
+   "2023": 1,
    "2024": 5,
    "2025": 11,
-   "2026": 14
+   "2026": 12,
+   "2027": 2
   }
  },
  "David Ryan Harris": {
   "name": "David Ryan Harris",
   "songs": 48,
-  "releases": 46,
-  "upcoming": 1,
+  "releases": 47,
+  "upcoming": 0,
   "holds": 1,
   "cuts": 0,
-  "grossStreams": 633701722,
-  "netStreams": 259765952,
-  "grossSpins": 20361,
-  "netSpins": 9168,
-  "lumStreams": 22947957,
-  "lumStreamsNet": 8322546,
-  "lumSpins": 5,
+  "grossStreams": 637786542,
+  "netStreams": 261447402,
+  "grossSpins": 20556,
+  "netSpins": 9260,
+  "lumStreams": 22832818,
+  "lumStreamsNet": 8273494,
+  "lumSpins": 4,
   "lumSpinsNet": 2,
   "avgShare": 0.4995,
-  "avgHoldDays": 2,
-  "maxHoldDays": 2,
+  "avgHoldDays": 34,
+  "maxHoldDays": 34,
   "topArtists": [
    {
     "artist": "David Ryan Harris",
@@ -1065,11 +2627,11 @@ window.LYRIC_WRITERS = {
     "n": 2
    },
    {
-    "artist": "Scary Pockets",
+    "artist": "Emily Ann Roberts",
     "n": 1
    },
    {
-    "artist": "Sara Jean Kelley",
+    "artist": "Scary Pockets",
     "n": 1
    }
   ],
@@ -1077,32 +2639,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Battlescars",
     "artist": "Guy Sebastian",
-    "net": 220626884,
-    "gross": 441253769
+    "net": 222132256,
+    "gross": 444264512
    },
    {
     "song": "All The Way",
     "artist": "Jacksepticeye",
-    "net": 19571192,
-    "gross": 58719449
+    "net": 19621033,
+    "gross": 58868986
    },
    {
     "song": "I Like It Like That",
     "artist": "Guy Sebastian",
-    "net": 6111400,
-    "gross": 18336035
+    "net": 6151340,
+    "gross": 18455868
    },
    {
     "song": "Forever More",
     "artist": "David Ryan Harris",
-    "net": 2605139,
-    "gross": 2605139
+    "net": 2611803,
+    "gross": 2611803
    },
    {
     "song": "All We Could Have Been",
     "artist": "Alex Sampson",
-    "net": 2198699,
-    "gross": 13741873
+    "net": 2213201,
+    "gross": 13832509
    }
   ],
   "byYear": {
@@ -1122,100 +2684,249 @@ window.LYRIC_WRITERS = {
    "2026": 2
   }
  },
- "Sarah Defne Gray": {
-  "name": "Sarah Defne Gray",
-  "songs": 10,
-  "releases": 6,
-  "upcoming": 1,
+ "Nicholas Creus": {
+  "name": "Nicholas Creus",
+  "songs": 16,
+  "releases": 16,
+  "upcoming": 0,
   "holds": 0,
-  "cuts": 3,
-  "grossStreams": 0,
-  "netStreams": 0,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 0,
-  "lumStreamsNet": 0,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.4304,
+  "cuts": 0,
+  "grossStreams": 9720151,
+  "netStreams": 7256721,
+  "grossSpins": 32,
+  "netSpins": 23,
+  "lumStreams": 4061767,
+  "lumStreamsNet": 3113285,
+  "lumSpins": 3,
+  "lumSpinsNet": 3,
+  "avgShare": 0.8094,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Sarah Defne Gray",
-    "n": 6
+    "artist": "Nicholas Creus",
+    "n": 11
    },
    {
-    "artist": "KARLEE GIRL",
+    "artist": "Junior Mesa",
+    "n": 2
+   },
+   {
+    "artist": "Harrison Borts",
     "n": 1
    },
    {
-    "artist": "Gayathri Krishnan",
+    "artist": "JEMS!",
     "n": 1
    },
    {
-    "artist": "GIRLSET",
-    "n": 1
-   },
-   {
-    "artist": "Chloe Dalzell",
+    "artist": "Kurtains",
     "n": 1
    }
   ],
-  "topSongs": [],
+  "topSongs": [
+   {
+    "song": "Watchin",
+    "artist": "Nicholas Creus",
+    "net": 5088128,
+    "gross": 5088128
+   },
+   {
+    "song": "I'm Not Your Man",
+    "artist": "Junior Mesa",
+    "net": 742503,
+    "gross": 781583
+   },
+   {
+    "song": "id treat you better",
+    "artist": "Junior Mesa",
+    "net": 412902,
+    "gross": 412902
+   },
+   {
+    "song": "Buddy",
+    "artist": "Nicholas Creus",
+    "net": 188399,
+    "gross": 188399
+   },
+   {
+    "song": "Stormblus",
+    "artist": "JEMS!",
+    "net": 157986,
+    "gross": 1579864
+   }
+  ],
   "byYear": {
-   "2024": 1,
-   "2025": 2,
+   "2021": 1,
+   "2023": 4,
+   "2024": 2,
+   "2025": 5,
    "2026": 4
   }
  },
- "Taydex": {
-  "name": "Taydex",
-  "songs": 1,
-  "releases": 0,
-  "upcoming": 1,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 0,
-  "netStreams": 0,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 0,
-  "lumStreamsNet": 0,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.4,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
+ "Bobby Hamrick": {
+  "name": "Bobby Hamrick",
+  "songs": 64,
+  "releases": 33,
+  "upcoming": 2,
+  "holds": 24,
+  "cuts": 5,
+  "grossStreams": 61169156,
+  "netStreams": 35200244,
+  "grossSpins": 209389,
+  "netSpins": 114853,
+  "lumStreams": 118659341,
+  "lumStreamsNet": 66384625,
+  "lumSpins": 166037,
+  "lumSpinsNet": 90970,
+  "avgShare": 0.7232,
+  "avgHoldDays": 277,
+  "maxHoldDays": 986,
   "topArtists": [
    {
-    "artist": "KARLEE GIRL",
+    "artist": "Scotty McCreery",
+    "n": 21
+   },
+   {
+    "artist": "Haven Madison",
+    "n": 5
+   },
+   {
+    "artist": "Austin & Colin",
+    "n": 5
+   },
+   {
+    "artist": "Darius Rucker",
+    "n": 4
+   },
+   {
+    "artist": "Daniel Jeffers",
+    "n": 4
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Bottle Rockets (Hold My Hand)",
+    "artist": "Scotty McCreery",
+    "net": 26833733,
+    "gross": 49200098
+   },
+   {
+    "song": "Feel Like The Holidays",
+    "artist": "Scotty McCreery",
+    "net": 2618314,
+    "gross": 2618314
+   },
+   {
+    "song": "Swim Up Bar",
+    "artist": "Scotty McCreery",
+    "net": 1089397,
+    "gross": 1307172
+   },
+   {
+    "song": "Take Too Much",
+    "artist": "Vincent Mason",
+    "net": 788010,
+    "gross": 1576020
+   },
+   {
+    "song": "Move It",
+    "artist": "Austin & Colin",
+    "net": 548079,
+    "gross": 1565942
+   }
+  ],
+  "byYear": {
+   "2023": 3,
+   "2024": 8,
+   "2025": 14,
+   "2026": 15
+  }
+ },
+ "Jade Eagleson": {
+  "name": "Jade Eagleson",
+  "songs": 9,
+  "releases": 4,
+  "upcoming": 0,
+  "holds": 2,
+  "cuts": 3,
+  "grossStreams": 772341,
+  "netStreams": 196691,
+  "grossSpins": 703,
+  "netSpins": 189,
+  "lumStreams": 936737,
+  "lumStreamsNet": 235748,
+  "lumSpins": 2,
+  "lumSpinsNet": 0,
+  "avgShare": 0.3834,
+  "avgHoldDays": 68,
+  "maxHoldDays": 103,
+  "topArtists": [
+   {
+    "artist": "Jade Eagleson",
+    "n": 6
+   },
+   {
+    "artist": "The Reklaws",
+    "n": 1
+   },
+   {
+    "artist": "Brandie Caroline",
+    "n": 1
+   },
+   {
+    "artist": "Riley Taylor",
     "n": 1
    }
   ],
-  "topSongs": [],
+  "topSongs": [
+   {
+    "song": "Coming Soon to a Honky Tonk Near You",
+    "artist": "Jade Eagleson",
+    "net": 177085,
+    "gross": 708341
+   },
+   {
+    "song": "Watering the Lawn",
+    "artist": "Riley Taylor",
+    "net": 8313,
+    "gross": 24937
+   },
+   {
+    "song": "Prairie Queen",
+    "artist": "Brandie Caroline",
+    "net": 6100,
+    "gross": 18299
+   },
+   {
+    "song": "S.O.S",
+    "artist": "The Reklaws",
+    "net": 5191,
+    "gross": 20764
+   }
+  ],
   "byYear": {
-   "2026": 1
+   "2026": 7
   }
  },
  "Brent Anderson": {
   "name": "Brent Anderson",
   "songs": 151,
-  "releases": 38,
-  "upcoming": 7,
-  "holds": 98,
+  "releases": 40,
+  "upcoming": 6,
+  "holds": 97,
   "cuts": 8,
-  "grossStreams": 113622226,
-  "netStreams": 64116734,
-  "grossSpins": 414032,
-  "netSpins": 258367,
-  "lumStreams": 161947006,
-  "lumStreamsNet": 88607189,
-  "lumSpins": 210552,
-  "lumSpinsNet": 117074,
+  "grossStreams": 116337695,
+  "netStreams": 65604948,
+  "grossSpins": 417602,
+  "netSpins": 260378,
+  "lumStreams": 150976789,
+  "lumStreamsNet": 82758276,
+  "lumSpins": 179584,
+  "lumSpinsNet": 100072,
   "avgShare": 0.5359,
-  "avgHoldDays": 269,
-  "maxHoldDays": 1004,
+  "avgHoldDays": 302,
+  "maxHoldDays": 1036,
   "topArtists": [
    {
     "artist": "Scotty McCreery",
@@ -1234,7 +2945,7 @@ window.LYRIC_WRITERS = {
     "n": 9
    },
    {
-    "artist": "Connor McCutcheon",
+    "artist": "Jake Worthington",
     "n": 7
    }
   ],
@@ -1242,185 +2953,140 @@ window.LYRIC_WRITERS = {
    {
     "song": "Bottle Rockets (Hold My Hand)",
     "artist": "Scotty McCreery",
-    "net": 26235827,
-    "gross": 48103827
+    "net": 26833733,
+    "gross": 49200098
    },
    {
     "song": "Cab In A Solo",
     "artist": "Scotty McCreery",
-    "net": 19365036,
-    "gross": 29046102
+    "net": 19672022,
+    "gross": 29506559
    },
    {
     "song": "Fall of Summer",
     "artist": "Scotty McCreery",
-    "net": 5609031,
-    "gross": 7011289
+    "net": 5691050,
+    "gross": 7113813
    },
    {
     "song": "Mine For The Summer",
     "artist": "Jameson Rodgers",
-    "net": 1504370,
-    "gross": 6017483
+    "net": 1510031,
+    "gross": 6040127
    },
    {
     "song": "Can't Pass The Bar",
     "artist": "Scotty McCreery",
-    "net": 1410168,
-    "gross": 1880225
+    "net": 1422983,
+    "gross": 1897311
    }
   ],
   "byYear": {
    "2023": 2,
    "2024": 11,
    "2025": 18,
-   "2026": 23
+   "2026": 24
   }
  },
- "Ryan Beaver": {
-  "name": "Ryan Beaver",
-  "songs": 98,
-  "releases": 46,
-  "upcoming": 10,
-  "holds": 39,
-  "cuts": 3,
-  "grossStreams": 210676860,
-  "netStreams": 62279131,
-  "grossSpins": 10106,
-  "netSpins": 3200,
-  "lumStreams": 232730071,
-  "lumStreamsNet": 65785059,
-  "lumSpins": 2413,
-  "lumSpinsNet": 798,
-  "avgShare": 0.3938,
-  "avgHoldDays": 290,
-  "maxHoldDays": 975,
-  "topArtists": [
-   {
-    "artist": "Emily Ann Roberts",
-    "n": 23
-   },
-   {
-    "artist": "Hudson Westbrook",
-    "n": 11
-   },
-   {
-    "artist": "Warren Zeiders",
-    "n": 5
-   },
-   {
-    "artist": "Brooks & Dunn",
-    "n": 5
-   },
-   {
-    "artist": "Max McNown",
-    "n": 4
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Mine Tomorrow",
-    "artist": "Hudson Westbrook",
-    "net": 11667145,
-    "gross": 35004936
-   },
-   {
-    "song": "Heart They Didn't Break",
-    "artist": "Maddie & Tae",
-    "net": 7345318,
-    "gross": 22031548
-   },
-   {
-    "song": "Pray Your Name",
-    "artist": "Hudson Westbrook",
-    "net": 7290555,
-    "gross": 21873854
-   },
-   {
-    "song": "Funny Seeing You Here",
-    "artist": "Hudson Westbrook",
-    "net": 4738910,
-    "gross": 18955641
-   },
-   {
-    "song": "Fight Like Hell",
-    "artist": "Warren Zeiders",
-    "net": 4370212,
-    "gross": 17480851
-   }
-  ],
-  "byYear": {
-   "2023": 5,
-   "2024": 11,
-   "2025": 16,
-   "2026": 25
-  }
- },
- "Grace Bridie": {
-  "name": "Grace Bridie",
-  "songs": 8,
-  "releases": 3,
-  "upcoming": 1,
+ "Junior Mesa": {
+  "name": "Junior Mesa",
+  "songs": 39,
+  "releases": 35,
+  "upcoming": 4,
   "holds": 0,
-  "cuts": 4,
-  "grossStreams": 1433492,
-  "netStreams": 366257,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 122245,
-  "lumStreamsNet": 39302,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.3927,
+  "cuts": 0,
+  "grossStreams": 22619226,
+  "netStreams": 18512703,
+  "grossSpins": 278,
+  "netSpins": 186,
+  "lumStreams": 6708605,
+  "lumStreamsNet": 5984660,
+  "lumSpins": 65,
+  "lumSpinsNet": 64,
+  "avgShare": 0.7838,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Grace Bridie",
-    "n": 8
+    "artist": "Junior Mesa",
+    "n": 33
+   },
+   {
+    "artist": "Rozie Ramati",
+    "n": 2
+   },
+   {
+    "artist": "Lauren Juzang",
+    "n": 1
+   },
+   {
+    "artist": "John-Robert",
+    "n": 1
+   },
+   {
+    "artist": "NVDES",
+    "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Playground",
-    "artist": "Grace Bridie",
-    "net": 259434,
-    "gross": 1153040
+    "song": "the cops are coming",
+    "artist": "Junior Mesa",
+    "net": 3673486,
+    "gross": 3673486
    },
    {
-    "song": "Love You From A Distance",
-    "artist": "Grace Bridie",
-    "net": 58734,
-    "gross": 88098
+    "song": "All Or Nothin",
+    "artist": "Junior Mesa",
+    "net": 3116983,
+    "gross": 3116983
    },
    {
-    "song": "Afterglow",
-    "artist": "Grace Bridie",
-    "net": 48088,
-    "gross": 192354
+    "song": "What's Enough Pt 2",
+    "artist": "Junior Mesa",
+    "net": 2111680,
+    "gross": 2111680
+   },
+   {
+    "song": "Come Pick Me Up",
+    "artist": "John-Robert",
+    "net": 1914538,
+    "gross": 3829076
+   },
+   {
+    "song": "Quit Your Job Runaway",
+    "artist": "Junior Mesa",
+    "net": 1520407,
+    "gross": 3040815
    }
   ],
   "byYear": {
-   "2025": 1,
-   "2026": 3
+   "2019": 6,
+   "2020": 2,
+   "2021": 7,
+   "2022": 2,
+   "2023": 7,
+   "2024": 1,
+   "2025": 6,
+   "2026": 8
   }
  },
  "Ely Rise": {
   "name": "Ely Rise",
   "songs": 53,
-  "releases": 51,
-  "upcoming": 2,
+  "releases": 52,
+  "upcoming": 1,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 1009882159,
-  "netStreams": 87030398,
-  "grossSpins": 38538,
-  "netSpins": 2279,
-  "lumStreams": 165452191,
-  "lumStreamsNet": 14885705,
-  "lumSpins": 1723,
-  "lumSpinsNet": 156,
-  "avgShare": 0.1055,
+  "grossStreams": 1008642092,
+  "netStreams": 86856860,
+  "grossSpins": 37936,
+  "netSpins": 2239,
+  "lumStreams": 164524510,
+  "lumStreamsNet": 14806445,
+  "lumSpins": 1913,
+  "lumSpinsNet": 187,
+  "avgShare": 0.1079,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
@@ -1449,32 +3115,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Count Me Out",
     "artist": "Kendrick Lamar",
-    "net": 38117166,
-    "gross": 433149615
+    "net": 38522666,
+    "gross": 437757570
    },
    {
     "song": "Give You The World",
     "artist": "Steve Lacy",
-    "net": 19638115,
-    "gross": 117946639
+    "net": 20040015,
+    "gross": 120360453
    },
    {
     "song": "Mercury",
     "artist": "Steve Lacy",
-    "net": 2927131,
-    "gross": 117085275
+    "net": 2969780,
+    "gross": 118791227
    },
    {
     "song": "Buttons",
     "artist": "Steve Lacy",
-    "net": 2386386,
-    "gross": 47727722
+    "net": 2423718,
+    "gross": 48474374
    },
    {
     "song": "Vacay",
     "artist": "Aminé",
-    "net": 2358797,
-    "gross": 16646418
+    "net": 2404180,
+    "gross": 16966692
    }
   ],
   "byYear": {
@@ -1485,855 +3151,435 @@ window.LYRIC_WRITERS = {
    "2026": 22
   }
  },
- "Frank Rogers": {
-  "name": "Frank Rogers",
-  "songs": 76,
-  "releases": 17,
-  "upcoming": 8,
-  "holds": 44,
-  "cuts": 7,
-  "grossStreams": 94948762,
-  "netStreams": 60174590,
-  "grossSpins": 413392,
-  "netSpins": 258200,
-  "lumStreams": 149695778,
-  "lumStreamsNet": 87093465,
-  "lumSpins": 211256,
-  "lumSpinsNet": 117907,
-  "avgShare": 0.7237,
-  "avgHoldDays": 125,
-  "maxHoldDays": 291,
-  "topArtists": [
-   {
-    "artist": "Scotty McCreery",
-    "n": 41
-   },
-   {
-    "artist": "Emily Ann Roberts",
-    "n": 20
-   },
-   {
-    "artist": "Darius Rucker",
-    "n": 11
-   },
-   {
-    "artist": "Adam Chaffins",
-    "n": 1
-   },
-   {
-    "artist": "Matt Stell",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Bottle Rockets (Hold My Hand)",
-    "artist": "Scotty McCreery",
-    "net": 26235827,
-    "gross": 48103827
-   },
-   {
-    "song": "Cab In A Solo",
-    "artist": "Scotty McCreery",
-    "net": 19365036,
-    "gross": 29046102
-   },
-   {
-    "song": "Fall of Summer",
-    "artist": "Scotty McCreery",
-    "net": 5609031,
-    "gross": 7011289
-   },
-   {
-    "song": "Feel Like The Holidays",
-    "artist": "Scotty McCreery",
-    "net": 2466764,
-    "gross": 2466764
-   },
-   {
-    "song": "Can't Pass The Bar",
-    "artist": "Scotty McCreery",
-    "net": 1410168,
-    "gross": 1880225
-   }
-  ],
-  "byYear": {
-   "2023": 1,
-   "2024": 6,
-   "2025": 8,
-   "2026": 17
-  }
- },
- "Bobby Hamrick": {
-  "name": "Bobby Hamrick",
-  "songs": 64,
-  "releases": 33,
-  "upcoming": 2,
-  "holds": 24,
-  "cuts": 5,
-  "grossStreams": 59295161,
-  "netStreams": 34030493,
-  "grossSpins": 204938,
-  "netSpins": 111772,
-  "lumStreams": 128218692,
-  "lumStreamsNet": 71487271,
-  "lumSpins": 196273,
-  "lumSpinsNet": 107450,
-  "avgShare": 0.7232,
-  "avgHoldDays": 245,
-  "maxHoldDays": 954,
-  "topArtists": [
-   {
-    "artist": "Scotty McCreery",
-    "n": 21
-   },
-   {
-    "artist": "Austin & Colin",
-    "n": 5
-   },
-   {
-    "artist": "Haven Madison",
-    "n": 5
-   },
-   {
-    "artist": "Daniel Jeffers",
-    "n": 4
-   },
-   {
-    "artist": "Darius Rucker",
-    "n": 4
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Bottle Rockets (Hold My Hand)",
-    "artist": "Scotty McCreery",
-    "net": 26235827,
-    "gross": 48103827
-   },
-   {
-    "song": "Feel Like The Holidays",
-    "artist": "Scotty McCreery",
-    "net": 2466764,
-    "gross": 2466764
-   },
-   {
-    "song": "Swim Up Bar",
-    "artist": "Scotty McCreery",
-    "net": 1073955,
-    "gross": 1288643
-   },
-   {
-    "song": "Take Too Much",
-    "artist": "Vincent Mason",
-    "net": 762053,
-    "gross": 1524107
-   },
-   {
-    "song": "Move It",
-    "artist": "Austin & Colin",
-    "net": 540196,
-    "gross": 1543418
-   }
-  ],
-  "byYear": {
-   "2023": 3,
-   "2024": 8,
-   "2025": 14,
-   "2026": 15
-  }
- },
- "Derek George": {
-  "name": "Derek George",
-  "songs": 107,
-  "releases": 26,
-  "upcoming": 4,
-  "holds": 67,
-  "cuts": 10,
-  "grossStreams": 69935253,
-  "netStreams": 43451206,
-  "grossSpins": 260874,
-  "netSpins": 156318,
-  "lumStreams": 143825370,
-  "lumStreamsNet": 82393617,
-  "lumSpins": 200057,
-  "lumSpinsNet": 110401,
-  "avgShare": 0.731,
-  "avgHoldDays": 218,
-  "maxHoldDays": 956,
-  "topArtists": [
-   {
-    "artist": "Scotty McCreery",
-    "n": 48
-   },
-   {
-    "artist": "Emily Ann Roberts",
-    "n": 14
-   },
-   {
-    "artist": "Cole Goodwin",
-    "n": 8
-   },
-   {
-    "artist": "Jake Worthington",
-    "n": 7
-   },
-   {
-    "artist": "Chase Bryant",
-    "n": 5
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Bottle Rockets (Hold My Hand)",
-    "artist": "Scotty McCreery",
-    "net": 26235827,
-    "gross": 48103827
-   },
-   {
-    "song": "Fall of Summer",
-    "artist": "Scotty McCreery",
-    "net": 5609031,
-    "gross": 7011289
-   },
-   {
-    "song": "Feel Like The Holidays",
-    "artist": "Scotty McCreery",
-    "net": 2466764,
-    "gross": 2466764
-   },
-   {
-    "song": "Red Letter Blueprint",
-    "artist": "Scotty McCreery",
-    "net": 1134353,
-    "gross": 1417942
-   },
-   {
-    "song": "Swim Up Bar",
-    "artist": "Scotty McCreery",
-    "net": 1073955,
-    "gross": 1288643
-   }
-  ],
-  "byYear": {
-   "2023": 4,
-   "2024": 7,
-   "2025": 13,
-   "2026": 17
-  }
- },
- "Monty Criswell": {
-  "name": "Monty Criswell",
-  "songs": 105,
-  "releases": 23,
-  "upcoming": 4,
-  "holds": 68,
-  "cuts": 10,
-  "grossStreams": 90327995,
-  "netStreams": 49219795,
-  "grossSpins": 311575,
-  "netSpins": 173149,
-  "lumStreams": 196496077,
-  "lumStreamsNet": 99383882,
-  "lumSpins": 287748,
-  "lumSpinsNet": 139636,
-  "avgShare": 0.6774,
-  "avgHoldDays": 333,
-  "maxHoldDays": 1004,
-  "topArtists": [
-   {
-    "artist": "Scotty McCreery",
-    "n": 44
-   },
-   {
-    "artist": "Cole Goodwin",
-    "n": 8
-   },
-   {
-    "artist": "Parker McCollum",
-    "n": 8
-   },
-   {
-    "artist": "Jake Worthington",
-    "n": 7
-   },
-   {
-    "artist": "Chase Bryant",
-    "n": 5
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Bottle Rockets (Hold My Hand)",
-    "artist": "Scotty McCreery",
-    "net": 26235827,
-    "gross": 48103827
-   },
-   {
-    "song": "Killin' Me",
-    "artist": "Parker McCollum",
-    "net": 7443963,
-    "gross": 22327425
-   },
-   {
-    "song": "Fall of Summer",
-    "artist": "Scotty McCreery",
-    "net": 5609031,
-    "gross": 7011289
-   },
-   {
-    "song": "Feel Like The Holidays",
-    "artist": "Scotty McCreery",
-    "net": 2466764,
-    "gross": 2466764
-   },
-   {
-    "song": "Red Letter Blueprint",
-    "artist": "Scotty McCreery",
-    "net": 1134353,
-    "gross": 1417942
-   }
-  ],
-  "byYear": {
-   "2023": 2,
-   "2024": 8,
-   "2025": 11,
-   "2026": 17
-  }
- },
- "Jessica Cayne": {
-  "name": "Jessica Cayne",
-  "songs": 67,
-  "releases": 43,
-  "upcoming": 2,
-  "holds": 19,
-  "cuts": 3,
-  "grossStreams": 18181400,
-  "netStreams": 7747064,
-  "grossSpins": 3343,
-  "netSpins": 1671,
-  "lumStreams": 6289256,
-  "lumStreamsNet": 2704843,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.5024,
-  "avgHoldDays": 383,
-  "maxHoldDays": 875,
-  "topArtists": [
-   {
-    "artist": "Jess Moskaluke",
-    "n": 7
-   },
-   {
-    "artist": "Haven Madison",
-    "n": 6
-   },
-   {
-    "artist": "Grace Asbury",
-    "n": 4
-   },
-   {
-    "artist": "Kelsey Parks",
-    "n": 3
-   },
-   {
-    "artist": "Adam Mac",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "On The Fence",
-    "artist": "Gowa Gibbs",
-    "net": 1438855,
-    "gross": 2158175
-   },
-   {
-    "song": "The Whiskey's Gone",
-    "artist": "Alli Walker",
-    "net": 1272020,
-    "gross": 3815298
-   },
-   {
-    "song": "Talking Bout Tonight",
-    "artist": "The Kruse Brothers",
-    "net": 869864,
-    "gross": 1739729
-   },
-   {
-    "song": "Take It As A Blessing",
-    "artist": "Jordana Bryant",
-    "net": 455077,
-    "gross": 682582
-   },
-   {
-    "song": "Chasing After You",
-    "artist": "Kelsey Parks",
-    "net": 339844,
-    "gross": 1359379
-   }
-  ],
-  "byYear": {
-   "2023": 2,
-   "2024": 8,
-   "2025": 28,
-   "2026": 9
-  }
- },
- "Sara Boe": {
-  "name": "Sara Boe",
-  "songs": 12,
-  "releases": 9,
+ "Mira Housey": {
+  "name": "Mira Housey",
+  "songs": 22,
+  "releases": 21,
   "upcoming": 1,
-  "holds": 2,
+  "holds": 0,
   "cuts": 0,
-  "grossStreams": 52459019,
-  "netStreams": 11180677,
-  "grossSpins": 161874,
-  "netSpins": 35622,
-  "lumStreams": 8253981,
-  "lumStreamsNet": 1815881,
+  "grossStreams": 5542889,
+  "netStreams": 3910909,
+  "grossSpins": 84,
+  "netSpins": 69,
+  "lumStreams": 1549784,
+  "lumStreamsNet": 964279,
   "lumSpins": 2,
-  "lumSpinsNet": 0,
-  "avgShare": 0.2468,
+  "lumSpinsNet": 2,
+  "avgShare": 0.9034,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Matt Hansen",
-    "n": 3
+    "artist": "Mira Housey",
+    "n": 16
    },
    {
-    "artist": "Bea",
+    "artist": "Jake Clark",
+    "n": 2
+   },
+   {
+    "artist": "Izzy Escobar",
+    "n": 2
+   },
+   {
+    "artist": "Kyra Fields",
     "n": 1
    },
    {
-    "artist": "CHINCHILLA",
-    "n": 1
-   },
-   {
-    "artist": "Ally Salort",
-    "n": 1
-   },
-   {
-    "artist": "Charlotte MacInnes",
+    "artist": "Ellee Duke",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Number 1",
-    "artist": "Nico Santos",
-    "net": 6081199,
-    "gross": 27641816
+    "song": "Minutes With You",
+    "artist": "Jake Clark",
+    "net": 1126595,
+    "gross": 1126595
    },
    {
-    "song": "Forever Again",
-    "artist": "Matt Hansen",
-    "net": 2297628,
-    "gross": 13791290
+    "song": "Evergreen Avenue",
+    "artist": "Izzy Escobar",
+    "net": 708773,
+    "gross": 1890062
    },
    {
-    "song": "Compass",
-    "artist": "Matt Hansen",
-    "net": 1944722,
-    "gross": 7778889
+    "song": "BUTTERF-LIES",
+    "artist": "Mira Housey",
+    "net": 408962,
+    "gross": 408962
    },
    {
-    "song": "Housekeeping",
-    "artist": "Ally Salort",
-    "net": 255073,
-    "gross": 765298
+    "song": "Three More Glasses",
+    "artist": "Izzy Escobar",
+    "net": 372959,
+    "gross": 745918
    },
    {
-    "song": "Before We Know It",
-    "artist": "Matt Hansen",
-    "net": 225306,
-    "gross": 1126533
+    "song": "Break Season",
+    "artist": "Mira Housey",
+    "net": 277088,
+    "gross": 277088
    }
   ],
   "byYear": {
-   "2023": 1,
-   "2025": 3,
-   "2026": 5
+   "2024": 10,
+   "2025": 5,
+   "2026": 6
   }
  },
- "Jordan Cosmo": {
-  "name": "Jordan Cosmo",
-  "songs": 70,
-  "releases": 66,
+ "Peter Lee Johnson": {
+  "name": "Peter Lee Johnson",
+  "songs": 11,
+  "releases": 11,
   "upcoming": 0,
   "holds": 0,
-  "cuts": 4,
-  "grossStreams": 433382905,
-  "netStreams": 224898061,
-  "grossSpins": 34629,
-  "netSpins": 14636,
-  "lumStreams": 45161736,
-  "lumStreamsNet": 19744106,
-  "lumSpins": 4190,
-  "lumSpinsNet": 735,
-  "avgShare": 0.3297,
+  "cuts": 0,
+  "grossStreams": 118780715,
+  "netStreams": 3954552,
+  "grossSpins": 166417,
+  "netSpins": 4938,
+  "lumStreams": 194784635,
+  "lumStreamsNet": 4826260,
+  "lumSpins": 161302,
+  "lumSpinsNet": 5260,
+  "avgShare": 0.0461,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "MIYA MIYA",
-    "n": 9
-   },
-   {
-    "artist": "Tommy Lyon",
-    "n": 5
-   },
-   {
-    "artist": "Fiaa Hamilton",
+    "artist": "Ella Mai",
     "n": 4
    },
    {
-    "artist": "CHINCHILLA",
-    "n": 4
+    "artist": "Chris Brown",
+    "n": 2
    },
    {
-    "artist": "Zach Loizou",
-    "n": 3
+    "artist": "Victoria Monet",
+    "n": 1
+   },
+   {
+    "artist": "GIVEON",
+    "n": 1
+   },
+   {
+    "artist": "Corbyn Besson",
+    "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Little Girl Gone",
-    "artist": "CHINCHILLA",
-    "net": 101019514,
-    "gross": 224487810
+    "song": "My Muse",
+    "artist": "Leon Thomas",
+    "net": 1287501,
+    "gross": 25750027
    },
    {
-    "song": "Hear Me Say",
-    "artist": "Jonas Blue",
-    "net": 100759731,
-    "gross": 100759731
+    "song": "Jezebel",
+    "artist": "GIVEON",
+    "net": 1140451,
+    "gross": 17021666
    },
    {
-    "song": "Lady In Red",
-    "artist": "Pedro Santos",
-    "net": 3276553,
-    "gross": 6553107
+    "song": "Tell Her",
+    "artist": "Ella Mai",
+    "net": 517416,
+    "gross": 25870800
    },
    {
-    "song": "1:05",
-    "artist": "CHINCHILLA",
-    "net": 3164403,
-    "gross": 6328806
+    "song": "Yo Yan",
+    "artist": "Skrillex",
+    "net": 396201,
+    "gross": 1584806
    },
    {
-    "song": "All Night Long",
-    "artist": "Jonas Blue",
-    "net": 2324230,
-    "gross": 30989736
+    "song": "100",
+    "artist": "Ella Mai",
+    "net": 384573,
+    "gross": 19228654
    }
   ],
   "byYear": {
-   "2019": 5,
-   "2020": 10,
-   "2021": 7,
-   "2022": 5,
-   "2023": 8,
-   "2024": 11,
-   "2025": 11,
+   "2025": 1,
    "2026": 10
   }
  },
- "Jade Eagleson": {
-  "name": "Jade Eagleson",
-  "songs": 9,
-  "releases": 4,
-  "upcoming": 0,
-  "holds": 2,
-  "cuts": 3,
-  "grossStreams": 571783,
-  "netStreams": 145737,
-  "grossSpins": 324,
-  "netSpins": 91,
-  "lumStreams": 672379,
-  "lumStreamsNet": 169392,
+ "JJ Scheff": {
+  "name": "JJ Scheff",
+  "songs": 32,
+  "releases": 23,
+  "upcoming": 8,
+  "holds": 1,
+  "cuts": 0,
+  "grossStreams": 5791738,
+  "netStreams": 2948998,
+  "grossSpins": 581,
+  "netSpins": 199,
+  "lumStreams": 1868994,
+  "lumStreamsNet": 1039642,
   "lumSpins": 0,
   "lumSpinsNet": 0,
-  "avgShare": 0.3834,
-  "avgHoldDays": 36,
-  "maxHoldDays": 71,
-  "topArtists": [
-   {
-    "artist": "Jade Eagleson",
-    "n": 6
-   },
-   {
-    "artist": "The Reklaws",
-    "n": 1
-   },
-   {
-    "artist": "Brandie Caroline",
-    "n": 1
-   },
-   {
-    "artist": "Riley Taylor",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Coming Soon to a Honky Tonk Near You",
-    "artist": "Jade Eagleson",
-    "net": 131941,
-    "gross": 527764
-   },
-   {
-    "song": "Watering the Lawn",
-    "artist": "Riley Taylor",
-    "net": 6385,
-    "gross": 19153
-   },
-   {
-    "song": "Prairie Queen",
-    "artist": "Brandie Caroline",
-    "net": 4773,
-    "gross": 14318
-   },
-   {
-    "song": "S.O.S",
-    "artist": "The Reklaws",
-    "net": 2637,
-    "gross": 10548
-   }
-  ],
-  "byYear": {
-   "2026": 7
-  }
- },
- "Nick Gale": {
-  "name": "Nick Gale",
-  "songs": 42,
-  "releases": 33,
-  "upcoming": 1,
-  "holds": 5,
-  "cuts": 3,
-  "grossStreams": 1025647167,
-  "netStreams": 6081199,
-  "grossSpins": 416463,
-  "netSpins": 35542,
-  "lumStreams": 299149471,
-  "lumStreamsNet": 12630,
-  "lumSpins": 146171,
-  "lumSpinsNet": 0,
-  "avgShare": 0.0052,
+  "avgShare": 0.8731,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Marshmello",
-    "n": 5
+    "artist": "Reaper",
+    "n": 25
    },
    {
-    "artist": "Duffy",
-    "n": 4
-   },
-   {
-    "artist": "Lost Frequencies",
+    "artist": "Joseph of Mercury",
     "n": 2
    },
    {
-    "artist": "Gigi Moss",
+    "artist": "Leven Kali",
     "n": 2
    },
    {
-    "artist": "Digital Farm Animals",
-    "n": 2
+    "artist": "KNEECAP",
+    "n": 1
+   },
+   {
+    "artist": "Tkay Maidza",
+    "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Number 1",
-    "artist": "Nico Santos",
-    "net": 6081199,
-    "gross": 27641816
+    "song": "Up",
+    "artist": "Reaper",
+    "net": 686173,
+    "gross": 686173
    },
    {
-    "song": "Don't Forget (About Me)",
-    "artist": "Lost Frequencies",
-    "net": 0,
-    "gross": 1520077
+    "song": "Shark",
+    "artist": "Reaper",
+    "net": 573862,
+    "gross": 573862
    },
    {
-    "song": "That's Not Fair",
-    "artist": "The Paradox",
-    "net": 0,
-    "gross": 439024
+    "song": "Palestine",
+    "artist": "KNEECAP",
+    "net": 374261,
+    "gross": 1871309
    },
    {
-    "song": "Criminal",
-    "artist": "Gigi Moss",
-    "net": 0,
-    "gross": 792926
+    "song": "In The End",
+    "artist": "Leven Kali",
+    "net": 333287,
+    "gross": 999962
    },
    {
-    "song": "Hush",
-    "artist": "Muse",
-    "net": 0,
-    "gross": 12103134
+    "song": "Wipe Your Tears",
+    "artist": "Sam Austins",
+    "net": 295729,
+    "gross": 887276
    }
   ],
   "byYear": {
-   "2023": 6,
-   "2024": 8,
-   "2025": 12,
-   "2026": 7
+   "2022": 1,
+   "2024": 1,
+   "2025": 10,
+   "2026": 11
   }
  },
- "Justin Halpin": {
-  "name": "Justin Halpin",
-  "songs": 55,
-  "releases": 39,
-  "upcoming": 1,
-  "holds": 12,
-  "cuts": 3,
-  "grossStreams": 3959620,
-  "netStreams": 1689675,
-  "grossSpins": 898,
-  "netSpins": 173,
-  "lumStreams": 3928770,
-  "lumStreamsNet": 1034387,
+ "Taydex": {
+  "name": "Taydex",
+  "songs": 1,
+  "releases": 1,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 477961,
+  "netStreams": 191184,
+  "grossSpins": 24,
+  "netSpins": 9,
+  "lumStreams": 271289,
+  "lumStreamsNet": 108515,
   "lumSpins": 0,
   "lumSpinsNet": 0,
-  "avgShare": 0.6049,
-  "avgHoldDays": 346,
-  "maxHoldDays": 771,
+  "avgShare": 0.4,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "First Time Thieves",
+    "artist": "KARLEE GIRL",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Get Em Girls",
+    "artist": "KARLEE GIRL",
+    "net": 191184,
+    "gross": 477961
+   }
+  ],
+  "byYear": {
+   "2026": 1
+  }
+ },
+ "Joe Janiak": {
+  "name": "Joe Janiak",
+  "songs": 46,
+  "releases": 46,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 68311442,
+  "netStreams": 20880723,
+  "grossSpins": 35039,
+  "netSpins": 6638,
+  "lumStreams": 19098996,
+  "lumStreamsNet": 5268957,
+  "lumSpins": 2213,
+  "lumSpinsNet": 727,
+  "avgShare": 0.6181,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Peacemode",
     "n": 18
    },
    {
-    "artist": "ATLUS",
-    "n": 7
+    "artist": "Rachel Grae",
+    "n": 5
    },
    {
-    "artist": "Daniel Jeffers",
+    "artist": "Billy Idol",
     "n": 4
    },
    {
-    "artist": "Cale Dodds",
+    "artist": "Charlotte MacInnes",
     "n": 3
    },
    {
-    "artist": "Joe Bryson",
+    "artist": "Camylio",
     "n": 2
    }
   ],
   "topSongs": [
    {
-    "song": "Don't Break Itself",
-    "artist": "Clayton Mullen",
-    "net": 408148,
-    "gross": 612192
+    "song": "Starry Eyed",
+    "artist": "Good Neighbours",
+    "net": 5376908,
+    "gross": 21507634
    },
    {
-    "song": "Vodka Soda",
-    "artist": "408",
-    "net": 181271,
-    "gross": 402826
+    "song": "Sweet Nothings",
+    "artist": "oskar med k",
+    "net": 3404216,
+    "gross": 20421212
    },
    {
-    "song": "Pockets Full Of Sand",
-    "artist": "The Elovaters",
-    "net": 167734,
-    "gross": 1259271
+    "song": "My Love (Is Like A Waterfall)",
+    "artist": "Peacemode",
+    "net": 2261551,
+    "gross": 2261551
    },
    {
-    "song": "Do Me A Favor",
-    "artist": "Daniel Jeffers",
-    "net": 117152,
-    "gross": 175720
+    "song": "Come Back Baby",
+    "artist": "Peacemode",
+    "net": 1310344,
+    "gross": 1310344
    },
    {
-    "song": "Not Yet",
-    "artist": "Daniel Jeffers",
-    "net": 101311,
-    "gross": 151983
+    "song": "Vienna (Everything's Fine)",
+    "artist": "Vienna Vienna",
+    "net": 922933,
+    "gross": 2769078
    }
   ],
   "byYear": {
-   "2023": 1,
-   "2024": 13,
-   "2025": 19,
-   "2026": 10
+   "2024": 12,
+   "2025": 17,
+   "2026": 17
   }
  },
- "Marc Tinez": {
-  "name": "Marc Tinez",
-  "songs": 33,
-  "releases": 33,
+ "Noelle Scaggs": {
+  "name": "Noelle Scaggs",
+  "songs": 22,
+  "releases": 21,
   "upcoming": 0,
-  "holds": 0,
+  "holds": 1,
   "cuts": 0,
-  "grossStreams": 353709,
-  "netStreams": 173166,
+  "grossStreams": 388662,
+  "netStreams": 96661,
   "grossSpins": 0,
   "netSpins": 0,
-  "lumStreams": 2242,
-  "lumStreamsNet": 1425,
+  "lumStreams": 86003,
+  "lumStreamsNet": 16479,
   "lumSpins": 0,
   "lumSpinsNet": 0,
-  "avgShare": 0.5189,
+  "avgShare": 0.369,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Marc Tinez",
-    "n": 32
+    "artist": "Noelle Scaggs",
+    "n": 11
    },
    {
-    "artist": "Groove 2070",
+    "artist": "The Rebirth",
+    "n": 7
+   },
+   {
+    "artist": "Art Bleek",
+    "n": 1
+   },
+   {
+    "artist": "Poet Name Life",
+    "n": 1
+   },
+   {
+    "artist": "Pink Slip",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Alma De Chico",
-    "artist": "Marc Tinez",
-    "net": 113334,
-    "gross": 226669
+    "song": "Seven Days",
+    "artist": "Noelle Scaggs",
+    "net": 34586,
+    "gross": 69173
    },
    {
-    "song": "De 0 A 100",
-    "artist": "Groove 2070",
-    "net": 8695,
-    "gross": 26081
+    "song": "Everybody Say Yeah",
+    "artist": "The Rebirth",
+    "net": 27261,
+    "gross": 99132
    },
    {
-    "song": "Under Your Control",
-    "artist": "Marc Tinez",
-    "net": 7666,
-    "gross": 15333
+    "song": "Shake It (Feel The Same)",
+    "artist": "The Rebirth",
+    "net": 21126,
+    "gross": 56338
    },
    {
-    "song": "Nada Me Vale",
-    "artist": "Marc Tinez",
-    "net": 7030,
-    "gross": 14061
+    "song": "Love Issue",
+    "artist": "The Rebirth",
+    "net": 4422,
+    "gross": 20416
    },
    {
-    "song": "Desde Que Me Fui",
-    "artist": "Marc Tinez",
-    "net": 5768,
-    "gross": 11537
+    "song": "The Craft",
+    "artist": "Noelle Scaggs",
+    "net": 3257,
+    "gross": 8804
    }
   ],
   "byYear": {
-   "2019": 3,
-   "2020": 6,
-   "2021": 6,
-   "2022": 3,
-   "2023": 1,
-   "2024": 6,
-   "2025": 4,
-   "2026": 4
+   "2003": 2,
+   "2005": 1,
+   "2006": 1,
+   "2007": 5,
+   "2008": 1,
+   "2011": 1,
+   "2025": 2,
+   "2026": 8
   }
  },
  "Chizzy": {
@@ -2343,13 +3589,13 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 0,
   "cuts": 1,
-  "grossStreams": 26618489,
-  "netStreams": 4488068,
-  "grossSpins": 2704,
-  "netSpins": 247,
-  "lumStreams": 3900188,
-  "lumStreamsNet": 851665,
-  "lumSpins": 38,
+  "grossStreams": 27637201,
+  "netStreams": 5221010,
+  "grossSpins": 2718,
+  "netSpins": 248,
+  "lumStreams": 3952428,
+  "lumStreamsNet": 976920,
+  "lumSpins": 39,
   "lumSpinsNet": 2,
   "avgShare": 0.6148,
   "avgHoldDays": null,
@@ -2380,32 +3626,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Accelerate",
     "artist": "&TEAM",
-    "net": 2636400,
-    "gross": 3046453
+    "net": 3345514,
+    "gross": 3865859
    },
    {
     "song": "Show It",
     "artist": "Chris Brown",
-    "net": 1277096,
-    "gross": 21284949
+    "net": 1284901,
+    "gross": 21415023
    },
    {
     "song": "Spin The Town",
     "artist": "Richie Allen",
-    "net": 161273,
-    "gross": 645094
+    "net": 162225,
+    "gross": 648903
    },
    {
     "song": "Catching Fire",
     "artist": "Alli Leighann",
-    "net": 114803,
-    "gross": 172223
+    "net": 116595,
+    "gross": 174910
    },
    {
     "song": "Just Like That",
     "artist": "Connor McCutcheon",
-    "net": 69609,
-    "gross": 69609
+    "net": 69835,
+    "gross": 69835
    }
   ],
   "byYear": {
@@ -2416,82 +3662,59 @@ window.LYRIC_WRITERS = {
    "2026": 11
   }
  },
- "Tyler Reeve": {
-  "name": "Tyler Reeve",
-  "songs": 13,
-  "releases": 6,
+ "Billy F. Gibbons": {
+  "name": "Billy F. Gibbons",
+  "songs": 4,
+  "releases": 4,
   "upcoming": 0,
-  "holds": 6,
-  "cuts": 1,
-  "grossStreams": 1162958,
-  "netStreams": 1115241,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 241713,
-  "lumStreamsNet": 212305,
-  "lumSpins": 1,
-  "lumSpinsNet": 1,
-  "avgShare": 0.4962,
-  "avgHoldDays": 509,
-  "maxHoldDays": 1018,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 1238274,
+  "netStreams": 578182,
+  "grossSpins": 401,
+  "netSpins": 218,
+  "lumStreams": 856490,
+  "lumStreamsNet": 404432,
+  "lumSpins": 50,
+  "lumSpinsNet": 30,
+  "avgShare": 0.75,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "John Daly",
-    "n": 2
-   },
-   {
-    "artist": "Lee Brice",
-    "n": 1
-   },
-   {
-    "artist": "Dan Smalley",
-    "n": 1
-   },
-   {
-    "artist": "Chris Young",
-    "n": 1
-   },
-   {
-    "artist": "Brooke Lee",
-    "n": 1
+    "artist": "Billy F Gibbons",
+    "n": 4
    }
   ],
   "topSongs": [
    {
-    "song": "Double Down",
-    "artist": "Chris Young",
-    "net": 1044842,
-    "gross": 1044842
+    "song": "Livin' It Up Down In Texas",
+    "artist": "Billy F Gibbons",
+    "net": 280997,
+    "gross": 842824
    },
    {
-    "song": "Match Made In Hell",
-    "artist": "Brooke Lee",
-    "net": 30092,
-    "gross": 40123
+    "song": "Brown Paper Bag",
+    "artist": "Billy F Gibbons",
+    "net": 196559,
+    "gross": 294825
    },
    {
-    "song": "Slow It Down",
-    "artist": "Dan Smalley",
-    "net": 27559,
-    "gross": 41337
+    "song": "Like The High",
+    "artist": "Billy F Gibbons",
+    "net": 50530,
+    "gross": 50530
    },
    {
-    "song": "That's All I Know",
-    "artist": "Lee Brice",
-    "net": 4790,
-    "gross": 14368
-   },
-   {
-    "song": "Wasted Prayers",
-    "artist": "John Daly",
-    "net": 4140,
-    "gross": 16562
+    "song": "Hangin On A Cliff",
+    "artist": "Billy F Gibbons",
+    "net": 50095,
+    "gross": 50095
    }
   ],
   "byYear": {
-   "2023": 1,
-   "2024": 4,
-   "2026": 2
+   "2025": 1,
+   "2026": 3
   }
  },
  "Nick Autry": {
@@ -2501,17 +3724,17 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 4,
   "cuts": 1,
-  "grossStreams": 575448,
-  "netStreams": 311392,
-  "grossSpins": 2,
-  "netSpins": 0,
-  "lumStreams": 444328,
-  "lumStreamsNet": 236270,
+  "grossStreams": 638022,
+  "netStreams": 347963,
+  "grossSpins": 3,
+  "netSpins": 1,
+  "lumStreams": 488797,
+  "lumStreamsNet": 262065,
   "lumSpins": 0,
   "lumSpinsNet": 0,
   "avgShare": 0.45,
-  "avgHoldDays": 304,
-  "maxHoldDays": 431,
+  "avgHoldDays": 336,
+  "maxHoldDays": 463,
   "topArtists": [
    {
     "artist": "John Daly",
@@ -2526,11 +3749,11 @@ window.LYRIC_WRITERS = {
     "n": 1
    },
    {
-    "artist": "Brody Clementi",
+    "artist": "Restless Road",
     "n": 1
    },
    {
-    "artist": "Jeff Bates",
+    "artist": "Brody Clementi",
     "n": 1
    }
   ],
@@ -2538,114 +3761,37 @@ window.LYRIC_WRITERS = {
    {
     "song": "Maybe Baby",
     "artist": "Brody Clementi",
-    "net": 238315,
-    "gross": 357456
+    "net": 269585,
+    "gross": 404358
    },
    {
     "song": "All For You",
     "artist": "Josh Tatofi",
-    "net": 52189,
-    "gross": 156537
+    "net": 56004,
+    "gross": 167980
    },
    {
     "song": "Good Boy",
     "artist": "John Daly",
-    "net": 10048,
-    "gross": 25120
+    "net": 10432,
+    "gross": 26082
    },
    {
     "song": "Good Man Going Home",
     "artist": "Jeff Bates",
-    "net": 5140,
-    "gross": 20561
+    "net": 5328,
+    "gross": 21312
    },
    {
     "song": "Amen And Hell Yeah",
     "artist": "Cassidy Daniels",
-    "net": 3058,
-    "gross": 9173
+    "net": 3522,
+    "gross": 10564
    }
   ],
   "byYear": {
    "2025": 1,
    "2026": 6
-  }
- },
- "Peter Lee Johnson": {
-  "name": "Peter Lee Johnson",
-  "songs": 11,
-  "releases": 11,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 111113429,
-  "netStreams": 3758008,
-  "grossSpins": 162467,
-  "netSpins": 4848,
-  "lumStreams": 196212133,
-  "lumStreamsNet": 4985737,
-  "lumSpins": 175107,
-  "lumSpinsNet": 5532,
-  "avgShare": 0.0461,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Ella Mai",
-    "n": 4
-   },
-   {
-    "artist": "Chris Brown",
-    "n": 2
-   },
-   {
-    "artist": "Victoria Monet",
-    "n": 1
-   },
-   {
-    "artist": "GIVEON",
-    "n": 1
-   },
-   {
-    "artist": "Skrillex",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "My Muse",
-    "artist": "Leon Thomas",
-    "net": 1239623,
-    "gross": 24792462
-   },
-   {
-    "song": "Jezebel",
-    "artist": "GIVEON",
-    "net": 1063727,
-    "gross": 15876523
-   },
-   {
-    "song": "Tell Her",
-    "artist": "Ella Mai",
-    "net": 488022,
-    "gross": 24401137
-   },
-   {
-    "song": "Yo Yan",
-    "artist": "Skrillex",
-    "net": 392218,
-    "gross": 1568873
-   },
-   {
-    "song": "100",
-    "artist": "Ella Mai",
-    "net": 356954,
-    "gross": 17847717
-   }
-  ],
-  "byYear": {
-   "2025": 1,
-   "2026": 10
   }
  },
  "Hamish": {
@@ -2655,15 +3801,15 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 62142543,
-  "netStreams": 12180159,
-  "grossSpins": 3761,
-  "netSpins": 541,
-  "lumStreams": 20384625,
-  "lumStreamsNet": 4194993,
-  "lumSpins": 518,
-  "lumSpinsNet": 98,
-  "avgShare": 0.1546,
+  "grossStreams": 64561235,
+  "netStreams": 12821291,
+  "grossSpins": 3856,
+  "netSpins": 555,
+  "lumStreams": 20621199,
+  "lumStreamsNet": 4315588,
+  "lumSpins": 128,
+  "lumSpinsNet": 21,
+  "avgShare": 0.1605,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
@@ -2692,32 +3838,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Cannibalism",
     "artist": "Slayyyter",
-    "net": 5030896,
-    "gross": 23956650
+    "net": 5431844,
+    "gross": 25865924
    },
    {
     "song": "Bad Kids",
     "artist": "347aidan",
-    "net": 3069817,
-    "gross": 12279271
+    "net": 3080042,
+    "gross": 12320168
    },
    {
     "song": "Shake The City",
     "artist": "Knock2",
-    "net": 1186110,
-    "gross": 5930552
+    "net": 1210145,
+    "gross": 6050726
    },
    {
     "song": "Is This My Life",
     "artist": "Angelo Mota",
-    "net": 579097,
-    "gross": 1158194
+    "net": 711507,
+    "gross": 1423014
    },
    {
     "song": "You Ain't Gotta",
     "artist": "Albert Posis",
-    "net": 527053,
-    "gross": 2108213
+    "net": 537965,
+    "gross": 2151862
    }
   ],
   "byYear": {
@@ -2728,86 +3874,6 @@ window.LYRIC_WRITERS = {
    "2026": 8
   }
  },
- "Adam Chaffins": {
-  "name": "Adam Chaffins",
-  "songs": 30,
-  "releases": 27,
-  "upcoming": 0,
-  "holds": 1,
-  "cuts": 2,
-  "grossStreams": 724082,
-  "netStreams": 298271,
-  "grossSpins": 800,
-  "netSpins": 267,
-  "lumStreams": 1265730,
-  "lumStreamsNet": 454907,
-  "lumSpins": 5972,
-  "lumSpinsNet": 1991,
-  "avgShare": 0.4945,
-  "avgHoldDays": 911,
-  "maxHoldDays": 911,
-  "topArtists": [
-   {
-    "artist": "Adam Chaffins",
-    "n": 15
-   },
-   {
-    "artist": "Brit Taylor",
-    "n": 8
-   },
-   {
-    "artist": "Kenny Chesney",
-    "n": 1
-   },
-   {
-    "artist": "Joshua Ray Walker",
-    "n": 1
-   },
-   {
-    "artist": "Carolina Story",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Shot A Car Into Space",
-    "artist": "Kenny Chesney",
-    "net": 90235,
-    "gross": 270651
-   },
-   {
-    "song": "Dive Bar Moses",
-    "artist": "Adam Chaffins",
-    "net": 39696,
-    "gross": 39696
-   },
-   {
-    "song": "Warning You Whiskey",
-    "artist": "Brit Taylor",
-    "net": 17153,
-    "gross": 51450
-   },
-   {
-    "song": "King Of Coal Dust County",
-    "artist": "Adam Chaffins",
-    "net": 15840,
-    "gross": 47513
-   },
-   {
-    "song": "Living Till My Dying Day",
-    "artist": "Adam Chaffins",
-    "net": 15198,
-    "gross": 30397
-   }
-  ],
-  "byYear": {
-   "2022": 1,
-   "2023": 2,
-   "2024": 3,
-   "2025": 7,
-   "2026": 16
-  }
- },
  "Brinley Addington": {
   "name": "Brinley Addington",
   "songs": 23,
@@ -2815,28 +3881,28 @@ window.LYRIC_WRITERS = {
   "upcoming": 1,
   "holds": 6,
   "cuts": 2,
-  "grossStreams": 3928377,
-  "netStreams": 2355032,
-  "grossSpins": 39,
-  "netSpins": 26,
-  "lumStreams": 1770910,
-  "lumStreamsNet": 847999,
+  "grossStreams": 4045218,
+  "netStreams": 2424194,
+  "grossSpins": 62,
+  "netSpins": 41,
+  "lumStreams": 1757754,
+  "lumStreamsNet": 835968,
   "lumSpins": 0,
   "lumSpinsNet": 0,
   "avgShare": 0.5109,
-  "avgHoldDays": 548,
-  "maxHoldDays": 977,
+  "avgHoldDays": 580,
+  "maxHoldDays": 1009,
   "topArtists": [
-   {
-    "artist": "McCoy Moore",
-    "n": 3
-   },
    {
     "artist": "Brinley Addington",
     "n": 3
    },
    {
     "artist": "Brooke Lee",
+    "n": 3
+   },
+   {
+    "artist": "McCoy Moore",
     "n": 3
    },
    {
@@ -2852,32 +3918,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "This Party Sucks",
     "artist": "Ryan Hurd",
-    "net": 708515,
-    "gross": 944687
+    "net": 715935,
+    "gross": 954581
    },
    {
     "song": "Ride It Out",
     "artist": "Alli Walker",
-    "net": 620315,
-    "gross": 930426
+    "net": 654679,
+    "gross": 981970
    },
    {
     "song": "Sadder Day",
     "artist": "Craig Campbell",
-    "net": 344974,
-    "gross": 689949
+    "net": 356388,
+    "gross": 712776
    },
    {
     "song": "I've Been Thinking",
     "artist": "Brooke Lee",
-    "net": 231388,
-    "gross": 347065
+    "net": 237943,
+    "gross": 356897
    },
    {
     "song": "Can't Make That Up",
     "artist": "McCoy Moore",
-    "net": 124250,
-    "gross": 372677
+    "net": 126022,
+    "gross": 377991
    }
   ],
   "byYear": {
@@ -2887,136 +3953,161 @@ window.LYRIC_WRITERS = {
    "2026": 4
   }
  },
- "Ben Samama": {
-  "name": "Ben Samama",
-  "songs": 35,
-  "releases": 21,
-  "upcoming": 4,
-  "holds": 5,
-  "cuts": 5,
-  "grossStreams": 58490137,
-  "netStreams": 9791954,
-  "grossSpins": 695,
-  "netSpins": 134,
-  "lumStreams": 12704314,
-  "lumStreamsNet": 2281288,
-  "lumSpins": 183,
-  "lumSpinsNet": 36,
-  "avgShare": 0.251,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Michael Aldag",
-    "n": 7
-   },
-   {
-    "artist": "AJ McClean",
-    "n": 6
-   },
-   {
-    "artist": "ZEROBASEONE",
-    "n": 2
-   },
-   {
-    "artist": "Matt Hansen",
-    "n": 2
-   },
-   {
-    "artist": "Xdinary Heroes",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Top 5",
-    "artist": "ZEROBASEONE",
-    "net": 3812042,
-    "gross": 17430466
-   },
-   {
-    "song": "Somewhere In Between",
-    "artist": "Matt Hansen",
-    "net": 2911627,
-    "gross": 11646509
-   },
-   {
-    "song": "Everything Is Love",
-    "artist": "AHOF",
-    "net": 1046658,
-    "gross": 4757540
-   },
-   {
-    "song": "Breathe",
-    "artist": "Marlon Hoffstadt",
-    "net": 960172,
-    "gross": 4800863
-   },
-   {
-    "song": "Mismatch",
-    "artist": "&TEAM",
-    "net": 286670,
-    "gross": 13782215
-   }
-  ],
-  "byYear": {
-   "2025": 5,
-   "2026": 16
-  }
- },
- "Billy F. Gibbons": {
-  "name": "Billy F. Gibbons",
-  "songs": 4,
-  "releases": 4,
+ "Angelo Mota": {
+  "name": "Angelo Mota",
+  "songs": 135,
+  "releases": 135,
   "upcoming": 0,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 1190004,
-  "netStreams": 546391,
-  "grossSpins": 395,
-  "netSpins": 213,
-  "lumStreams": 857044,
-  "lumStreamsNet": 390419,
-  "lumSpins": 41,
-  "lumSpinsNet": 21,
-  "avgShare": 0.75,
+  "grossStreams": 41064014,
+  "netStreams": 28484569,
+  "grossSpins": 142,
+  "netSpins": 114,
+  "lumStreams": 5545666,
+  "lumStreamsNet": 2956983,
+  "lumSpins": 16,
+  "lumSpinsNet": 3,
+  "avgShare": 0.805,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Billy F Gibbons",
-    "n": 4
+    "artist": "Angelo Mota",
+    "n": 93
+   },
+   {
+    "artist": "HYMN",
+    "n": 40
+   },
+   {
+    "artist": "Hongjoong",
+    "n": 1
+   },
+   {
+    "artist": "Lecrae",
+    "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Livin' It Up Down In Texas",
-    "artist": "Billy F Gibbons",
-    "net": 276544,
-    "gross": 829468
+    "song": "Madonna",
+    "artist": "Angelo Mota",
+    "net": 5895150,
+    "gross": 5895150
    },
    {
-    "song": "Brown Paper Bag",
-    "artist": "Billy F Gibbons",
-    "net": 181405,
-    "gross": 272094
+    "song": "Do Not Disturb",
+    "artist": "Angelo Mota",
+    "net": 3344850,
+    "gross": 4778358
    },
    {
-    "song": "Hangin On A Cliff",
-    "artist": "Billy F Gibbons",
-    "net": 46544,
-    "gross": 46544
+    "song": "All Good",
+    "artist": "Angelo Mota",
+    "net": 2438385,
+    "gross": 2868689
    },
    {
-    "song": "Like The High",
-    "artist": "Billy F Gibbons",
-    "net": 41898,
-    "gross": 41898
+    "song": "14Grams",
+    "artist": "Angelo Mota",
+    "net": 2287367,
+    "gross": 2287367
+   },
+   {
+    "song": "First Gear",
+    "artist": "Angelo Mota",
+    "net": 2032615,
+    "gross": 3695665
    }
   ],
   "byYear": {
-   "2025": 1,
-   "2026": 3
+   "2016": 10,
+   "2017": 2,
+   "2018": 11,
+   "2019": 8,
+   "2020": 6,
+   "2021": 13,
+   "2022": 6,
+   "2023": 42,
+   "2024": 19,
+   "2025": 6,
+   "2026": 12
+  }
+ },
+ "LECADE": {
+  "name": "LECADE",
+  "songs": 19,
+  "releases": 17,
+  "upcoming": 1,
+  "holds": 1,
+  "cuts": 0,
+  "grossStreams": 29688101,
+  "netStreams": 9463081,
+  "grossSpins": 1,
+  "netSpins": 0,
+  "lumStreams": 12117695,
+  "lumStreamsNet": 3938942,
+  "lumSpins": 2,
+  "lumSpinsNet": 1,
+  "avgShare": 0.357,
+  "avgHoldDays": 454,
+  "maxHoldDays": 454,
+  "topArtists": [
+   {
+    "artist": "LECADE",
+    "n": 16
+   },
+   {
+    "artist": "Big Mo",
+    "n": 1
+   },
+   {
+    "artist": "Clever",
+    "n": 1
+   },
+   {
+    "artist": "Avery Roberson",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Gave It Up",
+    "artist": "LECADE",
+    "net": 2862970,
+    "gross": 11451882
+   },
+   {
+    "song": "Bed We Made",
+    "artist": "LECADE",
+    "net": 2019199,
+    "gross": 4038398
+   },
+   {
+    "song": "You Get Me",
+    "artist": "LECADE",
+    "net": 1772783,
+    "gross": 5317287
+   },
+   {
+    "song": "Liquor & Cigarettes",
+    "artist": "LECADE",
+    "net": 1432977,
+    "gross": 4298072
+   },
+   {
+    "song": "Talk",
+    "artist": "LECADE",
+    "net": 254040,
+    "gross": 761968
+   }
+  ],
+  "byYear": {
+   "2023": 1,
+   "2024": 3,
+   "2025": 6,
+   "2026": 8
   }
  },
  "Coleton Rubin": {
@@ -3026,12 +4117,12 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 1542105,
-  "netStreams": 357415,
-  "grossSpins": 69,
-  "netSpins": 10,
-  "lumStreams": 1085499,
-  "lumStreamsNet": 292191,
+  "grossStreams": 702696,
+  "netStreams": 255748,
+  "grossSpins": 3,
+  "netSpins": 0,
+  "lumStreams": 1815209,
+  "lumStreamsNet": 417682,
   "lumSpins": 0,
   "lumSpinsNet": 0,
   "avgShare": 0.5306,
@@ -3047,48 +4138,351 @@ window.LYRIC_WRITERS = {
     "n": 1
    },
    {
-    "artist": "Bella Poarch",
+    "artist": "Tanner Grigoli",
     "n": 1
    },
    {
-    "artist": "Tanner Grigoli",
+    "artist": "Bella Poarch",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Talk",
-    "artist": "Hudson Stone",
-    "net": 148585,
-    "gross": 990570
-   },
-   {
     "song": "Down",
     "artist": "Bella Poarch",
-    "net": 71270,
-    "gross": 356351
+    "net": 93890,
+    "gross": 469454
    },
    {
     "song": "Take My Bones",
     "artist": "Camylio",
-    "net": 53246,
-    "gross": 53246
+    "net": 60510,
+    "gross": 60510
    },
    {
     "song": "Before You Do",
     "artist": "Camylio",
-    "net": 37922,
-    "gross": 56881
+    "net": 42526,
+    "gross": 63786
    },
    {
     "song": "Summer In Jersey",
     "artist": "Tanner Grigoli",
-    "net": 30944,
-    "gross": 61888
+    "net": 41430,
+    "gross": 82860
+   },
+   {
+    "song": "Ashes",
+    "artist": "Camylio",
+    "net": 17391,
+    "gross": 26086
    }
   ],
   "byYear": {
    "2026": 6
+  }
+ },
+ "Patrick Ridgen": {
+  "name": "Patrick Ridgen",
+  "songs": 21,
+  "releases": 21,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 7248781,
+  "netStreams": 2026658,
+  "grossSpins": 352,
+  "netSpins": 88,
+  "lumStreams": 1305729,
+  "lumStreamsNet": 329700,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.3905,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "RAINNE",
+    "n": 3
+   },
+   {
+    "artist": "Bela Pierce",
+    "n": 3
+   },
+   {
+    "artist": "Excision",
+    "n": 1
+   },
+   {
+    "artist": "Cham",
+    "n": 1
+   },
+   {
+    "artist": "Teddi Gold",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Psycho Killer",
+    "artist": "RAINNE",
+    "net": 890653,
+    "gross": 2672229
+   },
+   {
+    "song": "DMPB",
+    "artist": "Yung Gravy",
+    "net": 307788,
+    "gross": 2051921
+   },
+   {
+    "song": "Temporary Blue",
+    "artist": "Excision",
+    "net": 209697,
+    "gross": 838788
+   },
+   {
+    "song": "Wild And Free",
+    "artist": "Brooke Lee",
+    "net": 182196,
+    "gross": 182196
+   },
+   {
+    "song": "Monster",
+    "artist": "RAINNE",
+    "net": 115574,
+    "gross": 462298
+   }
+  ],
+  "byYear": {
+   "2019": 3,
+   "2022": 8,
+   "2024": 6,
+   "2025": 1,
+   "2026": 3
+  }
+ },
+ "Erik Belz": {
+  "name": "Erik Belz",
+  "songs": 4,
+  "releases": 4,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 2590046,
+  "netStreams": 185056,
+  "grossSpins": 344,
+  "netSpins": 8,
+  "lumStreams": 801539,
+  "lumStreamsNet": 65685,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.3937,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Aviella",
+    "n": 1
+   },
+   {
+    "artist": "Bryce Vine",
+    "n": 1
+   },
+   {
+    "artist": "First Time Thieves",
+    "n": 1
+   },
+   {
+    "artist": "Xandra,Bryce Vine",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Something That You're Not",
+    "artist": "Bryce Vine",
+    "net": 114452,
+    "gross": 1144527
+   },
+   {
+    "song": "Dramatic",
+    "artist": "Aviella",
+    "net": 35245,
+    "gross": 78323
+   },
+   {
+    "song": "Superstar",
+    "artist": "Xandra,Bryce Vine",
+    "net": 34149,
+    "gross": 1365987
+   },
+   {
+    "song": "Sound Of The Spotlight",
+    "artist": "First Time Thieves",
+    "net": 1209,
+    "gross": 1209
+   }
+  ],
+  "byYear": {
+   "2022": 1,
+   "2024": 2,
+   "2025": 1
+  }
+ },
+ "RYON": {
+  "name": "RYON",
+  "songs": 6,
+  "releases": 6,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 2137682,
+  "netStreams": 339185,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 709987,
+  "lumStreamsNet": 108085,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.3972,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Ryon's World",
+    "n": 1
+   },
+   {
+    "artist": "The Ready Set",
+    "n": 1
+   },
+   {
+    "artist": "Backpack Jones",
+    "n": 1
+   },
+   {
+    "artist": "9rofit",
+    "n": 1
+   },
+   {
+    "artist": "Bela Pierce",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "DMPB",
+    "artist": "Yung Gravy",
+    "net": 307788,
+    "gross": 2051921
+   },
+   {
+    "song": "Everything I Love",
+    "artist": "Bela Pierce",
+    "net": 15838,
+    "gross": 39596
+   },
+   {
+    "song": "Interlude / The Light",
+    "artist": "The Ready Set",
+    "net": 15043,
+    "gross": 45135
+   },
+   {
+    "song": "Erase Me",
+    "artist": "Ryon's World",
+    "net": 515,
+    "gross": 1030
+   }
+  ],
+  "byYear": {
+   "2022": 2,
+   "2024": 4
+  }
+ },
+ "Timothy Prater": {
+  "name": "Timothy Prater",
+  "songs": 26,
+  "releases": 26,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 4542682,
+  "netStreams": 894653,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 237154,
+  "lumStreamsNet": 31796,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.3883,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Valley Grl",
+    "n": 8
+   },
+   {
+    "artist": "Capri Everitt",
+    "n": 6
+   },
+   {
+    "artist": "Chris Bloom",
+    "n": 4
+   },
+   {
+    "artist": "Sunnie",
+    "n": 2
+   },
+   {
+    "artist": "AYELLE",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Comfortable",
+    "artist": "Elhae",
+    "net": 407449,
+    "gross": 3259592
+   },
+   {
+    "song": "Runnin",
+    "artist": "Capri Everitt",
+    "net": 104220,
+    "gross": 312037
+   },
+   {
+    "song": "Everything Stops",
+    "artist": "Sunnie",
+    "net": 83809,
+    "gross": 167619
+   },
+   {
+    "song": "Breath on Me",
+    "artist": "Capri Everitt",
+    "net": 42248,
+    "gross": 105622
+   },
+   {
+    "song": "Spiders",
+    "artist": "Capri Everitt",
+    "net": 38588,
+    "gross": 115880
+   }
+  ],
+  "byYear": {
+   "2015": 1,
+   "2016": 1,
+   "2019": 1,
+   "2020": 3,
+   "2021": 5,
+   "2022": 7,
+   "2023": 1,
+   "2024": 2,
+   "2025": 5
   }
  },
  "Jason Vance Harris": {
@@ -3098,14 +4492,14 @@ window.LYRIC_WRITERS = {
   "upcoming": 1,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 22513626,
-  "netStreams": 3144878,
-  "grossSpins": 595,
-  "netSpins": 49,
-  "lumStreams": 12709402,
-  "lumStreamsNet": 1632713,
-  "lumSpins": 252,
-  "lumSpinsNet": 20,
+  "grossStreams": 26713074,
+  "netStreams": 3569832,
+  "grossSpins": 625,
+  "netSpins": 50,
+  "lumStreams": 15068640,
+  "lumStreamsNet": 1756808,
+  "lumSpins": 579,
+  "lumSpinsNet": 52,
   "avgShare": 0.2479,
   "avgHoldDays": null,
   "maxHoldDays": null,
@@ -3135,32 +4529,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Marianne",
     "artist": "Eli",
-    "net": 1211749,
-    "gross": 2423499
+    "net": 1233134,
+    "gross": 2466269
    },
    {
     "song": "Estranged",
     "artist": "Beabadoobee",
-    "net": 617273,
-    "gross": 4115158
+    "net": 829997,
+    "gross": 5533319
    },
    {
     "song": "Switchblade",
     "artist": "Beabadoobee",
-    "net": 456369,
-    "gross": 9127392
+    "net": 522433,
+    "gross": 10448678
    },
    {
     "song": "Despite That",
     "artist": "Beabadoobee",
-    "net": 267847,
-    "gross": 1785647
+    "net": 337958,
+    "gross": 2253058
    },
    {
-    "song": "I Wish I Was A Girl",
-    "artist": "Eli",
-    "net": 179148,
-    "gross": 358297
+    "song": "In Motion",
+    "artist": "Beabadoobee",
+    "net": 188889,
+    "gross": 3777791
    }
   ],
   "byYear": {
@@ -3169,1089 +4563,83 @@ window.LYRIC_WRITERS = {
    "2026": 5
   }
  },
- "Connor McCutcheon": {
-  "name": "Connor McCutcheon",
-  "songs": 49,
-  "releases": 31,
+ "Sawyer Utah": {
+  "name": "Sawyer Utah",
+  "songs": 32,
+  "releases": 32,
   "upcoming": 0,
-  "holds": 16,
-  "cuts": 2,
-  "grossStreams": 9936137,
-  "netStreams": 3417888,
-  "grossSpins": 29,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 34910628,
+  "netStreams": 13825185,
+  "grossSpins": 18,
   "netSpins": 8,
-  "lumStreams": 6750717,
-  "lumStreamsNet": 1764619,
-  "lumSpins": 10,
-  "lumSpinsNet": 2,
-  "avgShare": 0.3769,
-  "avgHoldDays": 148,
-  "maxHoldDays": 925,
+  "lumStreams": 8667482,
+  "lumStreamsNet": 3772321,
+  "lumSpins": 1,
+  "lumSpinsNet": 0,
+  "avgShare": 0.5536,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
   "topArtists": [
    {
+    "artist": "Sawyer Utah",
+    "n": 13
+   },
+   {
+    "artist": "Zach Hood",
+    "n": 10
+   },
+   {
+    "artist": "mxrgan",
+    "n": 3
+   },
+   {
+    "artist": "Alex Angelo",
+    "n": 1
+   },
+   {
     "artist": "Connor McCutcheon",
-    "n": 21
-   },
-   {
-    "artist": "Blake Proehl",
-    "n": 16
-   },
-   {
-    "artist": "Midnight Til Morning",
-    "n": 1
-   },
-   {
-    "artist": "Tyler Nance",
-    "n": 1
-   },
-   {
-    "artist": "Alli Leighann",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Ways Away",
-    "artist": "Tyler Nance",
-    "net": 475367,
-    "gross": 1901469
+    "song": "Beautiful As You",
+    "artist": "Zach Hood",
+    "net": 3007480,
+    "gross": 9023345
    },
    {
-    "song": "Top Of The Hill",
-    "artist": "Connor McCutcheon",
-    "net": 366868,
-    "gross": 550275
+    "song": "Neon Skies",
+    "artist": "Zach Hood",
+    "net": 2828922,
+    "gross": 5657844
    },
    {
-    "song": "Girlfriend's Got A Boyfriend",
-    "artist": "Cole Goodwin",
-    "net": 327446,
-    "gross": 982437
+    "song": "Simple Life",
+    "artist": "Zach Hood",
+    "net": 1161179,
+    "gross": 2322359
    },
    {
-    "song": "Whiskey's Already Workin'",
-    "artist": "Connor McCutcheon",
-    "net": 305603,
-    "gross": 305603
+    "song": "Happy Ever After",
+    "artist": "Zach Hood",
+    "net": 846463,
+    "gross": 3385855
    },
    {
-    "song": "She Got It",
-    "artist": "Blake Proehl",
-    "net": 260477,
-    "gross": 1562555
+    "song": "Middle Of Nowhere",
+    "artist": "Zach Hood",
+    "net": 795991,
+    "gross": 3979956
    }
   ],
   "byYear": {
    "2023": 2,
-   "2024": 7,
-   "2025": 15,
-   "2026": 9
-  }
- },
- "Angelo Mota": {
-  "name": "Angelo Mota",
-  "songs": 134,
-  "releases": 134,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 39498376,
-  "netStreams": 27841878,
-  "grossSpins": 136,
-  "netSpins": 112,
-  "lumStreams": 5163278,
-  "lumStreamsNet": 2809853,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.806,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Angelo Mota",
-    "n": 92
-   },
-   {
-    "artist": "HYMN",
-    "n": 40
-   },
-   {
-    "artist": "Hongjoong",
-    "n": 1
-   },
-   {
-    "artist": "Lecrae",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Madonna",
-    "artist": "Angelo Mota",
-    "net": 5872920,
-    "gross": 5872920
-   },
-   {
-    "song": "Do Not Disturb",
-    "artist": "Angelo Mota",
-    "net": 3327734,
-    "gross": 4753906
-   },
-   {
-    "song": "All Good",
-    "artist": "Angelo Mota",
-    "net": 2332981,
-    "gross": 2744684
-   },
-   {
-    "song": "14Grams",
-    "artist": "Angelo Mota",
-    "net": 2266747,
-    "gross": 2266747
-   },
-   {
-    "song": "First Gear",
-    "artist": "Angelo Mota",
-    "net": 2022735,
-    "gross": 3677701
-   }
-  ],
-  "byYear": {
-   "2016": 10,
-   "2017": 2,
-   "2018": 11,
-   "2019": 8,
-   "2020": 6,
-   "2021": 13,
-   "2022": 6,
-   "2023": 41,
-   "2024": 19,
-   "2025": 6,
-   "2026": 12
-  }
- },
- "LECADE": {
-  "name": "LECADE",
-  "songs": 19,
-  "releases": 17,
-  "upcoming": 1,
-  "holds": 1,
-  "cuts": 0,
-  "grossStreams": 29044615,
-  "netStreams": 9256306,
-  "grossSpins": 1,
-  "netSpins": 0,
-  "lumStreams": 12204093,
-  "lumStreamsNet": 3957170,
-  "lumSpins": 2,
-  "lumSpinsNet": 1,
-  "avgShare": 0.357,
-  "avgHoldDays": 422,
-  "maxHoldDays": 422,
-  "topArtists": [
-   {
-    "artist": "LECADE",
-    "n": 16
-   },
-   {
-    "artist": "Big Mo",
-    "n": 1
-   },
-   {
-    "artist": "Avery Roberson",
-    "n": 1
-   },
-   {
-    "artist": "Clever",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Gave It Up",
-    "artist": "LECADE",
-    "net": 2828991,
-    "gross": 11315966
-   },
-   {
-    "song": "Bed We Made",
-    "artist": "LECADE",
-    "net": 1990638,
-    "gross": 3981277
-   },
-   {
-    "song": "You Get Me",
-    "artist": "LECADE",
-    "net": 1743205,
-    "gross": 5228572
-   },
-   {
-    "song": "Liquor & Cigarettes",
-    "artist": "LECADE",
-    "net": 1408577,
-    "gross": 4224888
-   },
-   {
-    "song": "Talk",
-    "artist": "LECADE",
-    "net": 237550,
-    "gross": 712509
-   }
-  ],
-  "byYear": {
-   "2023": 1,
-   "2024": 3,
-   "2025": 6,
-   "2026": 8
-  }
- },
- "Autumn Rowe": {
-  "name": "Autumn Rowe",
-  "songs": 21,
-  "releases": 20,
-  "upcoming": 0,
-  "holds": 1,
-  "cuts": 0,
-  "grossStreams": 46646220,
-  "netStreams": 8199250,
-  "grossSpins": 26077,
-  "netSpins": 9640,
-  "lumStreams": 8568697,
-  "lumStreamsNet": 1855262,
-  "lumSpins": 904,
-  "lumSpinsNet": 316,
-  "avgShare": 0.2912,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "MILCK",
-    "n": 2
-   },
-   {
-    "artist": "Lukas Graham",
-    "n": 2
-   },
-   {
-    "artist": "Th3dstream",
-    "n": 2
-   },
-   {
-    "artist": "Eden Golan",
-    "n": 1
-   },
-   {
-    "artist": "Musza",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "More To Lose",
-    "artist": "Miley Cyrus",
-    "net": 3153271,
-    "gross": 31532716
-   },
-   {
-    "song": "Magic",
-    "artist": "Andy Grammer",
-    "net": 1704730,
-    "gross": 5529454
-   },
-   {
-    "song": "Joy",
-    "artist": "Angelique Kidjo",
-    "net": 1474505,
-    "gross": 4212873
-   },
-   {
-    "song": "Cheat Code",
-    "artist": "Lukas Graham",
-    "net": 1335872,
-    "gross": 3083019
-   },
-   {
-    "song": "Do It All Again",
-    "artist": "Jon Batiste",
-    "net": 228301,
-    "gross": 684974
-   }
-  ],
-  "byYear": {
-   "2022": 3,
    "2024": 10,
-   "2025": 4,
-   "2026": 3
-  }
- },
- "Will Jay": {
-  "name": "Will Jay",
-  "songs": 1,
-  "releases": 1,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 3046453,
-  "netStreams": 2636400,
-  "grossSpins": 3,
-  "netSpins": 2,
-  "lumStreams": 532882,
-  "lumStreamsNet": 461156,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.8654,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "&TEAM",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Accelerate",
-    "artist": "&TEAM",
-    "net": 2636400,
-    "gross": 3046453
-   }
-  ],
-  "byYear": {
-   "2026": 1
-  }
- },
- "Joy Williams": {
-  "name": "Joy Williams",
-  "songs": 11,
-  "releases": 10,
-  "upcoming": 0,
-  "holds": 1,
-  "cuts": 0,
-  "grossStreams": 10521914,
-  "netStreams": 5354539,
-  "grossSpins": 329,
-  "netSpins": 127,
-  "lumStreams": 4702995,
-  "lumStreamsNet": 2272392,
-  "lumSpins": 92,
-  "lumSpinsNet": 30,
-  "avgShare": 0.497,
-  "avgHoldDays": 954,
-  "maxHoldDays": 954,
-  "topArtists": [
-   {
-    "artist": "Vince Gill",
-    "n": 2
-   },
-   {
-    "artist": "Forest Black",
-    "n": 1
-   },
-   {
-    "artist": "Caroline Jones",
-    "n": 1
-   },
-   {
-    "artist": "Noah Guthrie",
-    "n": 1
-   },
-   {
-    "artist": "Lenny Pey",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "You'll Be The Proof",
-    "artist": "Forest Black",
-    "net": 2694011,
-    "gross": 5388022
-   },
-   {
-    "song": "Oxygen Mask",
-    "artist": "Sasha Alex Sloan",
-    "net": 1438639,
-    "gross": 2158175
-   },
-   {
-    "song": "Somebody's Child",
-    "artist": "Blessing Offor",
-    "net": 661517,
-    "gross": 1984156
-   },
-   {
-    "song": "Nicotine Patch",
-    "artist": "Tim Gallagher",
-    "net": 309240,
-    "gross": 463838
-   },
-   {
-    "song": "Shake Ya Boots",
-    "artist": "RaeLynn",
-    "net": 201020,
-    "gross": 402041
-   }
-  ],
-  "byYear": {
-   "2023": 1,
-   "2024": 4,
-   "2025": 2,
-   "2026": 3
-  }
- },
- "Volta": {
-  "name": "Volta",
-  "songs": 9,
-  "releases": 8,
-  "upcoming": 1,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 243796814,
-  "netStreams": 42133230,
-  "grossSpins": 8931,
-  "netSpins": 1082,
-  "lumStreams": 144383176,
-  "lumStreamsNet": 29856689,
-  "lumSpins": 3221,
-  "lumSpinsNet": 542,
-  "avgShare": 0.1428,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Baby Keem",
-    "n": 5
-   },
-   {
-    "artist": "LISA",
-    "n": 1
-   },
-   {
-    "artist": "JENNIE",
-    "n": 1
-   },
-   {
-    "artist": "FKA Twigs",
-    "n": 1
-   },
-   {
-    "artist": "Playboi Carti",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "House Money",
-    "artist": "Baby Keem",
-    "net": 22509315,
-    "gross": 34105023
-   },
-   {
-    "song": "SaWaDiKa",
-    "artist": "LISA",
-    "net": 12040475,
-    "gross": 96323806
-   },
-   {
-    "song": "Heaven",
-    "artist": "JENNIE",
-    "net": 2830680,
-    "gross": 25161608
-   },
-   {
-    "song": "Highway 95 pt.2",
-    "artist": "Baby Keem",
-    "net": 1989617,
-    "gross": 18734624
-   },
-   {
-    "song": "Dramatic Girl",
-    "artist": "Baby Keem",
-    "net": 1203904,
-    "gross": 30097606
-   }
-  ],
-  "byYear": {
-   "2026": 8
-  }
- },
- "Brooke Lee": {
-  "name": "Brooke Lee",
-  "songs": 28,
-  "releases": 24,
-  "upcoming": 1,
-  "holds": 2,
-  "cuts": 1,
-  "grossStreams": 4435847,
-  "netStreams": 2539671,
-  "grossSpins": 1,
-  "netSpins": 0,
-  "lumStreams": 2816852,
-  "lumStreamsNet": 1565052,
-  "lumSpins": 1,
-  "lumSpinsNet": 0,
-  "avgShare": 0.6316,
-  "avgHoldDays": 731,
-  "maxHoldDays": 844,
-  "topArtists": [
-   {
-    "artist": "Brooke Lee",
-    "n": 23
-   },
-   {
-    "artist": "Tanner Gomes",
-    "n": 1
-   },
-   {
-    "artist": "Brooke Lee,Gabe Bradley",
-    "n": 1
-   },
-   {
-    "artist": "ATLUS",
-    "n": 1
-   },
-   {
-    "artist": "Jac Ross",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "So Beautiful",
-    "artist": "Brooke Lee",
-    "net": 680427,
-    "gross": 1360855
-   },
-   {
-    "song": "Driver Drive",
-    "artist": "Brooke Lee",
-    "net": 259652,
-    "gross": 409934
-   },
-   {
-    "song": "I've Been Thinking",
-    "artist": "Brooke Lee",
-    "net": 231388,
-    "gross": 347065
-   },
-   {
-    "song": "Wild And Free",
-    "artist": "Brooke Lee",
-    "net": 177938,
-    "gross": 177938
-   },
-   {
-    "song": "Head In The Clouds",
-    "artist": "Brooke Lee",
-    "net": 170876,
-    "gross": 256302
-   }
-  ],
-  "byYear": {
-   "2023": 6,
-   "2024": 1,
-   "2025": 10,
-   "2026": 9
-  }
- },
- "Matthew Morrisey": {
-  "name": "Matthew Morrisey",
-  "songs": 30,
-  "releases": 22,
-  "upcoming": 2,
-  "holds": 6,
-  "cuts": 0,
-  "grossStreams": 9774002,
-  "netStreams": 4781116,
-  "grossSpins": 3321,
-  "netSpins": 1660,
-  "lumStreams": 4224760,
-  "lumStreamsNet": 1787888,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.5289,
-  "avgHoldDays": 701,
-  "maxHoldDays": 925,
-  "topArtists": [
-   {
-    "artist": "Jess Moskaluke",
-    "n": 5
-   },
-   {
-    "artist": "Jordana Bryant",
-    "n": 3
-   },
-   {
-    "artist": "Morgan Myles",
-    "n": 2
-   },
-   {
-    "artist": "The Kruse Brothers",
-    "n": 2
-   },
-   {
-    "artist": "Gowa Gibbs",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "On The Fence",
-    "artist": "Gowa Gibbs",
-    "net": 1438855,
-    "gross": 2158175
-   },
-   {
-    "song": "Talking Bout Tonight",
-    "artist": "The Kruse Brothers",
-    "net": 869864,
-    "gross": 1739729
-   },
-   {
-    "song": "Take It As A Blessing",
-    "artist": "Jordana Bryant",
-    "net": 455077,
-    "gross": 682582
-   },
-   {
-    "song": "Love On The Radio",
-    "artist": "Clayton Mullen",
-    "net": 424755,
-    "gross": 1699022
-   },
-   {
-    "song": "Nicotine Patch",
-    "artist": "Tim Gallagher",
-    "net": 309240,
-    "gross": 463838
-   }
-  ],
-  "byYear": {
-   "2023": 1,
-   "2024": 6,
    "2025": 13,
-   "2026": 4
-  }
- },
- "Marco Ochoa": {
-  "name": "Marco Ochoa",
-  "songs": 23,
-  "releases": 23,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 10699010,
-  "netStreams": 10668982,
-  "grossSpins": 25,
-  "netSpins": 25,
-  "lumStreams": 5687289,
-  "lumStreamsNet": 5659301,
-  "lumSpins": 44,
-  "lumSpinsNet": 44,
-  "avgShare": 0.9783,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Mustard Service",
-    "n": 23
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Big Time",
-    "artist": "Mustard Service",
-    "net": 2573515,
-    "gross": 2573515
-   },
-   {
-    "song": "Conversation Overtime",
-    "artist": "Mustard Service",
-    "net": 1430025,
-    "gross": 1430025
-   },
-   {
-    "song": "Going Nowhere",
-    "artist": "Mustard Service",
-    "net": 1289004,
-    "gross": 1289004
-   },
-   {
-    "song": "2am",
-    "artist": "Mustard Service",
-    "net": 1251493,
-    "gross": 1251493
-   },
-   {
-    "song": "I'm An Idiot",
-    "artist": "Mustard Service",
-    "net": 644461,
-    "gross": 644461
-   }
-  ],
-  "byYear": {
-   "2025": 11,
-   "2026": 12
-  }
- },
- "Adam Perez": {
-  "name": "Adam Perez",
-  "songs": 13,
-  "releases": 13,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 9499475,
-  "netStreams": 9469447,
-  "grossSpins": 10,
-  "netSpins": 10,
-  "lumStreams": 4589379,
-  "lumStreamsNet": 4561391,
-  "lumSpins": 29,
-  "lumSpinsNet": 29,
-  "avgShare": 0.9615,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Mustard Service",
-    "n": 13
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Big Time",
-    "artist": "Mustard Service",
-    "net": 2573515,
-    "gross": 2573515
-   },
-   {
-    "song": "Conversation Overtime",
-    "artist": "Mustard Service",
-    "net": 1430025,
-    "gross": 1430025
-   },
-   {
-    "song": "Going Nowhere",
-    "artist": "Mustard Service",
-    "net": 1289004,
-    "gross": 1289004
-   },
-   {
-    "song": "2am",
-    "artist": "Mustard Service",
-    "net": 1251493,
-    "gross": 1251493
-   },
-   {
-    "song": "I'm An Idiot",
-    "artist": "Mustard Service",
-    "net": 644461,
-    "gross": 644461
-   }
-  ],
-  "byYear": {
-   "2025": 11,
-   "2026": 2
-  }
- },
- "Leonardo Cattani": {
-  "name": "Leonardo Cattani",
-  "songs": 13,
-  "releases": 13,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 9499475,
-  "netStreams": 9469447,
-  "grossSpins": 10,
-  "netSpins": 10,
-  "lumStreams": 4589379,
-  "lumStreamsNet": 4561391,
-  "lumSpins": 29,
-  "lumSpinsNet": 29,
-  "avgShare": 0.9615,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Mustard Service",
-    "n": 13
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Big Time",
-    "artist": "Mustard Service",
-    "net": 2573515,
-    "gross": 2573515
-   },
-   {
-    "song": "Conversation Overtime",
-    "artist": "Mustard Service",
-    "net": 1430025,
-    "gross": 1430025
-   },
-   {
-    "song": "Going Nowhere",
-    "artist": "Mustard Service",
-    "net": 1289004,
-    "gross": 1289004
-   },
-   {
-    "song": "2am",
-    "artist": "Mustard Service",
-    "net": 1251493,
-    "gross": 1251493
-   },
-   {
-    "song": "I'm An Idiot",
-    "artist": "Mustard Service",
-    "net": 644461,
-    "gross": 644461
-   }
-  ],
-  "byYear": {
-   "2025": 11,
-   "2026": 2
-  }
- },
- "Joe Janiak": {
-  "name": "Joe Janiak",
-  "songs": 46,
-  "releases": 46,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 64239431,
-  "netStreams": 19815150,
-  "grossSpins": 33313,
-  "netSpins": 6373,
-  "lumStreams": 18273824,
-  "lumStreamsNet": 5140082,
-  "lumSpins": 2572,
-  "lumSpinsNet": 902,
-  "avgShare": 0.6181,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Peacemode",
-    "n": 18
-   },
-   {
-    "artist": "Rachel Grae",
-    "n": 5
-   },
-   {
-    "artist": "Billy Idol",
-    "n": 4
-   },
-   {
-    "artist": "Charlotte MacInnes",
-    "n": 3
-   },
-   {
-    "artist": "Camylio",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Starry Eyed",
-    "artist": "Good Neighbours",
-    "net": 5072086,
-    "gross": 20288345
-   },
-   {
-    "song": "Sweet Nothings",
-    "artist": "oskar med k",
-    "net": 3103456,
-    "gross": 18617016
-   },
-   {
-    "song": "My Love (Is Like A Waterfall)",
-    "artist": "Peacemode",
-    "net": 2221994,
-    "gross": 2221994
-   },
-   {
-    "song": "Come Back Baby",
-    "artist": "Peacemode",
-    "net": 1278544,
-    "gross": 1278544
-   },
-   {
-    "song": "Vienna (Everything's Fine)",
-    "artist": "Vienna Vienna",
-    "net": 904370,
-    "gross": 2713384
-   }
-  ],
-  "byYear": {
-   "2024": 12,
-   "2025": 17,
-   "2026": 17
-  }
- },
- "Angel Delrae": {
-  "name": "Angel Delrae",
-  "songs": 20,
-  "releases": 18,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 2,
-  "grossStreams": 121138394,
-  "netStreams": 30616713,
-  "grossSpins": 71148,
-  "netSpins": 7430,
-  "lumStreams": 79676219,
-  "lumStreamsNet": 8816419,
-  "lumSpins": 2551,
-  "lumSpinsNet": 255,
-  "avgShare": 0.5225,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Angel Delrae",
-    "n": 8
-   },
-   {
-    "artist": "Jay Sean",
-    "n": 2
-   },
-   {
-    "artist": "Lindita",
-    "n": 2
-   },
-   {
-    "artist": "JIHYO",
-    "n": 1
-   },
-   {
-    "artist": "FEYI",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Slip N Slide",
-    "artist": "Wizkid",
-    "net": 20909116,
-    "gross": 20909116
-   },
-   {
-    "song": "This Is",
-    "artist": "Ella Mai",
-    "net": 8869694,
-    "gross": 88696940
-   },
-   {
-    "song": "Curious",
-    "artist": "Shenseea",
-    "net": 486307,
-    "gross": 7719170
-   },
-   {
-    "song": "Distant Lover",
-    "artist": "JIHYO",
-    "net": 132403,
-    "gross": 2648079
-   },
-   {
-    "song": "Body",
-    "artist": "Jay Sean",
-    "net": 87062,
-    "gross": 261213
-   }
-  ],
-  "byYear": {
-   "2020": 1,
-   "2022": 5,
-   "2023": 1,
-   "2024": 7,
-   "2026": 5
-  }
- },
- "Patrick Ridgen": {
-  "name": "Patrick Ridgen",
-  "songs": 21,
-  "releases": 21,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 7151768,
-  "netStreams": 2001444,
-  "grossSpins": 349,
-  "netSpins": 87,
-  "lumStreams": 1332959,
-  "lumStreamsNet": 334543,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.3905,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Bela Pierce",
-    "n": 3
-   },
-   {
-    "artist": "RAINNE",
-    "n": 3
-   },
-   {
-    "artist": "Arkade",
-    "n": 1
-   },
-   {
-    "artist": "Bryce Vine",
-    "n": 1
-   },
-   {
-    "artist": "Johnny Valentine",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Psycho Killer",
-    "artist": "RAINNE",
-    "net": 885357,
-    "gross": 2656339
-   },
-   {
-    "song": "DMPB",
-    "artist": "Yung Gravy",
-    "net": 300969,
-    "gross": 2006461
-   },
-   {
-    "song": "Temporary Blue",
-    "artist": "Excision",
-    "net": 208818,
-    "gross": 835275
-   },
-   {
-    "song": "Wild And Free",
-    "artist": "Brooke Lee",
-    "net": 177938,
-    "gross": 177938
-   },
-   {
-    "song": "Monster",
-    "artist": "RAINNE",
-    "net": 115286,
-    "gross": 461146
-   }
-  ],
-  "byYear": {
-   "2019": 3,
-   "2022": 8,
-   "2024": 6,
-   "2025": 1,
-   "2026": 3
+   "2026": 7
   }
  },
  "Remy Gautreau": {
@@ -4261,13 +4649,13 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 11390240,
-  "netStreams": 3105936,
-  "grossSpins": 2918,
-  "netSpins": 623,
-  "lumStreams": 5630139,
-  "lumStreamsNet": 1457657,
-  "lumSpins": 2,
+  "grossStreams": 10663294,
+  "netStreams": 2926027,
+  "grossSpins": 2920,
+  "netSpins": 624,
+  "lumStreams": 5323849,
+  "lumStreamsNet": 1394907,
+  "lumSpins": 3,
   "lumSpinsNet": 0,
   "avgShare": 0.2899,
   "avgHoldDays": null,
@@ -4290,7 +4678,7 @@ window.LYRIC_WRITERS = {
     "n": 2
    },
    {
-    "artist": "Lukas Graham",
+    "artist": "GATTÜSO",
     "n": 1
    }
   ],
@@ -4298,32 +4686,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "In Love With The Night (feat. Camylio)",
     "artist": "GATTÜSO",
-    "net": 746803,
-    "gross": 1493607
+    "net": 749002,
+    "gross": 1498005
    },
    {
     "song": "Good Bad & Ugly",
     "artist": "JaeyBxrd",
-    "net": 647078,
-    "gross": 3235391
-   },
-   {
-    "song": "I Want You",
-    "artist": "NURKO",
-    "net": 323164,
-    "gross": 1292658
+    "net": 687501,
+    "gross": 3437508
    },
    {
     "song": "Cut Me Open",
     "artist": "JaeyBxrd",
-    "net": 307374,
-    "gross": 1229497
+    "net": 311879,
+    "gross": 1247518
    },
    {
     "song": "Where We Are Right Now",
     "artist": "O.A.R.",
-    "net": 156846,
-    "gross": 522820
+    "net": 171554,
+    "gross": 571848
+   },
+   {
+    "song": "Crew",
+    "artist": "O.A.R.",
+    "net": 162382,
+    "gross": 324765
    }
   ],
   "byYear": {
@@ -4333,964 +4721,6 @@ window.LYRIC_WRITERS = {
    "2026": 5
   }
  },
- "Sawyer Utah": {
-  "name": "Sawyer Utah",
-  "songs": 32,
-  "releases": 32,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 33863040,
-  "netStreams": 13393075,
-  "grossSpins": 15,
-  "netSpins": 6,
-  "lumStreams": 8949683,
-  "lumStreamsNet": 3841034,
-  "lumSpins": 1,
-  "lumSpinsNet": 0,
-  "avgShare": 0.5536,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Sawyer Utah",
-    "n": 13
-   },
-   {
-    "artist": "Zach Hood",
-    "n": 10
-   },
-   {
-    "artist": "mxrgan",
-    "n": 3
-   },
-   {
-    "artist": "Stella Hennen",
-    "n": 1
-   },
-   {
-    "artist": "JUILS",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Beautiful As You",
-    "artist": "Zach Hood",
-    "net": 2883211,
-    "gross": 8650501
-   },
-   {
-    "song": "Neon Skies",
-    "artist": "Zach Hood",
-    "net": 2763219,
-    "gross": 5526438
-   },
-   {
-    "song": "Simple Life",
-    "artist": "Zach Hood",
-    "net": 1149853,
-    "gross": 2299706
-   },
-   {
-    "song": "Happy Ever After",
-    "artist": "Zach Hood",
-    "net": 822435,
-    "gross": 3289740
-   },
-   {
-    "song": "Middle Of Nowhere",
-    "artist": "Zach Hood",
-    "net": 765369,
-    "gross": 3826847
-   }
-  ],
-  "byYear": {
-   "2023": 2,
-   "2024": 10,
-   "2025": 13,
-   "2026": 7
-  }
- },
- "Jamie Moore": {
-  "name": "Jamie Moore",
-  "songs": 10,
-  "releases": 5,
-  "upcoming": 1,
-  "holds": 4,
-  "cuts": 0,
-  "grossStreams": 3094459,
-  "netStreams": 1185770,
-  "grossSpins": 830,
-  "netSpins": 345,
-  "lumStreams": 6669034,
-  "lumStreamsNet": 2359633,
-  "lumSpins": 340,
-  "lumSpinsNet": 165,
-  "avgShare": 0.3417,
-  "avgHoldDays": 177,
-  "maxHoldDays": 190,
-  "topArtists": [
-   {
-    "artist": "Mackenzie Carpenter",
-    "n": 4
-   },
-   {
-    "artist": "Midland",
-    "n": 1
-   },
-   {
-    "artist": "Maddie & Tae",
-    "n": 1
-   },
-   {
-    "artist": "Timothy Wayne",
-    "n": 1
-   },
-   {
-    "artist": "George Birge",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Drunk Cigs",
-    "artist": "Mackenzie Carpenter",
-    "net": 361168,
-    "gross": 1083615
-   },
-   {
-    "song": "Drunk Girls in Bathrooms",
-    "artist": "Maddie & Tae",
-    "net": 352377,
-    "gross": 704754
-   },
-   {
-    "song": "Drunk Enough",
-    "artist": "Midland",
-    "net": 272859,
-    "gross": 545718
-   },
-   {
-    "song": "I Kinda Want Your Man",
-    "artist": "Mackenzie Carpenter",
-    "net": 162265,
-    "gross": 649060
-   },
-   {
-    "song": "That'd Be You",
-    "artist": "Timothy Wayne",
-    "net": 37100,
-    "gross": 111312
-   }
-  ],
-  "byYear": {
-   "2025": 2,
-   "2026": 4
-  }
- },
- "Jayo": {
-  "name": "Jayo",
-  "songs": 51,
-  "releases": 51,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 65775325,
-  "netStreams": 22937713,
-  "grossSpins": 600,
-  "netSpins": 142,
-  "lumStreams": 13109491,
-  "lumStreamsNet": 4427607,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.4444,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Jayo",
-    "n": 47
-   },
-   {
-    "artist": "Jonmosslol",
-    "n": 2
-   },
-   {
-    "artist": "Sad Alex",
-    "n": 1
-   },
-   {
-    "artist": "Bryce Vine",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Worst Case Scenario",
-    "artist": "Jayo",
-    "net": 13228962,
-    "gross": 39678951
-   },
-   {
-    "song": "Iykyk",
-    "artist": "Jayo",
-    "net": 1516751,
-    "gross": 3193161
-   },
-   {
-    "song": "Not My Fault",
-    "artist": "Jayo",
-    "net": 1163147,
-    "gross": 2907869
-   },
-   {
-    "song": "In The Air",
-    "artist": "Jayo",
-    "net": 1121105,
-    "gross": 2242211
-   },
-   {
-    "song": "Margot Robbie",
-    "artist": "Bryce Vine",
-    "net": 1029255,
-    "gross": 5146275
-   }
-  ],
-  "byYear": {
-   "2019": 8,
-   "2020": 4,
-   "2021": 10,
-   "2022": 4,
-   "2023": 13,
-   "2024": 4,
-   "2025": 2,
-   "2026": 6
-  }
- },
- "Tim Montana": {
-  "name": "Tim Montana",
-  "songs": 23,
-  "releases": 23,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 8020299,
-  "netStreams": 4248930,
-  "grossSpins": 41120,
-  "netSpins": 22353,
-  "lumStreams": 4149942,
-  "lumStreamsNet": 2402190,
-  "lumSpins": 22170,
-  "lumSpinsNet": 14691,
-  "avgShare": 0.5942,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Tim Montana",
-    "n": 22
-   },
-   {
-    "artist": "Billy F Gibbons",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Devil You Know",
-    "artist": "Tim Montana",
-    "net": 2583752,
-    "gross": 5167504
-   },
-   {
-    "song": "Shut Me Out",
-    "artist": "Tim Montana",
-    "net": 300618,
-    "gross": 601237
-   },
-   {
-    "song": "Get You Some",
-    "artist": "Tim Montana",
-    "net": 269692,
-    "gross": 404519
-   },
-   {
-    "song": "Ashes",
-    "artist": "Tim Montana",
-    "net": 200132,
-    "gross": 300183
-   },
-   {
-    "song": "Brown Paper Bag",
-    "artist": "Billy F Gibbons",
-    "net": 181405,
-    "gross": 272094
-   }
-  ],
-  "byYear": {
-   "2023": 1,
-   "2024": 7,
-   "2025": 1,
-   "2026": 14
-  }
- },
- "Justin Richards": {
-  "name": "Justin Richards",
-  "songs": 21,
-  "releases": 19,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 2,
-  "grossStreams": 87683192,
-  "netStreams": 28950160,
-  "grossSpins": 4272,
-  "netSpins": 1330,
-  "lumStreams": 84956163,
-  "lumStreamsNet": 27454737,
-  "lumSpins": 62544,
-  "lumSpinsNet": 19090,
-  "avgShare": 0.5486,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Brooke Lee",
-    "n": 4
-   },
-   {
-    "artist": "Sidewalk Prophets",
-    "n": 4
-   },
-   {
-    "artist": "Jeremy Rosado",
-    "n": 2
-   },
-   {
-    "artist": "Tanner Gomes",
-    "n": 1
-   },
-   {
-    "artist": "Lawson Harris",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Still Waters",
-    "artist": "Leanna Crawford",
-    "net": 22914586,
-    "gross": 68730014
-   },
-   {
-    "song": "When I Meet Jesus",
-    "artist": "Jeremy Rosado",
-    "net": 1583031,
-    "gross": 4748146
-   },
-   {
-    "song": "Hamms In A Glass",
-    "artist": "Winona Fighter",
-    "net": 1331146,
-    "gross": 5324585
-   },
-   {
-    "song": "Hero In The Room",
-    "artist": "Jeremy Rosado",
-    "net": 1316736,
-    "gross": 3949420
-   },
-   {
-    "song": "Father Let It Be",
-    "artist": "Sidewalk Prophets",
-    "net": 538720,
-    "gross": 2154881
-   }
-  ],
-  "byYear": {
-   "2023": 2,
-   "2024": 4,
-   "2025": 10,
-   "2026": 5
-  }
- },
- "Zack Hall": {
-  "name": "Zack Hall",
-  "songs": 3,
-  "releases": 1,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 2,
-  "grossStreams": 2168477,
-  "netStreams": 596331,
-  "grossSpins": 199,
-  "netSpins": 54,
-  "lumStreams": 7877286,
-  "lumStreamsNet": 2166253,
-  "lumSpins": 29,
-  "lumSpinsNet": 7,
-  "avgShare": 0.3139,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Bec O'Malley",
-    "n": 2
-   },
-   {
-    "artist": "Nate Smith",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Find Me In A Bar",
-    "artist": "Nate Smith",
-    "net": 596331,
-    "gross": 2168477
-   }
-  ],
-  "byYear": {
-   "2026": 1
-  }
- },
- "Zach Beeken": {
-  "name": "Zach Beeken",
-  "songs": 15,
-  "releases": 3,
-  "upcoming": 1,
-  "holds": 9,
-  "cuts": 2,
-  "grossStreams": 1215085,
-  "netStreams": 257302,
-  "grossSpins": 1571,
-  "netSpins": 261,
-  "lumStreams": 956021,
-  "lumStreamsNet": 225933,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.24,
-  "avgHoldDays": 236,
-  "maxHoldDays": 394,
-  "topArtists": [
-   {
-    "artist": "Restless Road",
-    "n": 11
-   },
-   {
-    "artist": "ROTUNDO",
-    "n": 1
-   },
-   {
-    "artist": "Sacha",
-    "n": 1
-   },
-   {
-    "artist": "Preston Cooper",
-    "n": 1
-   },
-   {
-    "artist": "Mike Parker",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Forever Ago",
-    "artist": "Restless Road",
-    "net": 154855,
-    "gross": 619421
-   },
-   {
-    "song": "Shooting Star",
-    "artist": "Sacha",
-    "net": 83526,
-    "gross": 501058
-   },
-   {
-    "song": "This House Is A Wreck",
-    "artist": "ROTUNDO",
-    "net": 18921,
-    "gross": 94606
-   }
-  ],
-  "byYear": {
-   "2025": 3,
-   "2026": 3
-  }
- },
- "Tkay Maidza": {
-  "name": "Tkay Maidza",
-  "songs": 6,
-  "releases": 5,
-  "upcoming": 1,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 4183539,
-  "netStreams": 857482,
-  "grossSpins": 841,
-  "netSpins": 205,
-  "lumStreams": 2195594,
-  "lumStreamsNet": 451184,
-  "lumSpins": 17,
-  "lumSpinsNet": 3,
-  "avgShare": 0.241,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Tkay Maidza",
-    "n": 4
-   },
-   {
-    "artist": "Snakehips",
-    "n": 1
-   },
-   {
-    "artist": "Jenevieve",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Romanticize",
-    "artist": "Tkay Maidza",
-    "net": 217600,
-    "gross": 1024000
-   },
-   {
-    "song": "Must Be",
-    "artist": "Tkay Maidza",
-    "net": 208702,
-    "gross": 834809
-   },
-   {
-    "song": "PLZ HOLD",
-    "artist": "Snakehips",
-    "net": 185797,
-    "gross": 928986
-   },
-   {
-    "song": "Bellafonte",
-    "artist": "Jenevieve",
-    "net": 173340,
-    "gross": 1155604
-   },
-   {
-    "song": "Pressed",
-    "artist": "Tkay Maidza",
-    "net": 72042,
-    "gross": 240140
-   }
-  ],
-  "byYear": {
-   "2026": 5
-  }
- },
- "Sam Carter": {
-  "name": "Sam Carter",
-  "songs": 3,
-  "releases": 2,
-  "upcoming": 1,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 360513,
-  "netStreams": 240354,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 50366,
-  "lumStreamsNet": 33916,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.8889,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Lawson Harris",
-    "n": 1
-   },
-   {
-    "artist": "12/OC",
-    "n": 1
-   },
-   {
-    "artist": "Brinley Addington",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Sound Of You Leaving",
-    "artist": "12/OC",
-    "net": 240354,
-    "gross": 360513
-   }
-  ],
-  "byYear": {
-   "2025": 1,
-   "2026": 2
-  }
- },
- "Cale Dodds": {
-  "name": "Cale Dodds",
-  "songs": 77,
-  "releases": 52,
-  "upcoming": 3,
-  "holds": 17,
-  "cuts": 5,
-  "grossStreams": 15152214,
-  "netStreams": 6008128,
-  "grossSpins": 2254,
-  "netSpins": 1050,
-  "lumStreams": 13943185,
-  "lumStreamsNet": 4592897,
-  "lumSpins": 805,
-  "lumSpinsNet": 239,
-  "avgShare": 0.5243,
-  "avgHoldDays": 296,
-  "maxHoldDays": 771,
-  "topArtists": [
-   {
-    "artist": "First Time Thieves",
-    "n": 18
-   },
-   {
-    "artist": "Cale Dodds",
-    "n": 9
-   },
-   {
-    "artist": "Timmy McKeever",
-    "n": 6
-   },
-   {
-    "artist": "Jesse Murphy",
-    "n": 3
-   },
-   {
-    "artist": "Ryan Kinder",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Liquor Talkin'",
-    "artist": "Don Louis",
-    "net": 2260912,
-    "gross": 6783416
-   },
-   {
-    "song": "Can't Pass The Bar",
-    "artist": "Scotty McCreery",
-    "net": 1410168,
-    "gross": 1880225
-   },
-   {
-    "song": "All Dogs Go To Heaven",
-    "artist": "Chris Young",
-    "net": 526029,
-    "gross": 1577774
-   },
-   {
-    "song": "Don't Break Itself",
-    "artist": "Clayton Mullen",
-    "net": 408148,
-    "gross": 612192
-   },
-   {
-    "song": "Vodka Soda",
-    "artist": "408",
-    "net": 181271,
-    "gross": 402826
-   }
-  ],
-  "byYear": {
-   "2022": 2,
-   "2023": 5,
-   "2024": 20,
-   "2025": 21,
-   "2026": 11
-  }
- },
- "Noelle Scaggs": {
-  "name": "Noelle Scaggs",
-  "songs": 22,
-  "releases": 21,
-  "upcoming": 0,
-  "holds": 1,
-  "cuts": 0,
-  "grossStreams": 381985,
-  "netStreams": 94469,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 86301,
-  "lumStreamsNet": 16442,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.3689,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Noelle Scaggs",
-    "n": 11
-   },
-   {
-    "artist": "The Rebirth",
-    "n": 7
-   },
-   {
-    "artist": "UNSECRET",
-    "n": 1
-   },
-   {
-    "artist": "Art Bleek",
-    "n": 1
-   },
-   {
-    "artist": "Poet Name Life",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Seven Days",
-    "artist": "Noelle Scaggs",
-    "net": 34586,
-    "gross": 69173
-   },
-   {
-    "song": "Everybody Say Yeah",
-    "artist": "The Rebirth",
-    "net": 26646,
-    "gross": 96898
-   },
-   {
-    "song": "Shake It (Feel The Same)",
-    "artist": "The Rebirth",
-    "net": 20725,
-    "gross": 55269
-   },
-   {
-    "song": "Love Issue",
-    "artist": "The Rebirth",
-    "net": 4380,
-    "gross": 20224
-   },
-   {
-    "song": "The Craft",
-    "artist": "Noelle Scaggs",
-    "net": 3257,
-    "gross": 8804
-   }
-  ],
-  "byYear": {
-   "2003": 2,
-   "2005": 1,
-   "2006": 1,
-   "2007": 5,
-   "2008": 1,
-   "2011": 1,
-   "2025": 2,
-   "2026": 8
-  }
- },
- "Wes Singerman": {
-  "name": "Wes Singerman",
-  "songs": 1,
-  "releases": 1,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 211705,
-  "netStreams": 42341,
-  "grossSpins": 11,
-  "netSpins": 2,
-  "lumStreams": 141510,
-  "lumStreamsNet": 28302,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.2,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Chanpan",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Jesus In China (Overflow)",
-    "artist": "Chanpan",
-    "net": 42341,
-    "gross": 211705
-   }
-  ],
-  "byYear": {
-   "2026": 1
-  }
- },
- "Shane Stevens": {
-  "name": "Shane Stevens",
-  "songs": 26,
-  "releases": 18,
-  "upcoming": 0,
-  "holds": 8,
-  "cuts": 0,
-  "grossStreams": 15173263,
-  "netStreams": 5155300,
-  "grossSpins": 21269,
-  "netSpins": 8428,
-  "lumStreams": 9035088,
-  "lumStreamsNet": 2862368,
-  "lumSpins": 299,
-  "lumSpinsNet": 129,
-  "avgShare": 0.4872,
-  "avgHoldDays": 230,
-  "maxHoldDays": 270,
-  "topArtists": [
-   {
-    "artist": "Haven Madison",
-    "n": 6
-   },
-   {
-    "artist": "Jenna Davis",
-    "n": 3
-   },
-   {
-    "artist": "Toby Lightman",
-    "n": 2
-   },
-   {
-    "artist": "Shane Stevens",
-    "n": 2
-   },
-   {
-    "artist": "Lukas Graham",
-    "n": 2
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Fancy Like Christmas",
-    "artist": "Walker Hayes",
-    "net": 1479906,
-    "gross": 5919626
-   },
-   {
-    "song": "Cheat Code",
-    "artist": "Lukas Graham",
-    "net": 1335872,
-    "gross": 3083019
-   },
-   {
-    "song": "Miss Wannabe",
-    "artist": "Jenna Davis",
-    "net": 698366,
-    "gross": 2094681
-   },
-   {
-    "song": "Big Bad Frog",
-    "artist": "Austin & Colin",
-    "net": 460742,
-    "gross": 691079
-   },
-   {
-    "song": "Forget Me Not",
-    "artist": "Sicily Rose",
-    "net": 330539,
-    "gross": 495859
-   }
-  ],
-  "byYear": {
-   "2023": 1,
-   "2024": 8,
-   "2025": 7,
-   "2026": 2
-  }
- },
- "Camylio": {
-  "name": "Camylio",
-  "songs": 47,
-  "releases": 47,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 332506046,
-  "netStreams": 159013392,
-  "grossSpins": 100032,
-  "netSpins": 24105,
-  "lumStreams": 27060189,
-  "lumStreamsNet": 12899892,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.4718,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Camylio",
-    "n": 36
-   },
-   {
-    "artist": "Zach Hood",
-    "n": 4
-   },
-   {
-    "artist": "Matteo Bocelli",
-    "n": 1
-   },
-   {
-    "artist": "\"Stellar, Camylio\"",
-    "n": 1
-   },
-   {
-    "artist": "Bryant Barnes",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Sometimes",
-    "artist": "Camylio",
-    "net": 26051580,
-    "gross": 26051580
-   },
-   {
-    "song": "High, High, High",
-    "artist": "Camylio",
-    "net": 23808068,
-    "gross": 23808068
-   },
-   {
-    "song": "I Tried",
-    "artist": "Camylio",
-    "net": 16982171,
-    "gross": 33964343
-   },
-   {
-    "song": "Monsters",
-    "artist": "Camylio",
-    "net": 14280014,
-    "gross": 33600033
-   },
-   {
-    "song": "Love and Hate",
-    "artist": "Camylio",
-    "net": 9829569,
-    "gross": 29482811
-   }
-  ],
-  "byYear": {
-   "2021": 8,
-   "2022": 5,
-   "2023": 10,
-   "2024": 12,
-   "2025": 2,
-   "2026": 10
-  }
- },
  "Liz Lokre": {
   "name": "Liz Lokre",
   "songs": 7,
@@ -5298,12 +4728,12 @@ window.LYRIC_WRITERS = {
   "upcoming": 1,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 681125,
-  "netStreams": 290699,
-  "grossSpins": 39,
-  "netSpins": 14,
-  "lumStreams": 2115089,
-  "lumStreamsNet": 940935,
+  "grossStreams": 672381,
+  "netStreams": 287681,
+  "grossSpins": 43,
+  "netSpins": 16,
+  "lumStreams": 2155120,
+  "lumStreamsNet": 960286,
   "lumSpins": 1,
   "lumSpinsNet": 0,
   "avgShare": 0.3638,
@@ -5315,11 +4745,11 @@ window.LYRIC_WRITERS = {
     "n": 2
    },
    {
-    "artist": "Myya",
+    "artist": "The Prayers",
     "n": 1
    },
    {
-    "artist": "Ari Lennox",
+    "artist": "Myya",
     "n": 1
    },
    {
@@ -5327,7 +4757,7 @@ window.LYRIC_WRITERS = {
     "n": 1
    },
    {
-    "artist": "Tamar Braxton",
+    "artist": "Ari Lennox",
     "n": 1
    }
   ],
@@ -5335,394 +4765,31 @@ window.LYRIC_WRITERS = {
    {
     "song": "Cool Down",
     "artist": "Ari Lennox",
-    "net": 257675,
-    "gross": 572613
+    "net": 266011,
+    "gross": 591137
    },
    {
     "song": "Unreasonable",
     "artist": "Paperwater",
-    "net": 12311,
-    "gross": 36926
-   },
-   {
-    "song": "The Gift",
-    "artist": "Tamar Braxton",
-    "net": 11874,
-    "gross": 29686
+    "net": 12396,
+    "gross": 37181
    },
    {
     "song": "Into Me",
     "artist": "Tolou",
-    "net": 7675,
-    "gross": 38378
+    "net": 8103,
+    "gross": 40516
    },
    {
     "song": "World In You",
     "artist": "Myya",
-    "net": 1162,
-    "gross": 3522
+    "net": 1170,
+    "gross": 3547
    }
   ],
   "byYear": {
    "2025": 3,
    "2026": 3
-  }
- },
- "JJ Scheff": {
-  "name": "JJ Scheff",
-  "songs": 32,
-  "releases": 23,
-  "upcoming": 8,
-  "holds": 1,
-  "cuts": 0,
-  "grossStreams": 5499324,
-  "netStreams": 2803128,
-  "grossSpins": 554,
-  "netSpins": 191,
-  "lumStreams": 1860819,
-  "lumStreamsNet": 1051423,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.8731,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Reaper",
-    "n": 25
-   },
-   {
-    "artist": "Leven Kali",
-    "n": 2
-   },
-   {
-    "artist": "Joseph of Mercury",
-    "n": 2
-   },
-   {
-    "artist": "KNEECAP",
-    "n": 1
-   },
-   {
-    "artist": "Sam Austins",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Up",
-    "artist": "Reaper",
-    "net": 643511,
-    "gross": 643511
-   },
-   {
-    "song": "Shark",
-    "artist": "Reaper",
-    "net": 539748,
-    "gross": 539748
-   },
-   {
-    "song": "Palestine",
-    "artist": "KNEECAP",
-    "net": 347177,
-    "gross": 1735885
-   },
-   {
-    "song": "In The End",
-    "artist": "Leven Kali",
-    "net": 321884,
-    "gross": 965749
-   },
-   {
-    "song": "Wipe Your Tears",
-    "artist": "Sam Austins",
-    "net": 289546,
-    "gross": 868725
-   }
-  ],
-  "byYear": {
-   "2022": 1,
-   "2024": 1,
-   "2025": 10,
-   "2026": 11
-  }
- },
- "Chris Robinson": {
-  "name": "Chris Robinson",
-  "songs": 21,
-  "releases": 21,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 20428662,
-  "netStreams": 20428662,
-  "grossSpins": 58046,
-  "netSpins": 58046,
-  "lumStreams": 10516081,
-  "lumStreamsNet": 10516081,
-  "lumSpins": 39384,
-  "lumSpinsNet": 39384,
-  "avgShare": 1.0,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "The Black Crowes",
-    "n": 21
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Wanting and Waiting",
-    "artist": "The Black Crowes",
-    "net": 6065774,
-    "gross": 6065774
-   },
-   {
-    "song": "Wilted Rose (feat. Lainey Wilson)",
-    "artist": "The Black Crowes",
-    "net": 2581411,
-    "gross": 2581411
-   },
-   {
-    "song": "Rats and Clowns",
-    "artist": "The Black Crowes",
-    "net": 1394250,
-    "gross": 1394250
-   },
-   {
-    "song": "Cross Your Fingers",
-    "artist": "The Black Crowes",
-    "net": 1351764,
-    "gross": 1351764
-   },
-   {
-    "song": "Bedside Manners",
-    "artist": "The Black Crowes",
-    "net": 1223335,
-    "gross": 1223335
-   }
-  ],
-  "byYear": {
-   "2024": 10,
-   "2026": 11
-  }
- },
- "Rich Robinson": {
-  "name": "Rich Robinson",
-  "songs": 33,
-  "releases": 33,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 20548111,
-  "netStreams": 20458524,
-  "grossSpins": 58046,
-  "netSpins": 58046,
-  "lumStreams": 10526161,
-  "lumStreamsNet": 10518601,
-  "lumSpins": 39406,
-  "lumSpinsNet": 39389,
-  "avgShare": 0.7273,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "The Black Crowes",
-    "n": 21
-   },
-   {
-    "artist": "Silverlites",
-    "n": 12
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Wanting and Waiting",
-    "artist": "The Black Crowes",
-    "net": 6065774,
-    "gross": 6065774
-   },
-   {
-    "song": "Wilted Rose (feat. Lainey Wilson)",
-    "artist": "The Black Crowes",
-    "net": 2581411,
-    "gross": 2581411
-   },
-   {
-    "song": "Rats and Clowns",
-    "artist": "The Black Crowes",
-    "net": 1394250,
-    "gross": 1394250
-   },
-   {
-    "song": "Cross Your Fingers",
-    "artist": "The Black Crowes",
-    "net": 1351764,
-    "gross": 1351764
-   },
-   {
-    "song": "Bedside Manners",
-    "artist": "The Black Crowes",
-    "net": 1223335,
-    "gross": 1223335
-   }
-  ],
-  "byYear": {
-   "2024": 22,
-   "2026": 11
-  }
- },
- "blckatom": {
-  "name": "blckatom",
-  "songs": 7,
-  "releases": 7,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 21394829,
-  "netStreams": 1332428,
-  "grossSpins": 638,
-  "netSpins": 38,
-  "lumStreams": 2282660,
-  "lumStreamsNet": 171323,
-  "lumSpins": 24,
-  "lumSpinsNet": 1,
-  "avgShare": 0.4766,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Delf",
-    "n": 3
-   },
-   {
-    "artist": "blckatom",
-    "n": 2
-   },
-   {
-    "artist": "Lonnie",
-    "n": 1
-   },
-   {
-    "artist": "Chris Brown",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Show It",
-    "artist": "Chris Brown",
-    "net": 1277096,
-    "gross": 21284949
-   },
-   {
-    "song": "Give Up On Us",
-    "artist": "Lonnie",
-    "net": 47987,
-    "gross": 72053
-   },
-   {
-    "song": "Delicious",
-    "artist": "Delf",
-    "net": 6460,
-    "gross": 32300
-   },
-   {
-    "song": "Off My Mind",
-    "artist": "Delf",
-    "net": 884,
-    "gross": 5527
-   }
-  ],
-  "byYear": {
-   "2022": 2,
-   "2024": 4,
-   "2026": 1
-  }
- },
- "Joseph of Mercury": {
-  "name": "Joseph of Mercury",
-  "songs": 49,
-  "releases": 36,
-  "upcoming": 0,
-  "holds": 11,
-  "cuts": 2,
-  "grossStreams": 7694822,
-  "netStreams": 4381181,
-  "grossSpins": 197,
-  "netSpins": 137,
-  "lumStreams": 186145,
-  "lumStreamsNet": 129278,
-  "lumSpins": 2,
-  "lumSpinsNet": 1,
-  "avgShare": 0.4391,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Joseph of Mercury",
-    "n": 30
-   },
-   {
-    "artist": "Maneskin",
-    "n": 11
-   },
-   {
-    "artist": "Jennie Harluk",
-    "n": 2
-   },
-   {
-    "artist": "Beyonce",
-    "n": 2
-   },
-   {
-    "artist": "Nathalie King",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Find You Inside",
-    "artist": "Joseph of Mercury",
-    "net": 859665,
-    "gross": 1146220
-   },
-   {
-    "song": "Pretenders",
-    "artist": "Joseph of Mercury",
-    "net": 653034,
-    "gross": 932907
-   },
-   {
-    "song": "Without Words",
-    "artist": "Joseph of Mercury",
-    "net": 558435,
-    "gross": 797765
-   },
-   {
-    "song": "Angel",
-    "artist": "Joseph of Mercury",
-    "net": 458067,
-    "gross": 763445
-   },
-   {
-    "song": "Nikki",
-    "artist": "Joseph of Mercury",
-    "net": 386093,
-    "gross": 551562
-   }
-  ],
-  "byYear": {
-   "2016": 2,
-   "2017": 6,
-   "2018": 2,
-   "2019": 7,
-   "2020": 2,
-   "2021": 5,
-   "2022": 5,
-   "2024": 6,
-   "2025": 1
   }
  },
  "Shawn K": {
@@ -5732,12 +4799,12 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 1135261,
-  "netStreams": 140735,
+  "grossStreams": 1183386,
+  "netStreams": 144226,
   "grossSpins": 0,
   "netSpins": 0,
-  "lumStreams": 723226,
-  "lumStreamsNet": 44904,
+  "lumStreams": 528020,
+  "lumStreamsNet": 34796,
   "lumSpins": 0,
   "lumSpinsNet": 0,
   "avgShare": 0.5091,
@@ -5765,32 +4832,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Chef Kisses",
     "artist": "Meechy Darko",
-    "net": 35805,
-    "gross": 716112
+    "net": 37913,
+    "gross": 758266
    },
    {
     "song": "White Lighter",
     "artist": "Shawn K",
-    "net": 32094,
-    "gross": 64189
+    "net": 32712,
+    "gross": 65425
    },
    {
     "song": "Falling...Tab #3",
     "artist": "Meechy Darko",
-    "net": 29176,
-    "gross": 291765
+    "net": 29599,
+    "gross": 295997
    },
    {
     "song": "High As I",
     "artist": "Shawn K",
-    "net": 18629,
-    "gross": 19010
+    "net": 18771,
+    "gross": 19155
    },
    {
     "song": "Loose Lips",
     "artist": "Shawn K",
-    "net": 5720,
-    "gross": 5720
+    "net": 5763,
+    "gross": 5763
    }
   ],
   "byYear": {
@@ -5801,232 +4868,1077 @@ window.LYRIC_WRITERS = {
    "2025": 4
   }
  },
- "Erik Belz": {
-  "name": "Erik Belz",
-  "songs": 4,
-  "releases": 4,
+ "Jayo": {
+  "name": "Jayo",
+  "songs": 51,
+  "releases": 51,
   "upcoming": 0,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 2563114,
-  "netStreams": 183461,
-  "grossSpins": 321,
-  "netSpins": 8,
-  "lumStreams": 839883,
-  "lumStreamsNet": 68277,
+  "grossStreams": 66790753,
+  "netStreams": 23318035,
+  "grossSpins": 616,
+  "netSpins": 146,
+  "lumStreams": 13255121,
+  "lumStreamsNet": 4486970,
   "lumSpins": 0,
   "lumSpinsNet": 0,
-  "avgShare": 0.3937,
+  "avgShare": 0.4444,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Xandra,Bryce Vine",
-    "n": 1
+    "artist": "Jayo",
+    "n": 47
    },
    {
-    "artist": "Bryce Vine",
-    "n": 1
-   },
-   {
-    "artist": "First Time Thieves",
-    "n": 1
-   },
-   {
-    "artist": "Aviella",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Something That You're Not",
-    "artist": "Bryce Vine",
-    "net": 113503,
-    "gross": 1135038
-   },
-   {
-    "song": "Dramatic",
-    "artist": "Aviella",
-    "net": 35041,
-    "gross": 77870
-   },
-   {
-    "song": "Superstar",
-    "artist": "Xandra,Bryce Vine",
-    "net": 33725,
-    "gross": 1349015
-   },
-   {
-    "song": "Sound Of The Spotlight",
-    "artist": "First Time Thieves",
-    "net": 1191,
-    "gross": 1191
-   }
-  ],
-  "byYear": {
-   "2022": 1,
-   "2024": 2,
-   "2025": 1
-  }
- },
- "Jonathan Singleton": {
-  "name": "Jonathan Singleton",
-  "songs": 1,
-  "releases": 1,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 55054,
-  "netStreams": 36704,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 28641,
-  "lumStreamsNet": 19094,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.6667,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Dillon Carmichael",
-    "n": 1
-   }
-  ],
-  "topSongs": [
-   {
-    "song": "Hell Freezes Over",
-    "artist": "Dillon Carmichael",
-    "net": 36704,
-    "gross": 55054
-   }
-  ],
-  "byYear": {
-   "2025": 1
-  }
- },
- "Josh Dunne": {
-  "name": "Josh Dunne",
-  "songs": 4,
-  "releases": 4,
-  "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 138432,
-  "netStreams": 64502,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 37117,
-  "lumStreamsNet": 21920,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.4167,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
-  "topArtists": [
-   {
-    "artist": "Joe Wodarek & 51 South",
+    "artist": "Jonmosslol",
     "n": 2
    },
    {
-    "artist": "Dillon Carmichael",
+    "artist": "Sad Alex",
     "n": 1
    },
    {
-    "artist": "Chris Colston",
+    "artist": "Bryce Vine",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Hell Freezes Over",
-    "artist": "Dillon Carmichael",
-    "net": 36704,
-    "gross": 55054
+    "song": "Worst Case Scenario",
+    "artist": "Jayo",
+    "net": 13620809,
+    "gross": 40854257
    },
    {
-    "song": "Tell It To The Whiskey",
-    "artist": "Chris Colston",
-    "net": 27798,
-    "gross": 83378
+    "song": "Iykyk",
+    "artist": "Jayo",
+    "net": 1543035,
+    "gross": 3248496
+   },
+   {
+    "song": "In The Air",
+    "artist": "Jayo",
+    "net": 1207724,
+    "gross": 2415448
+   },
+   {
+    "song": "Not My Fault",
+    "artist": "Jayo",
+    "net": 1207380,
+    "gross": 3018451
+   },
+   {
+    "song": "Margot Robbie",
+    "artist": "Bryce Vine",
+    "net": 1037452,
+    "gross": 5187262
+   }
+  ],
+  "byYear": {
+   "2019": 8,
+   "2020": 4,
+   "2021": 10,
+   "2022": 4,
+   "2023": 13,
+   "2024": 4,
+   "2025": 2,
+   "2026": 6
+  }
+ },
+ "Justin Richards": {
+  "name": "Justin Richards",
+  "songs": 21,
+  "releases": 19,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 2,
+  "grossStreams": 26876026,
+  "netStreams": 8660240,
+  "grossSpins": 1322,
+  "netSpins": 344,
+  "lumStreams": 81084245,
+  "lumStreamsNet": 26160008,
+  "lumSpins": 62027,
+  "lumSpinsNet": 18890,
+  "avgShare": 0.5486,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Sidewalk Prophets",
+    "n": 4
+   },
+   {
+    "artist": "Brooke Lee",
+    "n": 4
+   },
+   {
+    "artist": "Jeremy Rosado",
+    "n": 2
+   },
+   {
+    "artist": "Ashley Walls",
+    "n": 1
+   },
+   {
+    "artist": "Leanna Crawford",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Still Waters",
+    "artist": "Leanna Crawford",
+    "net": 2335994,
+    "gross": 7006583
+   },
+   {
+    "song": "When I Meet Jesus",
+    "artist": "Jeremy Rosado",
+    "net": 1714380,
+    "gross": 5142114
+   },
+   {
+    "song": "Hero In The Room",
+    "artist": "Jeremy Rosado",
+    "net": 1365710,
+    "gross": 4096313
+   },
+   {
+    "song": "Hamms In A Glass",
+    "artist": "Winona Fighter",
+    "net": 1354685,
+    "gross": 5418742
+   },
+   {
+    "song": "Father Let It Be",
+    "artist": "Sidewalk Prophets",
+    "net": 593469,
+    "gross": 2373876
+   }
+  ],
+  "byYear": {
+   "2023": 2,
+   "2024": 4,
+   "2025": 10,
+   "2026": 5
+  }
+ },
+ "Autumn Rowe": {
+  "name": "Autumn Rowe",
+  "songs": 21,
+  "releases": 20,
+  "upcoming": 0,
+  "holds": 1,
+  "cuts": 0,
+  "grossStreams": 47364490,
+  "netStreams": 8355157,
+  "grossSpins": 26215,
+  "netSpins": 9684,
+  "lumStreams": 8406890,
+  "lumStreamsNet": 1843804,
+  "lumSpins": 894,
+  "lumSpinsNet": 312,
+  "avgShare": 0.2912,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Lukas Graham",
+    "n": 2
+   },
+   {
+    "artist": "MILCK",
+    "n": 2
+   },
+   {
+    "artist": "Th3dstream",
+    "n": 2
+   },
+   {
+    "artist": "Eden Golan",
+    "n": 1
+   },
+   {
+    "artist": "Musza",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "More To Lose",
+    "artist": "Miley Cyrus",
+    "net": 3186681,
+    "gross": 31866816
+   },
+   {
+    "song": "Magic",
+    "artist": "Andy Grammer",
+    "net": 1792301,
+    "gross": 5813498
+   },
+   {
+    "song": "Joy",
+    "artist": "Angelique Kidjo",
+    "net": 1486185,
+    "gross": 4246244
+   },
+   {
+    "song": "Cheat Code",
+    "artist": "Lukas Graham",
+    "net": 1347212,
+    "gross": 3109190
+   },
+   {
+    "song": "Do It All Again",
+    "artist": "Jon Batiste",
+    "net": 234149,
+    "gross": 702519
+   }
+  ],
+  "byYear": {
+   "2022": 3,
+   "2024": 10,
+   "2025": 4,
+   "2026": 3
+  }
+ },
+ "Anya Jones": {
+  "name": "Anya Jones",
+  "songs": 5,
+  "releases": 1,
+  "upcoming": 4,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 249434,
+  "netStreams": 24943,
+  "grossSpins": 90,
+  "netSpins": 9,
+  "lumStreams": 24870,
+  "lumStreamsNet": 2487,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.18,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Sugababes",
+    "n": 5
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Love Language",
+    "artist": "Sugababes",
+    "net": 24943,
+    "gross": 249434
+   }
+  ],
+  "byYear": {
+   "2026": 1
+  }
+ },
+ "Matthew Morrisey": {
+  "name": "Matthew Morrisey",
+  "songs": 30,
+  "releases": 22,
+  "upcoming": 2,
+  "holds": 6,
+  "cuts": 0,
+  "grossStreams": 10576466,
+  "netStreams": 5223519,
+  "grossSpins": 3357,
+  "netSpins": 1678,
+  "lumStreams": 4181657,
+  "lumStreamsNet": 1790706,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.5289,
+  "avgHoldDays": 733,
+  "maxHoldDays": 957,
+  "topArtists": [
+   {
+    "artist": "Jess Moskaluke",
+    "n": 5
+   },
+   {
+    "artist": "Jordana Bryant",
+    "n": 3
+   },
+   {
+    "artist": "The Kruse Brothers",
+    "n": 2
+   },
+   {
+    "artist": "Gowa Gibbs",
+    "n": 2
+   },
+   {
+    "artist": "Morgan Myles",
+    "n": 2
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "On The Fence",
+    "artist": "Gowa Gibbs",
+    "net": 1471436,
+    "gross": 2207044
+   },
+   {
+    "song": "Talking Bout Tonight",
+    "artist": "The Kruse Brothers",
+    "net": 991374,
+    "gross": 1982748
+   },
+   {
+    "song": "Take It As A Blessing",
+    "artist": "Jordana Bryant",
+    "net": 463910,
+    "gross": 695831
+   },
+   {
+    "song": "Love On The Radio",
+    "artist": "Clayton Mullen",
+    "net": 445841,
+    "gross": 1783364
+   },
+   {
+    "song": "Nicotine Patch",
+    "artist": "Tim Gallagher",
+    "net": 311928,
+    "gross": 467870
    }
   ],
   "byYear": {
    "2023": 1,
-   "2024": 2,
-   "2025": 1
+   "2024": 6,
+   "2025": 13,
+   "2026": 4
   }
  },
- "Dave Cohen": {
-  "name": "Dave Cohen",
-  "songs": 8,
-  "releases": 4,
+ "Brooke Lee": {
+  "name": "Brooke Lee",
+  "songs": 28,
+  "releases": 24,
   "upcoming": 1,
-  "holds": 1,
-  "cuts": 2,
-  "grossStreams": 3176373,
-  "netStreams": 2100958,
-  "grossSpins": 39,
-  "netSpins": 26,
-  "lumStreams": 770363,
-  "lumStreamsNet": 512800,
-  "lumSpins": 0,
+  "holds": 2,
+  "cuts": 1,
+  "grossStreams": 4957464,
+  "netStreams": 2859197,
+  "grossSpins": 1,
+  "netSpins": 0,
+  "lumStreams": 2951372,
+  "lumStreamsNet": 1623238,
+  "lumSpins": 1,
   "lumSpinsNet": 0,
-  "avgShare": 0.5313,
-  "avgHoldDays": 821,
-  "maxHoldDays": 821,
+  "avgShare": 0.6316,
+  "avgHoldDays": 763,
+  "maxHoldDays": 876,
   "topArtists": [
    {
-    "artist": "Gowa Gibbs",
-    "n": 2
-   },
-   {
-    "artist": "Elle King",
-    "n": 2
-   },
-   {
-    "artist": "Alli Walker",
-    "n": 1
-   },
-   {
-    "artist": "Sasha Alex Sloan",
-    "n": 1
-   },
-   {
     "artist": "Brooke Lee",
+    "n": 23
+   },
+   {
+    "artist": "Tanner Gomes",
+    "n": 1
+   },
+   {
+    "artist": "Preslee",
+    "n": 1
+   },
+   {
+    "artist": "Jac Ross",
+    "n": 1
+   },
+   {
+    "artist": "Brooke Lee,Gabe Bradley",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Oxygen Mask",
-    "artist": "Sasha Alex Sloan",
-    "net": 1438639,
-    "gross": 2158175
+    "song": "So Beautiful",
+    "artist": "Brooke Lee",
+    "net": 709504,
+    "gross": 1419008
    },
    {
-    "song": "Ride It Out",
-    "artist": "Alli Walker",
-    "net": 620315,
-    "gross": 930426
+    "song": "Driver Drive",
+    "artist": "Brooke Lee",
+    "net": 316310,
+    "gross": 499385
+   },
+   {
+    "song": "I've Been Thinking",
+    "artist": "Brooke Lee",
+    "net": 237943,
+    "gross": 356897
+   },
+   {
+    "song": "Call Me Pretty",
+    "artist": "Brooke Lee",
+    "net": 226410,
+    "gross": 339599
+   },
+   {
+    "song": "Wild And Free",
+    "artist": "Brooke Lee",
+    "net": 182196,
+    "gross": 182196
+   }
+  ],
+  "byYear": {
+   "2023": 6,
+   "2024": 1,
+   "2025": 10,
+   "2026": 9
+  }
+ },
+ "Nathan Barlowe": {
+  "name": "Nathan Barlowe",
+  "songs": 15,
+  "releases": 10,
+  "upcoming": 1,
+  "holds": 3,
+  "cuts": 1,
+  "grossStreams": 1007508,
+  "netStreams": 550445,
+  "grossSpins": 10824,
+  "netSpins": 7215,
+  "lumStreams": 2465802,
+  "lumStreamsNet": 1452541,
+  "lumSpins": 21881,
+  "lumSpinsNet": 14588,
+  "avgShare": 0.5911,
+  "avgHoldDays": 311,
+  "maxHoldDays": 322,
+  "topArtists": [
+   {
+    "artist": "Tim Montana",
+    "n": 5
+   },
+   {
+    "artist": "Maneskin",
+    "n": 2
+   },
+   {
+    "artist": "Gable Bradley",
+    "n": 2
+   },
+   {
+    "artist": "Kasey Tyndall",
+    "n": 1
+   },
+   {
+    "artist": "Mary Kutter",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Drunk Enough",
+    "artist": "Midland",
+    "net": 313644,
+    "gross": 627289
+   },
+   {
+    "song": "Break Me Down",
+    "artist": "Tim Montana",
+    "net": 131515,
+    "gross": 197263
+   },
+   {
+    "song": "Crown of Ash",
+    "artist": "Tim Montana",
+    "net": 45160,
+    "gross": 90320
+   },
+   {
+    "song": "Beautiful Hate",
+    "artist": "Tim Montana",
+    "net": 16690,
+    "gross": 25034
+   },
+   {
+    "song": "Nothing At All",
+    "artist": "Gable Bradley",
+    "net": 16132,
+    "gross": 32264
+   }
+  ],
+  "byYear": {
+   "2025": 4,
+   "2026": 7,
+   "2027": 1
+  }
+ },
+ "Adam Chaffins": {
+  "name": "Adam Chaffins",
+  "songs": 30,
+  "releases": 27,
+  "upcoming": 0,
+  "holds": 1,
+  "cuts": 2,
+  "grossStreams": 793606,
+  "netStreams": 322336,
+  "grossSpins": 793,
+  "netSpins": 265,
+  "lumStreams": 1538845,
+  "lumStreamsNet": 547059,
+  "lumSpins": 6061,
+  "lumSpinsNet": 2021,
+  "avgShare": 0.4945,
+  "avgHoldDays": 943,
+  "maxHoldDays": 943,
+  "topArtists": [
+   {
+    "artist": "Adam Chaffins",
+    "n": 15
+   },
+   {
+    "artist": "Brit Taylor",
+    "n": 8
+   },
+   {
+    "artist": "Caleb Lee Hutchinson",
+    "n": 1
+   },
+   {
+    "artist": "Carolina Story",
+    "n": 1
+   },
+   {
+    "artist": "Kenny Chesney",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Shot A Car Into Space",
+    "artist": "Kenny Chesney",
+    "net": 113230,
+    "gross": 339623
+   },
+   {
+    "song": "Dive Bar Moses",
+    "artist": "Adam Chaffins",
+    "net": 41561,
+    "gross": 41561
+   },
+   {
+    "song": "Warning You Whiskey",
+    "artist": "Brit Taylor",
+    "net": 17584,
+    "gross": 52742
+   },
+   {
+    "song": "King Of Coal Dust County",
+    "artist": "Adam Chaffins",
+    "net": 16351,
+    "gross": 49046
+   },
+   {
+    "song": "Living Till My Dying Day",
+    "artist": "Adam Chaffins",
+    "net": 15331,
+    "gross": 30662
+   }
+  ],
+  "byYear": {
+   "2022": 1,
+   "2023": 2,
+   "2024": 3,
+   "2025": 7,
+   "2026": 16
+  }
+ },
+ "Honi": {
+  "name": "Honi",
+  "songs": 2,
+  "releases": 1,
+  "upcoming": 1,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 1037951,
+  "netStreams": 518975,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 43014,
+  "lumStreamsNet": 21507,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.375,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "CRAVITY",
+    "n": 1
+   },
+   {
+    "artist": "LILO",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Favour",
+    "artist": "LILO",
+    "net": 518975,
+    "gross": 1037951
+   }
+  ],
+  "byYear": {
+   "2023": 1
+  }
+ },
+ "Tyler Reeve": {
+  "name": "Tyler Reeve",
+  "songs": 13,
+  "releases": 6,
+  "upcoming": 0,
+  "holds": 6,
+  "cuts": 1,
+  "grossStreams": 1185003,
+  "netStreams": 1128144,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 254472,
+  "lumStreamsNet": 212370,
+  "lumSpins": 1,
+  "lumSpinsNet": 1,
+  "avgShare": 0.4962,
+  "avgHoldDays": 541,
+  "maxHoldDays": 1050,
+  "topArtists": [
+   {
+    "artist": "John Daly",
+    "n": 2
+   },
+   {
+    "artist": "George Birge",
+    "n": 1
+   },
+   {
+    "artist": "Josh Ross",
+    "n": 1
+   },
+   {
+    "artist": "Shane Profitt",
+    "n": 1
+   },
+   {
+    "artist": "ATLUS",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Double Down",
+    "artist": "Chris Young",
+    "net": 1051671,
+    "gross": 1051671
    },
    {
     "song": "Match Made In Hell",
     "artist": "Brooke Lee",
-    "net": 30092,
-    "gross": 40123
+    "net": 30811,
+    "gross": 41082
    },
    {
-    "song": "Let's Get Rollin",
-    "artist": "Gowa Gibbs",
-    "net": 11912,
-    "gross": 47649
+    "song": "Slow It Down",
+    "artist": "Dan Smalley",
+    "net": 28719,
+    "gross": 43077
+   },
+   {
+    "song": "That's All I Know",
+    "artist": "Lee Brice",
+    "net": 8883,
+    "gross": 26644
+   },
+   {
+    "song": "Wasted Prayers",
+    "artist": "John Daly",
+    "net": 4175,
+    "gross": 16703
    }
   ],
   "byYear": {
    "2023": 1,
    "2024": 4,
-   "2025": 2
+   "2026": 2
+  }
+ },
+ "Tim Montana": {
+  "name": "Tim Montana",
+  "songs": 23,
+  "releases": 23,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 8252265,
+  "netStreams": 4382795,
+  "grossSpins": 41308,
+  "netSpins": 22474,
+  "lumStreams": 4159506,
+  "lumStreamsNet": 2421701,
+  "lumSpins": 22601,
+  "lumSpinsNet": 14976,
+  "avgShare": 0.5942,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Tim Montana",
+    "n": 22
+   },
+   {
+    "artist": "Billy F Gibbons",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Devil You Know",
+    "artist": "Tim Montana",
+    "net": 2625191,
+    "gross": 5250383
+   },
+   {
+    "song": "Shut Me Out",
+    "artist": "Tim Montana",
+    "net": 313853,
+    "gross": 627706
+   },
+   {
+    "song": "Get You Some",
+    "artist": "Tim Montana",
+    "net": 273657,
+    "gross": 410466
+   },
+   {
+    "song": "Ashes",
+    "artist": "Tim Montana",
+    "net": 205454,
+    "gross": 308166
+   },
+   {
+    "song": "Brown Paper Bag",
+    "artist": "Billy F Gibbons",
+    "net": 196559,
+    "gross": 294825
+   }
+  ],
+  "byYear": {
+   "2023": 1,
+   "2024": 7,
+   "2025": 1,
+   "2026": 14
+  }
+ },
+ "Angel Delrae": {
+  "name": "Angel Delrae",
+  "songs": 20,
+  "releases": 18,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 2,
+  "grossStreams": 123446041,
+  "netStreams": 31091434,
+  "grossSpins": 71462,
+  "netSpins": 7467,
+  "lumStreams": 78425158,
+  "lumStreamsNet": 8676675,
+  "lumSpins": 2605,
+  "lumSpinsNet": 261,
+  "avgShare": 0.5225,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Angel Delrae",
+    "n": 8
+   },
+   {
+    "artist": "Jay Sean",
+    "n": 2
+   },
+   {
+    "artist": "Lindita",
+    "n": 2
+   },
+   {
+    "artist": "JIHYO",
+    "n": 1
+   },
+   {
+    "artist": "GIRLSET",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Slip N Slide",
+    "artist": "Wizkid",
+    "net": 21181666,
+    "gross": 21181666
+   },
+   {
+    "song": "This Is",
+    "artist": "Ella Mai",
+    "net": 9048222,
+    "gross": 90482226
+   },
+   {
+    "song": "Curious",
+    "artist": "Shenseea",
+    "net": 490056,
+    "gross": 7778676
+   },
+   {
+    "song": "Distant Lover",
+    "artist": "JIHYO",
+    "net": 139735,
+    "gross": 2794703
+   },
+   {
+    "song": "Body",
+    "artist": "Jay Sean",
+    "net": 97389,
+    "gross": 292197
+   }
+  ],
+  "byYear": {
+   "2020": 1,
+   "2022": 5,
+   "2023": 1,
+   "2024": 7,
+   "2026": 5
+  }
+ },
+ "Marco Ochoa": {
+  "name": "Marco Ochoa",
+  "songs": 23,
+  "releases": 23,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 11369683,
+  "netStreams": 11332762,
+  "grossSpins": 25,
+  "netSpins": 25,
+  "lumStreams": 5843967,
+  "lumStreamsNet": 5810357,
+  "lumSpins": 47,
+  "lumSpinsNet": 47,
+  "avgShare": 0.9783,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Mustard Service",
+    "n": 23
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Big Time",
+    "artist": "Mustard Service",
+    "net": 2720858,
+    "gross": 2720858
+   },
+   {
+    "song": "Conversation Overtime",
+    "artist": "Mustard Service",
+    "net": 1494894,
+    "gross": 1494894
+   },
+   {
+    "song": "Going Nowhere",
+    "artist": "Mustard Service",
+    "net": 1346095,
+    "gross": 1346095
+   },
+   {
+    "song": "2am",
+    "artist": "Mustard Service",
+    "net": 1314627,
+    "gross": 1314627
+   },
+   {
+    "song": "I'm An Idiot",
+    "artist": "Mustard Service",
+    "net": 674683,
+    "gross": 674683
+   }
+  ],
+  "byYear": {
+   "2025": 11,
+   "2026": 12
+  }
+ },
+ "Adam Perez": {
+  "name": "Adam Perez",
+  "songs": 13,
+  "releases": 13,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 9964406,
+  "netStreams": 9927485,
+  "grossSpins": 10,
+  "netSpins": 10,
+  "lumStreams": 4586025,
+  "lumStreamsNet": 4552415,
+  "lumSpins": 32,
+  "lumSpinsNet": 32,
+  "avgShare": 0.9615,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Mustard Service",
+    "n": 13
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Big Time",
+    "artist": "Mustard Service",
+    "net": 2720858,
+    "gross": 2720858
+   },
+   {
+    "song": "Conversation Overtime",
+    "artist": "Mustard Service",
+    "net": 1494894,
+    "gross": 1494894
+   },
+   {
+    "song": "Going Nowhere",
+    "artist": "Mustard Service",
+    "net": 1346095,
+    "gross": 1346095
+   },
+   {
+    "song": "2am",
+    "artist": "Mustard Service",
+    "net": 1314627,
+    "gross": 1314627
+   },
+   {
+    "song": "I'm An Idiot",
+    "artist": "Mustard Service",
+    "net": 674683,
+    "gross": 674683
+   }
+  ],
+  "byYear": {
+   "2025": 11,
+   "2026": 2
+  }
+ },
+ "Leonardo Cattani": {
+  "name": "Leonardo Cattani",
+  "songs": 13,
+  "releases": 13,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 9964406,
+  "netStreams": 9927485,
+  "grossSpins": 10,
+  "netSpins": 10,
+  "lumStreams": 4586025,
+  "lumStreamsNet": 4552415,
+  "lumSpins": 32,
+  "lumSpinsNet": 32,
+  "avgShare": 0.9615,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Mustard Service",
+    "n": 13
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Big Time",
+    "artist": "Mustard Service",
+    "net": 2720858,
+    "gross": 2720858
+   },
+   {
+    "song": "Conversation Overtime",
+    "artist": "Mustard Service",
+    "net": 1494894,
+    "gross": 1494894
+   },
+   {
+    "song": "Going Nowhere",
+    "artist": "Mustard Service",
+    "net": 1346095,
+    "gross": 1346095
+   },
+   {
+    "song": "2am",
+    "artist": "Mustard Service",
+    "net": 1314627,
+    "gross": 1314627
+   },
+   {
+    "song": "I'm An Idiot",
+    "artist": "Mustard Service",
+    "net": 674683,
+    "gross": 674683
+   }
+  ],
+  "byYear": {
+   "2025": 11,
+   "2026": 2
+  }
+ },
+ "Wes Singerman": {
+  "name": "Wes Singerman",
+  "songs": 1,
+  "releases": 1,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 232307,
+  "netStreams": 46461,
+  "grossSpins": 11,
+  "netSpins": 2,
+  "lumStreams": 152709,
+  "lumStreamsNet": 30541,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.2,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Chanpan",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Jesus In China (Overflow)",
+    "artist": "Chanpan",
+    "net": 46461,
+    "gross": 232307
+   }
+  ],
+  "byYear": {
+   "2026": 1
   }
  },
  "Hunter Madrid": {
@@ -6036,12 +5948,12 @@ window.LYRIC_WRITERS = {
   "upcoming": 0,
   "holds": 0,
   "cuts": 1,
-  "grossStreams": 19726691,
-  "netStreams": 4460961,
+  "grossStreams": 20355235,
+  "netStreams": 4619018,
   "grossSpins": 0,
   "netSpins": 0,
-  "lumStreams": 3822132,
-  "lumStreamsNet": 835976,
+  "lumStreams": 3775845,
+  "lumStreamsNet": 836410,
   "lumSpins": 0,
   "lumSpinsNet": 0,
   "avgShare": 0.3149,
@@ -6061,11 +5973,11 @@ window.LYRIC_WRITERS = {
     "n": 2
    },
    {
-    "artist": "Fordo",
+    "artist": "GIRLSET",
     "n": 1
    },
    {
-    "artist": "Midwxst",
+    "artist": "Fordo",
     "n": 1
    }
   ],
@@ -6073,32 +5985,32 @@ window.LYRIC_WRITERS = {
    {
     "song": "Superblue",
     "artist": "Sydney Ross Mitchell",
-    "net": 1497242,
-    "gross": 2994485
+    "net": 1565570,
+    "gross": 3131140
    },
    {
     "song": "Villain",
     "artist": "Fordo",
-    "net": 1060660,
-    "gross": 7071069
+    "net": 1083902,
+    "gross": 7226017
    },
    {
     "song": "Strangers",
     "artist": "Daniel Munozz",
-    "net": 725808,
-    "gross": 2903233
+    "net": 757751,
+    "gross": 3031005
    },
    {
     "song": "Sting",
     "artist": "Sydney Ross Mitchell",
-    "net": 290323,
-    "gross": 2903233
+    "net": 303100,
+    "gross": 3031005
    },
    {
     "song": "Thrill",
     "artist": "Sydney Ross Mitchell",
-    "net": 247389,
-    "gross": 989558
+    "net": 260587,
+    "gross": 1042351
    }
   ],
   "byYear": {
@@ -6109,199 +6021,246 @@ window.LYRIC_WRITERS = {
    "2026": 1
   }
  },
- "Timothy Prater": {
-  "name": "Timothy Prater",
+ "Shane Stevens": {
+  "name": "Shane Stevens",
   "songs": 26,
-  "releases": 26,
+  "releases": 18,
   "upcoming": 0,
-  "holds": 0,
+  "holds": 8,
   "cuts": 0,
-  "grossStreams": 4170713,
-  "netStreams": 761152,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 238235,
-  "lumStreamsNet": 31732,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.3883,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
+  "grossStreams": 15753066,
+  "netStreams": 5375854,
+  "grossSpins": 21303,
+  "netSpins": 8439,
+  "lumStreams": 8996648,
+  "lumStreamsNet": 2887532,
+  "lumSpins": 289,
+  "lumSpinsNet": 125,
+  "avgShare": 0.4872,
+  "avgHoldDays": 262,
+  "maxHoldDays": 302,
   "topArtists": [
    {
-    "artist": "Valley Grl",
-    "n": 8
-   },
-   {
-    "artist": "Capri Everitt",
+    "artist": "Haven Madison",
     "n": 6
    },
    {
-    "artist": "Chris Bloom",
-    "n": 4
+    "artist": "Jenna Davis",
+    "n": 3
    },
    {
-    "artist": "Sunnie",
+    "artist": "Toby Lightman",
     "n": 2
    },
    {
-    "artist": "Luca Lowe",
-    "n": 1
+    "artist": "Lukas Graham",
+    "n": 2
+   },
+   {
+    "artist": "Shane Stevens",
+    "n": 2
    }
   ],
   "topSongs": [
    {
-    "song": "Comfortable",
-    "artist": "Elhae",
-    "net": 406494,
-    "gross": 3251959
+    "song": "Fancy Like Christmas",
+    "artist": "Walker Hayes",
+    "net": 1550182,
+    "gross": 6200728
    },
    {
-    "song": "Everything Stops",
-    "artist": "Sunnie",
-    "net": 83805,
-    "gross": 167610
+    "song": "Cheat Code",
+    "artist": "Lukas Graham",
+    "net": 1347212,
+    "gross": 3109190
    },
    {
-    "song": "Breath on Me",
-    "artist": "Capri Everitt",
-    "net": 42203,
-    "gross": 105509
+    "song": "Miss Wannabe",
+    "artist": "Jenna Davis",
+    "net": 721535,
+    "gross": 2164174
    },
    {
-    "song": "Spiders",
-    "artist": "Capri Everitt",
-    "net": 38494,
-    "gross": 115600
+    "song": "Big Bad Frog",
+    "artist": "Austin & Colin",
+    "net": 523759,
+    "gross": 785600
    },
    {
-    "song": "Dancing With Your Shadow",
-    "artist": "Capri Everitt",
-    "net": 34956,
-    "gross": 87392
+    "song": "Forget Me Not",
+    "artist": "Sicily Rose",
+    "net": 367462,
+    "gross": 551249
    }
   ],
   "byYear": {
-   "2015": 1,
-   "2016": 1,
-   "2019": 1,
-   "2020": 3,
-   "2021": 5,
-   "2022": 7,
    "2023": 1,
-   "2024": 2,
-   "2025": 5
+   "2024": 8,
+   "2025": 7,
+   "2026": 2
   }
  },
- "RYON": {
-  "name": "RYON",
-  "songs": 6,
-  "releases": 6,
+ "Joseph of Mercury": {
+  "name": "Joseph of Mercury",
+  "songs": 49,
+  "releases": 36,
   "upcoming": 0,
-  "holds": 0,
-  "cuts": 0,
-  "grossStreams": 2091569,
-  "netStreams": 332136,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 738510,
-  "lumStreamsNet": 112430,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.3972,
+  "holds": 11,
+  "cuts": 2,
+  "grossStreams": 7614530,
+  "netStreams": 4354240,
+  "grossSpins": 189,
+  "netSpins": 132,
+  "lumStreams": 182180,
+  "lumStreamsNet": 126544,
+  "lumSpins": 5,
+  "lumSpinsNet": 3,
+  "avgShare": 0.4391,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "9rofit",
-    "n": 1
+    "artist": "Joseph of Mercury",
+    "n": 30
    },
    {
-    "artist": "Backpack Jones",
-    "n": 1
+    "artist": "Maneskin",
+    "n": 11
    },
    {
-    "artist": "Yung Gravy",
-    "n": 1
+    "artist": "Beyonce",
+    "n": 2
    },
    {
-    "artist": "The Ready Set",
-    "n": 1
+    "artist": "Jennie Harluk",
+    "n": 2
    },
    {
-    "artist": "Bela Pierce",
+    "artist": "Majid Jordan",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "DMPB",
-    "artist": "Yung Gravy",
-    "net": 300969,
-    "gross": 2006461
+    "song": "Find You Inside",
+    "artist": "Joseph of Mercury",
+    "net": 861440,
+    "gross": 1148587
    },
    {
-    "song": "Everything I Love",
-    "artist": "Bela Pierce",
-    "net": 15766,
-    "gross": 39415
+    "song": "Pretenders",
+    "artist": "Joseph of Mercury",
+    "net": 658092,
+    "gross": 940132
    },
    {
-    "song": "Interlude / The Light",
-    "artist": "The Ready Set",
-    "net": 14886,
-    "gross": 44663
+    "song": "Without Words",
+    "artist": "Joseph of Mercury",
+    "net": 559755,
+    "gross": 799650
    },
    {
-    "song": "Erase Me",
-    "artist": "Ryon's World",
-    "net": 515,
-    "gross": 1030
+    "song": "Angel",
+    "artist": "Joseph of Mercury",
+    "net": 458770,
+    "gross": 764618
+   },
+   {
+    "song": "Nikki",
+    "artist": "Joseph of Mercury",
+    "net": 389036,
+    "gross": 555766
    }
   ],
   "byYear": {
-   "2022": 2,
-   "2024": 4
+   "2016": 2,
+   "2017": 6,
+   "2018": 2,
+   "2019": 7,
+   "2020": 2,
+   "2021": 5,
+   "2022": 5,
+   "2024": 6,
+   "2025": 1
   }
  },
- "Honi": {
-  "name": "Honi",
-  "songs": 2,
-  "releases": 1,
-  "upcoming": 1,
-  "holds": 0,
+ "Joy Williams": {
+  "name": "Joy Williams",
+  "songs": 11,
+  "releases": 10,
+  "upcoming": 0,
+  "holds": 1,
   "cuts": 0,
-  "grossStreams": 1018525,
-  "netStreams": 509262,
-  "grossSpins": 0,
-  "netSpins": 0,
-  "lumStreams": 41667,
-  "lumStreamsNet": 20833,
-  "lumSpins": 0,
-  "lumSpinsNet": 0,
-  "avgShare": 0.375,
-  "avgHoldDays": null,
-  "maxHoldDays": null,
+  "grossStreams": 11290136,
+  "netStreams": 5744129,
+  "grossSpins": 336,
+  "netSpins": 130,
+  "lumStreams": 4909537,
+  "lumStreamsNet": 2370329,
+  "lumSpins": 94,
+  "lumSpinsNet": 31,
+  "avgShare": 0.497,
+  "avgHoldDays": 986,
+  "maxHoldDays": 986,
   "topArtists": [
    {
-    "artist": "LILO",
+    "artist": "Vince Gill",
+    "n": 2
+   },
+   {
+    "artist": "Forest Black",
     "n": 1
    },
    {
-    "artist": "CRAVITY",
+    "artist": "RaeLynn",
+    "n": 1
+   },
+   {
+    "artist": "Caroline Jones",
+    "n": 1
+   },
+   {
+    "artist": "Apple Kids Country",
     "n": 1
    }
   ],
   "topSongs": [
    {
-    "song": "Favour",
-    "artist": "LILO",
-    "net": 509262,
-    "gross": 1018525
+    "song": "You'll Be The Proof",
+    "artist": "Forest Black",
+    "net": 2984026,
+    "gross": 5968052
+   },
+   {
+    "song": "Oxygen Mask",
+    "artist": "Sasha Alex Sloan",
+    "net": 1471215,
+    "gross": 2207044
+   },
+   {
+    "song": "Somebody's Child",
+    "artist": "Blessing Offor",
+    "net": 684955,
+    "gross": 2054456
+   },
+   {
+    "song": "Nicotine Patch",
+    "artist": "Tim Gallagher",
+    "net": 311928,
+    "gross": 467870
+   },
+   {
+    "song": "Shake Ya Boots",
+    "artist": "RaeLynn",
+    "net": 204403,
+    "gross": 408807
    }
   ],
   "byYear": {
-   "2023": 1
+   "2023": 1,
+   "2024": 4,
+   "2025": 2,
+   "2026": 3
   }
  },
  "Frank Ray": {
@@ -6320,8 +6279,8 @@ window.LYRIC_WRITERS = {
   "lumSpins": 0,
   "lumSpinsNet": 0,
   "avgShare": 0.3334,
-  "avgHoldDays": 265,
-  "maxHoldDays": 265,
+  "avgHoldDays": 297,
+  "maxHoldDays": 297,
   "topArtists": [
    {
     "artist": "Frankie J",
@@ -6331,31 +6290,335 @@ window.LYRIC_WRITERS = {
   "topSongs": [],
   "byYear": {}
  },
- "Anya Jones": {
-  "name": "Anya Jones",
-  "songs": 5,
-  "releases": 0,
-  "upcoming": 5,
+ "Sam Carter": {
+  "name": "Sam Carter",
+  "songs": 3,
+  "releases": 2,
+  "upcoming": 1,
   "holds": 0,
   "cuts": 0,
-  "grossStreams": 0,
-  "netStreams": 0,
+  "grossStreams": 365375,
+  "netStreams": 243595,
   "grossSpins": 0,
   "netSpins": 0,
-  "lumStreams": 0,
-  "lumStreamsNet": 0,
+  "lumStreams": 47761,
+  "lumStreamsNet": 32209,
   "lumSpins": 0,
   "lumSpinsNet": 0,
-  "avgShare": 0.2,
+  "avgShare": 0.8889,
   "avgHoldDays": null,
   "maxHoldDays": null,
   "topArtists": [
    {
-    "artist": "Sugababes",
-    "n": 5
+    "artist": "Lawson Harris",
+    "n": 1
+   },
+   {
+    "artist": "Brinley Addington",
+    "n": 1
+   },
+   {
+    "artist": "12/OC",
+    "n": 1
    }
   ],
-  "topSongs": [],
-  "byYear": {}
+  "topSongs": [
+   {
+    "song": "Sound Of You Leaving",
+    "artist": "12/OC",
+    "net": 243595,
+    "gross": 365375
+   }
+  ],
+  "byYear": {
+   "2025": 1,
+   "2026": 2
+  }
+ },
+ "Chris Robinson": {
+  "name": "Chris Robinson",
+  "songs": 21,
+  "releases": 21,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 20668522,
+  "netStreams": 20668522,
+  "grossSpins": 58151,
+  "netSpins": 58151,
+  "lumStreams": 10581148,
+  "lumStreamsNet": 10581148,
+  "lumSpins": 39916,
+  "lumSpinsNet": 39916,
+  "avgShare": 1.0,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "The Black Crowes",
+    "n": 21
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Wanting and Waiting",
+    "artist": "The Black Crowes",
+    "net": 6108944,
+    "gross": 6108944
+   },
+   {
+    "song": "Wilted Rose (feat. Lainey Wilson)",
+    "artist": "The Black Crowes",
+    "net": 2593649,
+    "gross": 2593649
+   },
+   {
+    "song": "Rats and Clowns",
+    "artist": "The Black Crowes",
+    "net": 1403941,
+    "gross": 1403941
+   },
+   {
+    "song": "Cross Your Fingers",
+    "artist": "The Black Crowes",
+    "net": 1358035,
+    "gross": 1358035
+   },
+   {
+    "song": "Bedside Manners",
+    "artist": "The Black Crowes",
+    "net": 1230154,
+    "gross": 1230154
+   }
+  ],
+  "byYear": {
+   "2024": 10,
+   "2026": 11
+  }
+ },
+ "Rich Robinson": {
+  "name": "Rich Robinson",
+  "songs": 33,
+  "releases": 33,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 20788353,
+  "netStreams": 20698479,
+  "grossSpins": 58151,
+  "netSpins": 58151,
+  "lumStreams": 10590825,
+  "lumStreamsNet": 10583567,
+  "lumSpins": 39932,
+  "lumSpinsNet": 39920,
+  "avgShare": 0.7273,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "The Black Crowes",
+    "n": 21
+   },
+   {
+    "artist": "Silverlites",
+    "n": 12
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Wanting and Waiting",
+    "artist": "The Black Crowes",
+    "net": 6108944,
+    "gross": 6108944
+   },
+   {
+    "song": "Wilted Rose (feat. Lainey Wilson)",
+    "artist": "The Black Crowes",
+    "net": 2593649,
+    "gross": 2593649
+   },
+   {
+    "song": "Rats and Clowns",
+    "artist": "The Black Crowes",
+    "net": 1403941,
+    "gross": 1403941
+   },
+   {
+    "song": "Cross Your Fingers",
+    "artist": "The Black Crowes",
+    "net": 1358035,
+    "gross": 1358035
+   },
+   {
+    "song": "Bedside Manners",
+    "artist": "The Black Crowes",
+    "net": 1230154,
+    "gross": 1230154
+   }
+  ],
+  "byYear": {
+   "2024": 22,
+   "2026": 11
+  }
+ },
+ "Josh Dunne": {
+  "name": "Josh Dunne",
+  "songs": 4,
+  "releases": 4,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 139605,
+  "netStreams": 65157,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 34721,
+  "lumStreamsNet": 20417,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.4167,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Joe Wodarek & 51 South",
+    "n": 2
+   },
+   {
+    "artist": "Chris Colston",
+    "n": 1
+   },
+   {
+    "artist": "Dillon Carmichael",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Hell Freezes Over",
+    "artist": "Dillon Carmichael",
+    "net": 37232,
+    "gross": 55846
+   },
+   {
+    "song": "Tell It To The Whiskey",
+    "artist": "Chris Colston",
+    "net": 27925,
+    "gross": 83759
+   }
+  ],
+  "byYear": {
+   "2023": 1,
+   "2024": 2,
+   "2025": 1
+  }
+ },
+ "Dave Cohen": {
+  "name": "Dave Cohen",
+  "songs": 8,
+  "releases": 4,
+  "upcoming": 1,
+  "holds": 1,
+  "cuts": 2,
+  "grossStreams": 3277972,
+  "netStreams": 2168675,
+  "grossSpins": 62,
+  "netSpins": 41,
+  "lumStreams": 761595,
+  "lumStreamsNet": 507088,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.5313,
+  "avgHoldDays": 853,
+  "maxHoldDays": 853,
+  "topArtists": [
+   {
+    "artist": "Gowa Gibbs",
+    "n": 2
+   },
+   {
+    "artist": "Elle King",
+    "n": 2
+   },
+   {
+    "artist": "Brooke Lee",
+    "n": 1
+   },
+   {
+    "artist": "Sasha Alex Sloan",
+    "n": 1
+   },
+   {
+    "artist": "Alli Walker",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Oxygen Mask",
+    "artist": "Sasha Alex Sloan",
+    "net": 1471215,
+    "gross": 2207044
+   },
+   {
+    "song": "Ride It Out",
+    "artist": "Alli Walker",
+    "net": 654679,
+    "gross": 981970
+   },
+   {
+    "song": "Match Made In Hell",
+    "artist": "Brooke Lee",
+    "net": 30811,
+    "gross": 41082
+   },
+   {
+    "song": "Let's Get Rollin",
+    "artist": "Gowa Gibbs",
+    "net": 11969,
+    "gross": 47876
+   }
+  ],
+  "byYear": {
+   "2023": 1,
+   "2024": 4,
+   "2025": 2
+  }
+ },
+ "Jonathan Singleton": {
+  "name": "Jonathan Singleton",
+  "songs": 1,
+  "releases": 1,
+  "upcoming": 0,
+  "holds": 0,
+  "cuts": 0,
+  "grossStreams": 55846,
+  "netStreams": 37232,
+  "grossSpins": 0,
+  "netSpins": 0,
+  "lumStreams": 26527,
+  "lumStreamsNet": 17685,
+  "lumSpins": 0,
+  "lumSpinsNet": 0,
+  "avgShare": 0.6667,
+  "avgHoldDays": null,
+  "maxHoldDays": null,
+  "topArtists": [
+   {
+    "artist": "Dillon Carmichael",
+    "n": 1
+   }
+  ],
+  "topSongs": [
+   {
+    "song": "Hell Freezes Over",
+    "artist": "Dillon Carmichael",
+    "net": 37232,
+    "gross": 55846
+   }
+  ],
+  "byYear": {
+   "2025": 1
+  }
  }
 };
